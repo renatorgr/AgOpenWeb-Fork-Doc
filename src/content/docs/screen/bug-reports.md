@@ -32,6 +32,8 @@ Screenshots and files added in the panel go into the zip either way.
 
 ## What this fork adds to a report
 
+![The Bug Report Dump panel with an example title and description, the Include the field's background image box and Create Bug Report](./img/bug-report-panel.png)
+
 - **Take Screenshot** adds a picture of the whole screen, as it is at that
   moment, without the Bug Report panel over it.
 - **The field's background photo is left out** unless **Include the field's

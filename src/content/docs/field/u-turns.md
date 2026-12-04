@@ -22,6 +22,8 @@ turn the first time.
 
 ## The U-turn tab's extra settings
 
+![Configure Tool, U-Turn tab: the official settings at the top, then this fork's Drive across a headland gap, Joining a new line in the headland, Dead end, U-turns planned for, Teardrop U-turn at obstacles, U-turns near the crop and Going around obstacles](./img/tool-uturn.png)
+
 ### Drive across a headland gap up to
 
 Where a pass leaves the turn area and comes back within this distance across

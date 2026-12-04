@@ -18,6 +18,8 @@ hard, as the official app reads the field. The choices stay in the field.
 
 In the **boundary list**, each obstacle has its own choice:
 
+![The boundary list with three tree circles: Inner 1 set to Go around, Inner 2 to U-turn, Inner 3 to Drive through, and the + Circles, + Polygon, Move, Round all and Size all tools](./img/obstacles-list.png)
+
 - **U-turn before it**: the pass ends at the obstacle, as in the official app.
 - **Go around**: the pass bends round the obstacle and goes on.
 - **Drive through**: the obstacle is ignored for guidance.
@@ -31,6 +33,10 @@ little on a tractor. Watch every bend with your hands on the wheel.
 :::
 
 ### Going round
+
+![The map with the same three trees: the guidance line bends round the Go around tree (blue) on the pass ahead; the U-turn tree is yellow and the Drive through tree is a dashed circle](./img/obstacles-go-around-map.jpg)
+
+_The pass bends round the blue Go around tree. The yellow tree gets a U-turn before it, and the dashed one is driven through._
 
 The settings are on **Configure Tool… › U-Turn › Going around obstacles**:
 

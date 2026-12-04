@@ -9,6 +9,10 @@ The official app draws the implement as a row of section bars. This fork
 can draw the machine itself, to scale, at its hitch points, so you see on the
 map where its parts really are.
 
+![A Case-red tractor pulling the seed drill picture on a pass, with the passes already sown on its left drawn in the seeded texture](./img/map-seed-drill.jpg)
+
+_In the simulator: the tractor in its maker's colour and the seed drill picture, with the passes already sown painted in the seeded texture._
+
 All of this is the **Map drawings** extra on the
 [Fork Extras page](/about/fork-extras/). It only changes the drawing: guidance,
 sections and U-turns work the same with it on or off.
@@ -17,6 +21,8 @@ sections and U-turns work the same with it on or off.
 
 **Vehicle & Tool › Configure Tool… › Tool › Type › Picture on the map.** The
 list shows the pictures that fit the tool type (front, rear, trailing, TBT):
+
+![Tool Configuration, Type tab: Trailing chosen, Picture on the map set to the seed drill, and Painted area set to Texture of the work](./img/tool-type-picture.png)
 
 - Seed drill, semi-mounted (3 m, 19 rows)
 - Front sprayer boom (8 m) + rear tank (600 L)
@@ -52,17 +58,24 @@ front sprayer) keep their own colours.
 
 ## The look of the work
 
-**Tool › Type › Texture of the work** paints the worked area with the pattern
-of the work over the section colour: sprayed, seeded, planted, ploughed,
-harrowed, rolled, mown, raked, fertiliser or manure spread. The pattern lies
-along the passes of the line in use.
+**Tool › Type › Painted area** sets how the worked area looks with a
+picture:
 
-- Choose **Plain coverage colour** for the official look.
+- **Texture of the work**: the worked ground itself (sprayed, seeded, planted,
+  ploughed, harrowed, rolled, mown, raked, fertiliser or manure spread).
+- **Coverage colour with the work's pattern**: the pattern of the work over the
+  section colour.
+- **Plain coverage colour**: the official look.
+
+The pattern lies along the passes of the line in use.
+
 - A screen with no graphics card keeps the plain colour.
 
 ## The tractor
 
 On **Vehicle & Tool › Configure Vehicle… › Vehicle**:
+
+![Vehicle Configuration: Machine brand set to Case IH with its colour, Wheels set to single wheels, and the front and rear tyre sizes typed in](./img/vehicle-brand-wheels.png)
 
 - **Machine brand**: pick the maker from the list to draw the tractor or
   harvester in its colour, or pick any colour.

@@ -110,3 +110,5 @@ These choices are part of **The U-turn tab's extras** on the
 trailing tool: the angle at which the drawbar touches a rear tyre. The map
 holds the implement there, as the tyre pushes it round, instead of drawing it
 turned further than it can go. 0 means no limit.
+
+![Tool Configuration, Hitch tab for a trailing tool: Trailing hitch, Largest angle to the tractor and Implement length](./img/tool-hitch.png)

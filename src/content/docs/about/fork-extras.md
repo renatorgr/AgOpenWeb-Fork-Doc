@@ -12,6 +12,8 @@ build.
 
 ## How the switches behave
 
+![The top of the Fork Extras page: each extra with an On button, what it does on, and the official way when off](./img/fork-extras-page-top.png)
+
 - Every extra is **on** at first, except the diagnostics line, which is off as
   in the official app.
 - The choice is kept **on this computer**, not in the vehicle or tool profile.

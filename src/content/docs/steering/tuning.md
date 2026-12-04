@@ -17,6 +17,8 @@ Nothing changes in your settings until you press **Use these values**.
 
 ## Tune the Wheel Response
 
+![The steer wizard's Tune the Wheel Response step: Wheel speed wanted (Gentle, Normal, Fast), Start, and the values it finds: Minimum To Move Right and Left, Max Limit, Proportional Gain, Slow the Faster Side and Wheel speed](./img/steering-wheel-response.png)
+
 A step of the **steer wizard**, after the Ackermann circle. It finds Minimum To
 Move, Max Limit and Proportional Gain by moving the wheels and measuring how
 they answer.
@@ -62,6 +64,8 @@ uses it. 0 means not measured: a slow 15°/s is taken.
 ## Tune on Line
 
 **AutoSteer page › Full › Tune on Line**.
+
+![The Tune on the Line panel: status Ready, what to do now, and the Start, Stop, Use these values and Keep old values buttons](./img/steering-tune-on-line.png)
 
 1. Drive with AutoSteer on, on a long straight line, at the speed you work at.
    If you work at several speeds, use the fastest: a value found slower can

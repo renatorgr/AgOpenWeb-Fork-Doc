@@ -15,6 +15,8 @@ switches the simulator, and never changes a steering setting.
 
 ## Doing a test
 
+![The Hand Tests window over the map, showing step 1 of 3 of an example test: what to do, what should happen, and the As Expected, Not as Expected, Back, Note and Stop Test buttons](./img/hand-tests-screen.jpg)
+
 1. **File / Application Menu › Simulator › Hand Tests** opens the window, at the
    top right of the map.
 2. **Load Tests…** picks a pack file (`.json`, 512 kB at most). It is kept and
@@ -25,6 +27,12 @@ switches the simulator, and never changes a steering setting.
    step, and the buttons **As Expected**, **Not as Expected** (opens a note),
    **◀ Back**, **Note…** and **Stop Test**.
 5. At the end it asks **Passed** or **Failed**.
+
+| The list                                                                                                                                                | A step                                                                                |
+| ------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------- |
+| ![The Hand Tests window with an example pack: three tests grouped by Simulator and Tractor, each with its minutes and steps](./img/hand-tests-list.png) | ![A test's step: Do, Should, and the buttons to answer it](./img/hand-tests-step.png) |
+
+_An example pack, made for these pages._
 
 - **Failed** offers a bug report with the title and description already
   written: the test, the step it failed at, your note, and each step with what

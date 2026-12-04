@@ -48,6 +48,10 @@ The card then shows what is heard (the fix, the rate, the satellites, the
 correction age), whether each position was paired with the tractor's position
 of the same instant, and where the working centre is against the model.
 
+![The Implement GPS card in Network IO: Implement 5 cm left of the model, the fix heard 10 a second with RTK fixed, the roll and the WORK input, then the antenna measures, Invert roll, Zero roll and the two options](./img/implement-gps-card.png)
+
+_In the simulator, with a test sender playing the implement's board._
+
 ### What it draws and records
 
 - A dashed line on the map beside the model: where the implement really is.

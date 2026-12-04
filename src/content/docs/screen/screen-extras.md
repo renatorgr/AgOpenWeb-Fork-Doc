@@ -13,6 +13,8 @@ can be switched off there for the official screen.
 **File / Application Menu › Bar Buttons** lists the buttons of the map's bars.
 Hide the ones you never use (tram lines, say).
 
+![The Bar Buttons page: each button of the bottom, right and left bars with its icon and a Shown button to hide it](./img/bar-buttons-page.png)
+
 - AutoSteer, the section buttons, the U-turn button and the File / Application
   Menu always show.
 - The choice is kept on this computer, for every screen.

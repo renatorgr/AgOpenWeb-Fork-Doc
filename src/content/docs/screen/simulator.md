@@ -22,8 +22,12 @@ Fork Extras: **The simulator's 10x is a time-lapse** (switched only with the
 
 ## Bench
 
-The simulator bar has a **Bench** button that lets the simulator move the real
-steering, for a bench test. See [Bench test](/steering/bench/).
+![The simulator bar: SIM, GPS, RST, the steering slider, the speed with its arrows, Stop, 10x and the reverse button](./img/simulator-bar.png)
+
+_The simulator bar with no steer module answering, so without the Bench button._
+
+While a steer module answers, the simulator bar has a **Bench** button that
+lets the simulator move the real steering, for a bench test. See [Bench test](/steering/bench/).
 
 ## The SIM button
 
