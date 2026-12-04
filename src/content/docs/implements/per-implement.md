@@ -33,6 +33,10 @@ For a 3 m drill with an 8 m turn radius and 2 m from the boundary, that is
 18 m at the ends and 3 m at the sides. Accept it, or keep the one in use and
 change it in Field Builder.
 
+![Drawing, top view of a field. Left, off: the 3 m drill gets the 8 m sprayer's headland, 24 m at the ends and 8 m at the sides, which is 8 drill laps at the ends and 2 2/3 at the sides. Right, on: the drill's own headland, offered as 18 m at the ends and 3 m at the sides, whole laps of the drill.](./img/extra-per-implement.svg)
+
+_Drawing, not to scale: the same field with the sprayer's headland and with the drill's own._
+
 The offer is made when the headland in use is one piece along the passes, or
 one round the whole boundary. A headland drawn edge by edge is kept as it is.
 

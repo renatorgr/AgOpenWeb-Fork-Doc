@@ -30,6 +30,10 @@ line where a bend starts and ends.
 In the simulator, an 8 m front boom 4.9 m ahead went from 9 cm to 2 cm off at
 the start and end of a 20 m bend.
 
+![Drawing, top view of a tractor with a front boom on a bend of the line. Left, the official way: the tractor is on the line and the middle of the boom runs outside it. Right, this fork: the tractor runs a little inside, and the boom runs on the line.](./img/extra-front-bends.svg)
+
+_Drawing, not to scale: a front boom round a bend._
+
 Fork Extras: **A front implement round bends** (switched only with AutoSteer
 off).
 
@@ -45,6 +49,10 @@ a smooth S onto the line that keeps the implement's ends inside the fence.
 - The S is drawn on the map.
 - When no S fits, AutoSteer goes off with the alarm and says to move over by
   hand.
+
+![Drawing, top view of a tractor with a front boom moving onto a new line beside a hard fence. Left, the official way: a short S, and the boom swings out over the fence as the tractor straightens. Right, this fork: a longer S that keeps both ends of the boom inside the fence.](./img/extra-s-fence.svg)
+
+_Drawing, not to scale: onto a line beside a hard fence with a front boom._
 
 Fork Extras: **An S onto a line beside a hard fence** (switched only with
 AutoSteer off).
@@ -77,6 +85,10 @@ tool type. **The tractor** is the official way and the default.
   to turn sooner. The implement comes square to the next pass over about three
   times its distance ahead of the rear axle.
 
+![Drawing, top view of a U-turn with a front boom. Left, planned for the tractor: the boom's middle swings past the turn line and past the next pass. Right, planned for the front implement: the boom's middle stays inside the turn line, and the tractor follows, turning sooner.](./img/extra-uturn-front.svg)
+
+_Drawing, not to scale: the blue line is the tractor, the green dashes the middle of the boom._
+
 A manual U-turn and the way to the start of a pass are planned the same way.
 Where such a turn does not fit, and for a K-turn, the turn is planned for the
 tractor, so there is never no turn where there was one.
@@ -97,6 +109,10 @@ the top of the turn.
   wider arc, so the implement's working centre turns at the U-turn radius:
   less steering lock for the tractor, a wider circle for the implement. The
   turn leaves the pass about 1 m earlier.
+
+![Drawing, top view of a U-turn with a trailed drill. Left, planned for the tractor: the drill cuts inside the turn and comes onto the next pass about 17 m after the top. Right, Implement: wide exit: the tractor goes about 2 m past the next pass and comes back, and the drill is on the pass 7 to 9 m after the top.](./img/extra-uturn-trailed.svg)
+
+_Drawing, not to scale: the blue line is the tractor, the green dashes the drill's working line._
 
 Where the wider turn does not fit, the next simpler one is used, down to the
 tractor's turn.

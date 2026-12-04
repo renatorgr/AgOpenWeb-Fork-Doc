@@ -31,6 +31,10 @@ the headland only (a narrow tip of the field, a notch in its edge), it is
 driven on with the sections off, and the turn is planned beyond. 0 turns at
 the first crossing, as in the official app.
 
+![Drawing, top view of a field with a notch in its edge. Left, gap 0: the pass meets the headland round the notch and the U-turn is made there, leaving the rest of the pass. Right, a gap wider than the notch: the pass is driven on across the headland and goes on.](./img/extra-headland-gap.svg)
+
+_Drawing, not to scale: a pass that crosses the headland round a notch in the field edge._
+
 ### Joining a new line in the headland
 
 What AutoSteer does when it is turned on, or the line is moved or changed,
@@ -47,6 +51,10 @@ distance from a hard boundary and out of obstacles. When it does not fit, the
 nearest point is used. **Straight before the headland line** is how far
 before the crop the tractor is straight on the pass (a front implement's reach
 is added).
+
+![Drawing, top view of a tractor in the headland facing the field, and a new line. Left, Nearest point: the tractor steers for the line and is still turning when it comes onto the crop. Right, Start of the pass: a way at the U-turn radius in the headland, straight before the crop.](./img/extra-join-line.svg)
+
+_Drawing, not to scale: joining a new line from the headland._
 
 With the tractor facing out of the field, **Ask** and **Start of the pass**
 turn it round through the headland when there is room.
@@ -67,6 +75,10 @@ boundary, and out of obstacles, at the U-turn radius. It may cross passes
 already worked. When nothing else fits, it can drive back along a worked pass
 to its far end, and turn there onto a pass still to do.
 
+![Drawing, top view of a pass ending at a hard fence where no U-turn fits. Left, the official way: AutoSteer goes off at the end of the pass. Right, Ask or Drive: a way through the headland onto a pass still to do, drawn dashed.](./img/extra-dead-end.svg)
+
+_Drawing, not to scale: a dead end at a hard fence, and the way forward._
+
 ### U-turns planned for
 
 The tractor, or the front or trailed implement. See
@@ -83,6 +95,10 @@ crosses its own pass behind and comes onto the next one.
 - It is made only where it leaves less to do than the usual turn, with the
   same checks as every turn.
 
+![Drawing, top view of an obstacle across two passes. Left, the usual U-turn leaves the pass early and comes onto the next one further back. Right, the teardrop loops into the free room beside the obstacle, crosses its own pass, and leaves less of both passes undone.](./img/extra-teardrop.svg)
+
+_Drawing, not to scale: the usual U-turn and the teardrop at an obstacle; the hatched parts are left before the obstacle._
+
 ### U-turns near the crop
 
 Only with a headland and the sections off in it (**Tool › Sections › Off in
@@ -95,6 +111,10 @@ line.
   again.
 - Where it does not fit, the turn is made at the turn line as before.
 - Not at obstacles.
+
+![Drawing, top view of the end of a pass with a headland. Left, the official way: the U-turn reaches the turn line near the boundary. Right, U-turns near the crop: the U-turn is made just beyond the edge of the crop.](./img/extra-uturn-near-crop.svg)
+
+_Drawing, not to scale: U-turns at the turn line and near the crop, with the headland worked later._
 
 ### Going around obstacles
 

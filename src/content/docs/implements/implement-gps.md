@@ -86,6 +86,10 @@ implement works on the pass.
 - The card shows how far the line is moved. With the option off, it shows how
   far it would move.
 
+![Drawing, top view of a tractor and a trailed drill on a slope. Left, option off: the tractor is on its line, the drill slides downhill, and a strip is left unsown beside the last pass. Right, option on: the tractor's line is moved up the slope by the drill's slip, and the drill works on its pass.](./img/extra-line-shift.svg)
+
+_Drawing, not to scale: a drill sliding downhill, without and with the line moved._
+
 :::caution[Check the measures first]
 Measure the antenna's place and zero the roll before you turn this on, then
 drive a straight pass both ways on level ground: the card should read about 0.

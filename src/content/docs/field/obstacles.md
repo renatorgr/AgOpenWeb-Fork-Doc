@@ -24,6 +24,10 @@ In the **boundary list**, each obstacle has its own choice:
 - **Go around**: the pass bends round the obstacle and goes on.
 - **Drive through**: the obstacle is ignored for guidance.
 
+![Drawing, top view. Left, the official way: the pass ends at the tree with a U-turn, and the rest of the pass is left for later. Right, this fork with Go around: the pass bends round the tree and goes on.](./img/extra-go-around.svg)
+
+_Drawing, not to scale: U-turn before a tree (the official way) and Go around._
+
 Tap a column title to give every obstacle that choice, or tap an obstacle on
 the map to find its row.
 
@@ -74,6 +78,10 @@ is easily forgotten, and the drill ends up in the ditch):
 
 In the simulator, an 8 m front boom with this on sprayed up to the ditch's edge,
 with the sections off over the ditch, where before it stopped 1.6 m short.
+
+![Drawing, top view of a front boom coming to a ditch marked Low. Left, the setting off: the boom stops short of the ditch and a strip is left unsprayed. Right, the setting on: the boom reaches over the ditch with its sections off there, and the tractor stays out.](./img/extra-low-obstacle.svg)
+
+_Drawing, not to scale: a front boom at a ditch marked Low, without and with Passes over low obstacles._
 
 ## The obstacle tools
 
