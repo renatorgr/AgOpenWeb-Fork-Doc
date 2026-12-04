@@ -32,7 +32,7 @@ the start and end of a 20 m bend.
 
 ![Drawing, top view of a tractor with a front boom on a bend of the line. Left, the official way: the tractor is on the line and the middle of the boom runs outside it. Right, this fork: the tractor runs a little inside, and the boom runs on the line.](./img/extra-front-bends.svg)
 
-_Drawing, not to scale: a front boom round a bend._
+_Drawing: a sprayer (8 m front boom 5 m ahead, tank behind) to scale, round an 11 m bend. The boom runs 1.1 m outside the line._
 
 Fork Extras: **A front implement round bends** (switched only with AutoSteer
 off).
@@ -52,7 +52,7 @@ a smooth S onto the line that keeps the implement's ends inside the fence.
 
 ![Drawing, top view of a tractor with a front boom moving onto a new line beside a hard fence. Left, the official way: a short S, and the boom swings out over the fence as the tractor straightens. Right, this fork: a longer S that keeps both ends of the boom inside the fence.](./img/extra-s-fence.svg)
 
-_Drawing, not to scale: onto a line beside a hard fence with a front boom._
+_Drawing: a sprayer (8 m front boom, tank behind) to scale, onto a line 8 m over. The S is drawn shorter than it is in the field._
 
 Fork Extras: **An S onto a line beside a hard fence** (switched only with
 AutoSteer off).
@@ -87,7 +87,7 @@ tool type. **The tractor** is the official way and the default.
 
 ![Drawing, top view of a U-turn with a front boom. Left, planned for the tractor: the boom's middle swings past the turn line and past the next pass. Right, planned for the front implement: the boom's middle stays inside the turn line, and the tractor follows, turning sooner.](./img/extra-uturn-front.svg)
 
-_Drawing, not to scale: the blue line is the tractor, the green dashes the middle of the boom._
+_Drawing: a sprayer (8 m front boom, tank behind) to scale, passes 16 m apart, U-turn radius 6 m. The blue line is the tractor, the green dashes the middle of the boom._
 
 A manual U-turn and the way to the start of a pass are planned the same way.
 Where such a turn does not fit, and for a K-turn, the turn is planned for the

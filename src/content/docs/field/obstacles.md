@@ -81,7 +81,7 @@ with the sections off over the ditch, where before it stopped 1.6 m short.
 
 ![Drawing, top view of a front boom coming to a ditch marked Low. Left, the setting off: the boom stops short of the ditch and a strip is left unsprayed. Right, the setting on: the boom reaches over the ditch with its sections off there, and the tractor stays out.](./img/extra-low-obstacle.svg)
 
-_Drawing, not to scale: a front boom at a ditch marked Low, without and with Passes over low obstacles._
+_Drawing: a sprayer (8 m front boom, tank behind) to scale, at a ditch marked Low._
 
 ## The obstacle tools
 
