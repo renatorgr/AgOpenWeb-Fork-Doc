@@ -1,0 +1,48 @@
+---
+title: This fork
+description: What renatorgr/AgOpenWeb is, how it follows the official AgOpenWeb, and where to read about the rest of the app.
+sidebar:
+  order: 1
+childList: true
+---
+
+**renatorgr/AgOpenWeb** is a **fork** of the official
+[AgOpenWeb](https://github.com/AgOpenGPS-Official/AgOpenWeb). It is used every
+day on one farm with a sprayer, a no-till seed drill and three tractors, and
+the changes come from that work.
+
+## The official app, plus extras
+
+- **Everything the official app does, this fork does too.** Each day the
+  newest official `develop` is merged in, after the tests pass.
+- **On top of that come the extras:** implement pictures and an implement GPS,
+  obstacles you can go round, more U-turn choices, steering tests, its own bug
+  report route, and more. The sections on the left list them.
+- **Most extras are offered to the official project too.** When the official
+  app takes one, it comes off these pages.
+
+So for installing, connecting the modules, NTRIP, setting up the vehicle and
+the tool, fields, guidance lines and section control, read the
+[official docs](https://docs.agopenweb.org). Those pages are right for this
+version too. These pages only say what is added or done differently.
+
+## Each extra can be switched off
+
+The [Fork Extras page](/about/fork-extras/) in the app switches most extras off
+on that computer. An extra switched off works the official way at that point,
+so you can try without it without installing another build.
+
+The safety stops, the bug fixes and the log lines have no switch: with every
+extra off this is still not the official app. For that, install the official
+one.
+
+## Tested how
+
+- Changes run through the official app's tests and this fork's own on every
+  change, and through whole simulated field jobs on real field shapes every
+  night.
+- Then they are tried by hand: on the bench, in the simulator, and on the
+  tractor. The app can [guide you through those hand tests](/screen/hand-tests/).
+- A page says when something has only been tried in the simulator.
+
+### Pages in this section

@@ -1,0 +1,77 @@
+---
+title: Pictures on the map
+description: The implement drawn as the real machine, to scale and in its colour, the painted area with the look of the work, and the tractor in its maker's colour with the right wheels.
+sidebar:
+  order: 2
+---
+
+The official app draws the implement as a row of section bars. This fork
+can draw the machine itself, to scale, at its hitch points, so you see on the
+map where its parts really are.
+
+All of this is the **Map drawings** extra on the
+[Fork Extras page](/about/fork-extras/). It only changes the drawing: guidance,
+sections and U-turns work the same with it on or off.
+
+## The implement's picture
+
+**Vehicle & Tool › Configure Tool… › Tool › Type › Picture on the map.** The
+list shows the pictures that fit the tool type (front, rear, trailing, TBT):
+
+- Seed drill, semi-mounted (3 m, 19 rows)
+- Front sprayer boom (8 m) + rear tank (600 L)
+- Grain header (reel), and a maize header (a row unit every 75 cm)
+- Manure spreader, one axle; fertiliser spreader, two discs
+- Mower conditioner, centre pivot; disc mower, rear side-mounted
+- Quick disc harrow with roller; disc harrow, 3-point or trailed
+- Roller, semi-mounted
+- Reversible plough, mounted (2 to 7 bodies) or semi-mounted (5 to 12
+  bodies); reversible disc plough (2 to 6 discs)
+- Rotary rakes: one rotor, two rotors with centre or side delivery, four
+  rotors; a finger-wheel rake (V)
+- Air seeders with the cart between or behind; precision planters, mounted with
+  a front hopper or trailed
+
+Each one says under the list where it sits and how it is drawn, for example
+"On the rear 3-point hitch, a body every 40 cm or so of the tool width". The
+picture takes its sizes from the tool's own measures, so check the hitch
+lengths and the width first.
+
+- **Reversible implements change side by themselves.** A reversible plough
+  turns over as each U-turn starts, and a centre-pivot mower swings to the
+  other side, from the pass and the way the last turn went. There is no
+  setting for it. The painted strip stays where the tool settings put it.
+- With no picture for the tool and vehicle type, the map shows the section
+  bars, as in the official app.
+
+### Its colour
+
+**Colour on the map** gives the picture a plain colour from a list, or any
+colour you pick. The two pictures drawn from photos (the seed drill and the
+front sprayer) keep their own colours.
+
+## The look of the work
+
+**Tool › Type › Texture of the work** paints the worked area with the pattern
+of the work over the section colour: sprayed, seeded, planted, ploughed,
+harrowed, rolled, mown, raked, fertiliser or manure spread. The pattern lies
+along the passes of the line in use.
+
+- Choose **Plain coverage colour** for the official look.
+- A screen with no graphics card keeps the plain colour.
+
+## The tractor
+
+On **Vehicle & Tool › Configure Vehicle… › Vehicle**:
+
+- **Machine brand**: pick the maker from the list to draw the tractor or
+  harvester in its colour, or pick any colour.
+- **Wheels**: single wheels, or dual wheels at the front, the rear or both.
+- **Tyres, as written on them**: type the sizes printed on the front and rear
+  tyres (for example 540/65R38), and the wheels are drawn that size.
+
+**Screen & Alerts › Display › Rolling Wheels** makes the tyres' tread move as
+the wheels roll.
+
+The tractor's tail lights sit on its mudguards and light up as brake lights
+when it slows down, and the 3-point links are drawn to the implement's pins.

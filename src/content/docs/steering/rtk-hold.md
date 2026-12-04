@@ -1,0 +1,26 @@
+---
+title: Hold the line when RTK is lost
+description: When RTK corrections drop, the jump in the position is taken out so the tractor stays on its pass for up to 3 minutes.
+sidebar:
+  order: 3
+---
+
+Without corrections (no mobile signal in a valley, an NTRIP caster down) the
+receiver's position jumps half a metre to two metres sideways. AutoSteer then
+pulls the tractor across, off its pass.
+
+With **Configure Vehicle… › GPS › Hold the line when RTK is lost** (on at
+first):
+
+- The jump is measured and taken out, so the tractor stays on its pass for up
+  to 3 minutes.
+- When RTK is back, the line goes back to the true position slowly, with no
+  pull on the steering.
+- The fix label shows how much is held, for example "GPS Fix, held 0.9 m".
+
+Tried on a tractor with RTK cut on purpose: the tractor stayed on its pass.
+
+:::caution[Only for a few minutes]
+The receiver drifts without corrections, and the hold lasts up to 3 minutes.
+Watch the line, and get RTK back.
+:::

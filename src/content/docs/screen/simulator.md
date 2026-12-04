@@ -1,0 +1,31 @@
+---
+title: The simulator
+description: The simulator's 10x runs time ten times faster, so a field is worked in a tenth of the time with the same U-turns and sections; a Bench button for bench tests.
+sidebar:
+  order: 5
+---
+
+The official [Simulator](https://docs.agopenweb.org/software/simulator/) page
+explains how to drive it. This fork changes two things.
+
+## 10x is a time-lapse
+
+In the official app, **10x** drives the simulated tractor ten times faster
+(100 to 250 km/h), and the U-turns are not made.
+
+In this fork, 10x **runs time ten times faster at the speed shown**. Guidance,
+U-turns and sections work as at 1x, so a field is worked in a tenth of the
+time. The simulator bar shows "10× time".
+
+Fork Extras: **The simulator's 10x is a time-lapse** (switched only with the
+10x off).
+
+## Bench
+
+The simulator bar has a **Bench** button that lets the simulator move the real
+steering, for a bench test. See [Bench test](/steering/bench/).
+
+## The SIM button
+
+The map's SIM button shows only while the simulator is on. See
+[The screen](/screen/screen-extras/#the-sim-button).

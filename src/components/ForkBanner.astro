@@ -1,0 +1,36 @@
+---
+import { withBase } from '../lib/pages';
+
+// Every page says first that this is a fork, not the official AgOpenWeb.
+---
+
+<div class="fork-banner" data-pagefind-ignore>
+  <strong>Not the official AgOpenWeb.</strong> These pages are for{' '}
+  <a href="https://github.com/renatorgr/AgOpenWeb">renatorgr/AgOpenWeb</a>, a
+  fork with its own changes. For the official app, see{' '}
+  <a href="https://docs.agopenweb.org">docs.agopenweb.org</a>.{' '}
+  <a class="more" href={withBase('/about/')}>
+    What this fork is
+  </a>
+</div>
+
+<style>
+  .fork-banner {
+    padding: 0.55rem var(--sl-nav-pad-x);
+    background-color: hsl(38, 92%, 50%);
+    color: hsl(30, 40%, 10%);
+    line-height: var(--sl-line-height-headings);
+    text-align: center;
+    text-wrap: balance;
+    font-size: var(--sl-text-sm);
+    box-shadow: var(--sl-shadow-sm);
+  }
+  .fork-banner a {
+    color: inherit;
+    font-weight: 600;
+  }
+  .fork-banner .more {
+    margin-inline-start: 0.5rem;
+    white-space: nowrap;
+  }
+</style>

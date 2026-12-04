@@ -1,0 +1,75 @@
+---
+title: AutoSteer and hard boundaries
+description: The safety stops this fork adds - AutoSteer off before the implement crosses a hard fence or obstacle, no line outside a hard boundary, laps through a narrow part, and AutoSteer that no longer flickers on and off.
+sidebar:
+  order: 4
+---
+
+A **hard** boundary is a fence, a wall or a bank the implement must never
+cross. These stops are safety, so they have **no switch** on the Fork Extras
+page: they are always on in this fork.
+
+:::caution[You are still the driver]
+These stops switch AutoSteer off and sound the alarm. They do not brake. Stay
+in the seat and take over when the alarm sounds.
+:::
+
+## The end of a pass with no U-turn
+
+At the end of a pass where no U-turn is made (no pass with room at this end,
+no turn that fits, or U-turns off), AutoSteer goes off with the alarm **a
+metre into the headland**. That leaves the headland to turn by hand. The
+official app steers on.
+
+- This also works on a pass bent round obstacles in the headland.
+- A U-turn planned for one end is dropped when the tractor turns round on the
+  pass, so the stop still works at the other end.
+- With a [way through the headland](/field/u-turns/#dead-end-no-u-turn-fits)
+  set to Ask or Drive, the way is offered first.
+
+## The implement heading across a hard boundary
+
+With no U-turn planned, when an end of the implement is heading out across a
+hard boundary (AutoSteer joining a line from a corner, for example), AutoSteer
+goes off with the alarm.
+
+- It looks along the curve the tractor is steering, so on a boundary curve it
+  does not go off at a bend with the tractor on the line.
+- The same is done for a hard obstacle ahead of the implement, and for an
+  implement already inside one while off the line.
+
+## No line outside a hard boundary
+
+- A pass that lies wholly outside a hard boundary (a lap of a boundary curve
+  outside the fence, say) is not shown when the tractor is outside the field
+  with AutoSteer off: the nearest pass inside is shown.
+- Moving the line onto such a pass is refused with a message.
+
+## Moving onto a line beside a hard fence
+
+AutoSteer drives an S onto the new line that keeps the implement inside the
+fence, or goes off when none fits. See
+[An S onto a line beside a hard fence](/implements/front-and-trailed/#an-s-onto-a-line-beside-a-hard-fence).
+
+## Boundary curve laps
+
+- **Through a narrow part.** On a closed boundary curve, an inner lap that
+  can't keep its distance from the fence where the field narrows is no longer
+  joined straight across along the fence. That stretch isn't drawn, and
+  AutoSteer goes off with the alarm 10 m plus 2 s before it.
+- **At the seam.** Where a closed boundary curve starts and ends, an inner lap
+  now goes straight on through the seam, instead of running 20 cm past it and
+  back.
+
+## AutoSteer flickering on and off
+
+With the steer switch set to Button, the app sometimes took AutoSteer off just
+as it went on, and the steer module's answer turned it on again, on and off
+for seconds with the alarm. The app now ignores the module's "steering" for
+1 s after it takes AutoSteer off itself.
+
+## A module heard twice
+
+A computer on the tractor's network by cable **and** on its Wi-Fi hears every
+module twice. The app now says so ("Connected to the modules twice") and uses
+one link only, until the other is disconnected.

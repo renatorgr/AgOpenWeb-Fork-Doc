@@ -1,0 +1,109 @@
+---
+title: AgOpenWeb Fork Docs (unofficial)
+description: Docs for renatorgr/AgOpenWeb, an unofficial fork of AgOpenWeb with implement pictures and GPS, obstacles you can go round, more U-turn choices, steering tests and its own module programs.
+template: splash
+hero:
+  title: An unofficial fork of AgOpenWeb
+  tagline: renatorgr/AgOpenWeb is not the official AgOpenWeb. It is a fork of it - the official app with extras on top, used every day on one farm. These pages explain only what the fork adds or does differently. For everything else, read the official docs.
+  image:
+    file: ../../assets/logo.png
+    alt: AgOpenWeb
+  actions:
+    - text: What this fork adds
+      link: /about/
+      icon: right-arrow
+    - text: Download the beta
+      link: https://github.com/renatorgr/AgOpenWeb/releases/tag/beta
+      icon: external
+      variant: secondary
+    - text: Official AgOpenWeb docs
+      link: https://docs.agopenweb.org
+      icon: external
+      variant: minimal
+---
+
+import { Card, CardGrid, LinkCard } from '@astrojs/starlight/components';
+
+:::danger[Use at your own risk]
+This is a community version of an open-source project, not a certified
+product. Some of its extras have only been tried in the simulator, and the
+pages say which. Building and using autosteer on real machinery is at your own
+risk. Read [Safety and disclaimer](/safety/) before you start.
+:::
+
+## What is different
+
+<CardGrid>
+  <Card title="Implements" icon="puzzle">
+    Pictures of the implement on the map, a headland and line kept per
+    implement, U-turns worked out for front and trailed implements, and a GPS
+    on a trailed implement.
+
+    [Implements →](/implements/)
+
+  </Card>
+  <Card title="Driving the field" icon="random">
+    Obstacles you can go round or pass over, more U-turn choices, a way
+    through the headland at a dead end, and AutoSteer that stops before a hard
+    fence.
+
+    [Driving the field →](/field/)
+
+  </Card>
+  <Card title="Steering" icon="setting">
+    A wizard step that measures the steering, a tune on the line, a left and
+    right balance, and the line held when RTK is lost.
+
+    [Steering →](/steering/)
+
+  </Card>
+  <Card title="Screen and reports" icon="laptop">
+    Hide the buttons you never use, a tidier field card, bug reports with a
+    screenshot, and hand tests the app guides you through.
+
+    [Screen and reports →](/screen/)
+
+  </Card>
+</CardGrid>
+
+Every extra can be switched off on the [Fork Extras page](/about/fork-extras/):
+it then works the official way at that point.
+
+## Modules
+
+This fork comes with its own programs for the modules: the AiO v4.5 steer
+module with a web page, a Wi-Fi sprayer module with pressure and flow, and a
+seed drill module with 19 sections. They work with the official AgOpenWeb and
+with AgOpenGPS too. See [Modules](/modules/).
+
+## Repositories
+
+<CardGrid>
+  <LinkCard
+    title="renatorgr/AgOpenWeb"
+    description="The app: the official AgOpenWeb plus this fork's changes"
+    href="https://github.com/renatorgr/AgOpenWeb"
+  />
+  <LinkCard
+    title="renatorgr/Boards"
+    description="Firmware for the steer, sprayer and seed drill modules"
+    href="https://github.com/renatorgr/Boards"
+  />
+  <LinkCard
+    title="AgOpenGPS-Official/AgOpenWeb"
+    description="The official app this fork is built on"
+    href="https://github.com/AgOpenGPS-Official/AgOpenWeb"
+  />
+  <LinkCard
+    title="docs.agopenweb.org"
+    description="The official docs: install, connect, set up, drive"
+    href="https://docs.agopenweb.org"
+  />
+</CardGrid>
+
+## Want to help?
+
+- Every page has an **Edit page** link at the bottom: fix what is wrong or
+  unclear.
+- A problem with one of this fork's changes goes to this fork, not to
+  the official maintainers: see [Bug reports](/screen/bug-reports/).

@@ -1,0 +1,48 @@
+---
+title: Field tools
+description: Move a field drawn on a photo onto the ground, make a headland along the passes, see what is left to paint in an area, and closing a field safely.
+sidebar:
+  order: 5
+---
+
+The first three tools are **Field tools** on the
+[Fork Extras page](/about/fork-extras/). Switched off, they are hidden. A
+headland already made along the passes stays the field's headland.
+
+## Move the field instead
+
+A field drawn on a satellite photo is often a metre or two off the ground.
+
+1. Line the tractor up with the drawing using **GPS Offset Fix**.
+2. Press **Move the field instead**.
+3. Choose whether the tracks move too (**Move the tracks too**).
+
+The boundary, the obstacles (a tree stays a circle), the headland, the photo
+and, if chosen, the tracks move by the opposite of the offset. The offset goes
+back to 0 and the field is saved that way.
+
+Flags, recorded paths and the worked area stay where the GPS put them.
+
+## Headland along the passes
+
+**Field Builder › Headland › Along the Passes** makes a headland that is wide
+where the passes end, for the U-turns, and narrow at the sides. Enter the
+width at the ends and at the sides.
+
+A headland made this way can't be edited point by point. With
+[per implement](/implements/per-implement/) on, each implement is offered one
+in whole passes of its width.
+
+## Unpainted in an area
+
+On the field data card, **Unpainted in an area** shows what is still to paint
+inside an area you draw on the map: tap its corners, and double-tap the last
+one to close it.
+
+## Closing a field
+
+- Closing a field also stops a recorded path that is being driven or
+  recorded.
+- With no field open, the section buttons, their hotkeys and the work switch do
+  nothing, so no section can come on with no buttons on the screen to turn it
+  off.

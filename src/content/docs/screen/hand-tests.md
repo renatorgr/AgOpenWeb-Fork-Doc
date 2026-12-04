@@ -1,0 +1,60 @@
+---
+title: Guided hand tests
+description: Load a list of tests to do by hand, and the app shows each step, records how it went, and can set up the field, the profiles and the simulator for you.
+sidebar:
+  order: 4
+---
+
+Some changes can only be checked by hand: on the tractor, on the bench, in the
+simulator. This fork can **guide you through those tests**: load the list as a
+pack file, pick a test, and a window over the map shows each step. You say how
+each step went, and the result is kept.
+
+**You drive.** The guide never turns on AutoSteer, the sections or Bench, never
+switches the simulator, and never changes a steering setting.
+
+## Doing a test
+
+1. **File / Application Menu › Simulator › Hand Tests** opens the window, at the
+   top right of the map.
+2. **Load Tests…** picks a pack file (`.json`, 512 kB at most). It is kept and
+   read again at the next start.
+3. The list groups the tests by machine or place, with the minutes each takes
+   and the last result (✅ passed, ❌ failed, ⏹ stopped).
+4. Tap a test to start it. The window shows **Do** and **Should** for each
+   step, and the buttons **As Expected**, **Not as Expected** (opens a note),
+   **◀ Back**, **Note…** and **Stop Test**.
+5. At the end it asks **Passed** or **Failed**.
+
+- **Failed** offers a bug report with the title and description already
+  written: the test, the step it failed at, your note, and each step with what
+  you said of it.
+- **Done today** is one line to copy into a chat, such as
+  `Hand tests 30 Nov: 73 ✅, 60 ❌`.
+- While a test runs, what the app tells you (messages, alarms, AutoSteer on
+  and off) is noted with it, so a result says what the app did as well as what
+  you saw.
+
+## Tests the app sets up
+
+A test can ask the app to prepare it first. **Prepare** then, in order:
+
+- checks what the test needs (the simulator on, the real receiver, RTK fixed):
+  you switch these, the app only says what is missing;
+- loads the vehicle and tool profiles, and puts yours back when the test ends;
+- makes a **copy** of a field with the test's obstacles and lines drawn in it,
+  and opens it, with a new job if the test needs nothing painted;
+- sets the U-turn skip, chooses the line, and puts the simulator at the
+  test's start.
+
+**Nothing is ever drawn in your real fields**: only in a copy marked as made
+for the tests. Nothing is changed while AutoSteer is on or the real tractor
+moves. **I'll Set It Up** skips this, and you set it up yourself.
+
+## Results and the pack format
+
+Results are kept in `HandTests/results.jsonl` in the data folder, one line per
+test, never rewritten. The pack's format is described in the fork's
+[HAND_TESTS.md](https://github.com/renatorgr/AgOpenWeb/blob/implements-extras/Docs/HAND_TESTS.md).
+
+This is not on the Fork Extras page: it does nothing until a pack is loaded.

@@ -1,0 +1,85 @@
+---
+title: Tune the steering
+description: The steer wizard's Tune the Wheel Response step, Tune on Line on the AutoSteer page, each side's own Minimum To Move and the left and right balance, and the wheel speed.
+sidebar:
+  order: 2
+---
+
+Two tests, in this order:
+
+1. **Tune the Wheel Response** (in the steer wizard) finds how hard the module
+   must push the wheels: Minimum To Move, Max Limit and Proportional Gain.
+2. **Tune on Line** (on the AutoSteer page) then finds how the guidance should
+   steer onto the line: Steer Response, or Aggressiveness and Overshoot
+   Reduction.
+
+Nothing changes in your settings until you press **Use these values**.
+
+## Tune the Wheel Response
+
+A step of the **steer wizard**, after the Ackermann circle. It finds Minimum To
+Move, Max Limit and Proportional Gain by moving the wheels and measuring how
+they answer.
+
+- Engine at working speed, oil warm, wheels about straight, nobody near the
+  front wheels. Best while rolling slowly on open ground.
+- It first checks that **the stop works**: it asks you to turn the steering
+  wheel by hand, or switch the steer switch off, until the module lets go. With
+  no stop at the wheel set up, the only stop is the page's **Stop** button.
+- Then the wheels move by themselves for one to two minutes: small moves
+  first, then swings of up to 15°.
+- You can leave this step out with **Next**.
+
+It was first run on two tractors, standing still and at walking pace, and the
+Max Limit rules come from those runs.
+
+### Each side on its own
+
+Some steering does not answer the same way to each side: a single-rod cylinder
+turns the wheels faster one way, and a valve can need more to start one way
+than the other. The step measures each side and can set:
+
+- **Minimum To Move Right** and **Minimum To Move Left**, each side its own;
+- **Slow the Faster Side (%)**, which slows the faster side down to the other
+  one's speed.
+
+They are on the AutoSteer page, under the gains, and can be changed by hand.
+
+:::note[Needs this fork's steer module firmware]
+The steer module must know these two values: the
+[v4.5_AiO_WEB firmware](/modules/steer-module/) of 30 Nov 2026 or newer. With
+another firmware they stay at 0, the wizard says so, and the module steers as
+before.
+:::
+
+### Wheel speed
+
+**AutoSteer page › Speed › Wheel speed (°/s)** is how fast the steering turns
+the wheels. Tune the Wheel Response measures it, and the
+[warning to slow down before a U-turn](/field/u-turns/#slow-down-before-a-u-turn)
+uses it. 0 means not measured: a slow 15°/s is taken.
+
+## Tune on Line
+
+**AutoSteer page › Full › Tune on Line**.
+
+1. Drive with AutoSteer on, on a long straight line, at the speed you work at.
+   If you work at several speeds, use the fastest: a value found slower can
+   swing when you go faster.
+2. Press **Start**. You can press it before you are on the line: the first
+   value starts by itself once AutoSteer holds the line.
+3. For each value tried, the line moves 30 cm to the right and back, and the
+   time to get onto it without swinging past is measured.
+4. It proposes **Steer Response** (Pure Pursuit), or **Aggressiveness** and
+   **Overshoot Reduction** (Stanley), and says the speed they were found at.
+
+Your own values steer again when AutoSteer goes off, a turn comes, or you
+press **Stop**. Measure again when you work faster.
+
+## The results in the log
+
+The motor test, the maximum steering angle test and Tune the Wheel Response
+write what they found to the log as `[Steer wizard]` lines (the PWM that first
+moves each side, the wheel speed at each PWM, each gain tried, the locks
+reached). So a bug report holds the numbers. Every value is also kept in the
+[calibration history](/steering/calibration-history/).
