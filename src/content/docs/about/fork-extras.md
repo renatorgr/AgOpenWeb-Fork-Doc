@@ -12,7 +12,7 @@ build.
 
 ## How the switches behave
 
-![The top of the Fork Extras page: each extra with an On button, what it does on, and the official way when off](./img/fork-extras-page-top.png)
+![The whole Fork Extras page, scrolled to the end: each of the fork's extras with an On button, what it does when on, and the official way when off](./img/fork-extras-page.png)
 
 - Every extra is **on** at first, except the diagnostics line, which is off as
   in the official app.

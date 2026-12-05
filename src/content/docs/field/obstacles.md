@@ -76,6 +76,8 @@ is easily forgotten, and the drill ends up in the ditch):
 - **The tractor's wheels always keep out**, at the U-turn's distance from the
   boundary, as at the fence. Hard obstacles stay hard.
 
+![Tool Configuration, Type tab for a front sprayer boom: Front Fixed chosen, the front sprayer picture, and at the end Low obstacles (ditches) with Passes over low obstacles and what it does when on](./img/tool-type-front.png)
+
 In the simulator, an 8 m front boom with this on sprayed up to the ditch's edge,
 with the sections off over the ditch, where before it stopped 1.6 m short.
 

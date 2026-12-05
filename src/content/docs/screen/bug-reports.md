@@ -19,20 +19,36 @@ checked that the same problem happens in the official app.
 
 After **Create Bug Report**, the panel asks who the report is for:
 
-- **This version** (the first choice, named after this fork's maintainer):
-  1. **Save the Report** writes the title and description you typed into the
-     zip, and opens it in the browser to be saved on the device (it may ask
-     where).
-  2. **Open a Telegram Chat** opens a chat with this fork's maintainer, to send
-     the zip in.
-- **Official maintainers**: the panel says they are not this fork's
-  maintainer, then works as in the official app.
+![The whole Bug Report Dump panel after Create Bug Report: an example title and description, Send the report to with this version chosen, an example GitHub username, Take Screenshot, Add Screenshot or File, Send Report, and Save the Report](./img/bug-report-send.png)
+
+_In the app the first choice carries the fork maintainer's name; the picture
+shows the GitHub login instead._
+
+- **This version** (the first choice, chosen at first): **Send Report** sends
+  the report to this fork's maintainer.
+  - It becomes an issue on this fork's GitHub,
+    [renatorgr/AgOpenWeb](https://github.com/renatorgr/AgOpenWeb/issues).
+  - The zip is kept in a private place that only the maintainer can open. The
+    issue is public: it shows the title, the description, the app's version
+    and system, and the GitHub username if you give one. The zip never goes on
+    it, only a link that opens for the maintainer.
+  - A title and description help, but are not needed: on a tractor there is
+    often no time to type.
+  - A **GitHub username** or an **email** is needed, so the maintainer can
+    reply. An email goes only into the zip, never into the public issue.
+  - With no internet, the report waits in the app and is sent by itself when
+    the device is back online.
+  - A build of your own (with local changes, or not published on GitHub) can't
+    be sent. **Save the Report** writes the title and description into the zip
+    and opens it in the browser, to be saved on the device and sent another
+    way.
+- **Official maintainers**: the panel says they are the official project, not
+  this fork's maintainer, then works as in the official app (it asks for a
+  longer title and description).
 
 Screenshots and files added in the panel go into the zip either way.
 
 ## What this fork adds to a report
-
-![The Bug Report Dump panel with an example title and description, the Include the field's background image box and Create Bug Report](./img/bug-report-panel.png)
 
 - **Take Screenshot** adds a picture of the whole screen, as it is at that
   moment, without the Bug Report panel over it.

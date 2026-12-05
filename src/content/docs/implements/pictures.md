@@ -22,7 +22,7 @@ sections and U-turns work the same with it on or off.
 **Vehicle & Tool › Configure Tool… › Tool › Type › Picture on the map.** The
 list shows the pictures that fit the tool type (front, rear, trailing, TBT):
 
-![Tool Configuration, Type tab: Trailing chosen, Picture on the map set to the seed drill, and Painted area set to Texture of the work](./img/tool-type-picture.png)
+![Tool Configuration, Type tab, all of it: Trailing chosen, Picture on the map set to the seed drill, Painted area set to Texture of the work, and Passes over low obstacles](./img/tool-type-picture.png)
 
 - Seed drill, semi-mounted (3 m, 19 rows)
 - Front sprayer boom (8 m) + rear tank (600 L)
@@ -75,7 +75,7 @@ The pattern lies along the passes of the line in use.
 
 On **Vehicle & Tool › Configure Vehicle… › Vehicle**:
 
-![Vehicle Configuration: Machine brand set to Case IH with its colour, Wheels set to single wheels, and the front and rear tyre sizes typed in](./img/vehicle-brand-wheels.png)
+![Vehicle Configuration, Vehicle tab, all of it: Machine brand set to Case IH with its colour, Wheels set to single wheels, the front and rear tyre sizes typed in, then the hitch, wheelbase, track and antenna](./img/vehicle-brand-wheels.png)
 
 - **Machine brand**: pick the maker from the list to draw the tractor or
   harvester in its colour, or pick any colour.
@@ -85,6 +85,8 @@ On **Vehicle & Tool › Configure Vehicle… › Vehicle**:
 
 **Screen & Alerts › Display › Rolling Wheels** makes the tyres' tread move as
 the wheels roll.
+
+![The whole Screen & Alerts panel: Display with Rolling Wheels on, Guidance Bar, UI Size, VT & Web Cards, On-Screen Buttons and Alerts & Sounds](./img/screen-alerts.png)
 
 The tractor's tail lights sit on its mudguards and light up as brake lights
 when it slows down, and the 3-point links are drawn to the implement's pins.

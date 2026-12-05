@@ -18,6 +18,8 @@ first):
   pull on the steering.
 - The fix label shows how much is held, for example "GPS Fix, held 0.9 m".
 
+![Vehicle Configuration, GPS tab, all of it: Dual antenna on the left; on the right Single antenna, then RTK with RTK lost alarm, Alarm stops AutoSteer and Hold the line when RTK is lost set to On](./img/vehicle-gps.png)
+
 ![Drawing, top view of a tractor on its pass when RTK is lost and the position jumps 1 m sideways. Left, off: AutoSteer pulls the tractor 1 m off its pass. Right, on: the jump is taken out and the tractor stays on its pass, and when RTK is back the line goes back slowly.](./img/extra-rtk-hold.svg)
 
 _Drawing, not to scale: RTK lost on a pass, without and with the hold._
