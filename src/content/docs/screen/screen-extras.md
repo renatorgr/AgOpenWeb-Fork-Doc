@@ -55,22 +55,52 @@ Remaining… Reset trip):
   to paint, and Time left is that ground at the job's own pace, shown in a Pace
   row. The official Remaining is the boundary less the area worked, and its
   time left is at the speed times the whole implement.
+- **Work time and Sections on**, under Pace: Work time is the job's time
+  moving on or near the field, and Sections on its time with at least one
+  section on, in hours and minutes.
+  - Work time counts the U-turns, not the stops (a refill, a word with
+    someone) or a trip off the field. It is the time the Pace is worked out
+    from.
+  - Sections on counts wherever the tractor is, moving or not: a section on is
+    product going out.
+  - Both are kept with the job, so a job opened again goes on from them. Both
+    start again when the job's applied area is deleted.
 
-Fork Extras: **Field card beside the buttons**, **Rate counts the sections
-on**, **Ground left and time left**.
+### See-through and compact
+
+**Screen & Alerts › Field Card Background** (100 %, 75 %, 50 %, 25 %) sets
+how solid the card's background is, so the map shows through it:
+
+![The field data card at 50 %: the map shows through its background, and its words, with a light halo, still read. Rows Total, Worked, Remaining, Time left, Pace, Work time, Sections on, Overlap, Actual, Rate, Trip area and Trip distance, then Reset trip and Unpainted in an area side by side](./img/field-card-see-through.png)
+
+- Its words keep an outline and a halo in the card's own colour, so they
+  still read over the map. Its buttons stay solid.
+- Its rows are closer together, and **Reset trip** and **Unpainted in an
+  area** sit side by side, so the card is shorter and narrower at UI size
+  115 % and 150 %.
+- Where it still covers the roll gauge, the zoom buttons or the clock (150 % on
+  a short screen), those are hidden while it is open, as a solid card hid
+  them.
+- The area panel of **Unpainted in an area**, in the card's place, looks the
+  same.
+- 100 % is the card as it was.
+
+Fork Extras: **Field card beside the buttons**, **Field card see-through and
+compact**, **Rate counts the sections on**, **Ground left, time left and work
+time**.
 
 ## Line nudges told
 
 Every nudge of the line, and its reset, is told on the screen with the pass
 after it, for example "Line nudged 20 cm right: now 120 cm>", and written to
 the log. A line chosen that opens already nudged is told too, so a line that
-runs beside its passes all day is seen at once (_Next beta._)<!-- next-beta #479 -->.
+runs beside its passes all day is seen at once.
 
 ## Resume Job shows the work type
 
 Each job in **Resume Job** shows its work type (spraying, seeding…) under its
 status, as picked or typed at **New Job**. A job started without one says _No
-work type_ (_Next beta._)<!-- next-beta #469 -->.
+work type_.
 
 ## Speeds in km/h
 

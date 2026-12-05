@@ -15,7 +15,8 @@ In the official app, **10x** drives the simulated tractor ten times faster
 
 In this fork, 10x **runs time ten times faster at the speed shown**. Guidance,
 U-turns and sections work as at 1x, so a field is worked in a tenth of the
-time. The simulator bar shows "10× time".
+time. The simulator bar shows "10× time". The job's pace, and the time left
+worked out from it, are counted as at 1x.
 
 Fork Extras: **The simulator's 10x is a time-lapse** (switched only with the
 10x off).

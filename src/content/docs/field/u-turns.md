@@ -150,12 +150,6 @@ until AgOpenWeb closes, and the next field opened gets the last one used. With
 
 ## The first U-turn's side
 
-:::note[Next beta]
-<!-- next-beta #497 -->
-
-Not in the beta of 3 December 2026: it comes with the next one.
-:::
-
 - The first automatic U-turn on a line, from a pass with room on both sides,
   goes to the side whose next pass is still to do at that end, as the painted
   map shows. Before, it always turned away from the AB line, even onto a pass

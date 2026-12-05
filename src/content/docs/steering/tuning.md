@@ -84,12 +84,6 @@ press **Stop**. Measure again when you work faster.
 
 ### Try both modes
 
-:::note[Next beta]
-<!-- next-beta #541 -->
-
-Not in the beta of 3 December 2026: it comes with the next one.
-:::
-
 Tick **Try both modes, Pure Pursuit and Stanley, and suggest the better one**
 before **Start**:
 

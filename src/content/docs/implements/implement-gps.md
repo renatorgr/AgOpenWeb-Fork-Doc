@@ -57,7 +57,7 @@ _In the simulator, with a test sender playing the implement's board._
 - A dashed line on the map beside the model: where the implement really is.
 - One row per position in `ImplementGps/ImplementGps_<date>.csv` in the data
   folder, about 10 MB an hour. The app never deletes these files.
-- A bug report holds the last 5 minutes of that day's file (_Next beta._)<!-- next-beta #476 -->.
+- A bug report holds the last 5 minutes of that day's file.
 
 Only one board is followed: a second one sending on the same port is said on
 the card and not used.
@@ -74,12 +74,6 @@ of the tractor module's work switch:
   reads as **not in work**: the sections go off and a message says why.
 
 ## Move the line so the implement stays on it
-
-:::note[Next beta]
-<!-- next-beta #484 -->
-
-Not in the beta of 3 December 2026: it comes with the next one.
-:::
 
 On a slope the implement slides downhill. With this option, its own GPS
 measures by how much, and the tractor's line is moved the other way, so the
