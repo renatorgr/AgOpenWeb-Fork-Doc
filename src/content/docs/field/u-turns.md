@@ -151,6 +151,8 @@ until AgOpenWeb closes, and the next field opened gets the last one used. With
 ## The first U-turn's side
 
 :::note[Next beta]
+<!-- next-beta #497 -->
+
 Not in the beta of 3 December 2026: it comes with the next one.
 :::
 

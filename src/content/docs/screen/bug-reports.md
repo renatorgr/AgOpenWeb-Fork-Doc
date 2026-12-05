@@ -20,6 +20,8 @@ checked that the same problem happens in the official app.
 After **Create Bug Report**, the panel asks who the report is for:
 
 :::note[Next beta]
+<!-- next-beta #510 -->
+
 Sending to this fork's GitHub is not in the beta of 3 December 2026. In that
 beta, **Save the Report** saves the zip on the device, and a second button
 opens a Telegram chat with this fork's maintainer, to send the zip in.
@@ -70,7 +72,7 @@ Screenshots and files added in the panel go into the zip either way.
   addresses at the start and at each change, so a report says which link
   dropped.
 - With [Implement GPS](/implements/implement-gps/) on, the last 5 minutes of
-  its file (_Next beta._).
+  its file (_Next beta._)<!-- next-beta #476 -->.
 
 Fork Extras: **Bug report**. Switched off, the panel works as in the official
 app: no Take Screenshot, the background image always in, and Send Report to the

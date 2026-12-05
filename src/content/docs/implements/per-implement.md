@@ -6,6 +6,8 @@ sidebar:
 ---
 
 :::note[Next beta]
+<!-- next-beta #480 #481 -->
+
 Not in the beta of 3 December 2026: it comes with the next one.
 :::
 

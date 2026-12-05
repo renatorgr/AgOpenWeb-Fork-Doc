@@ -64,13 +64,13 @@ on**, **Ground left and time left**.
 Every nudge of the line, and its reset, is told on the screen with the pass
 after it, for example "Line nudged 20 cm right: now 120 cm>", and written to
 the log. A line chosen that opens already nudged is told too, so a line that
-runs beside its passes all day is seen at once (_Next beta._).
+runs beside its passes all day is seen at once (_Next beta._)<!-- next-beta #479 -->.
 
 ## Resume Job shows the work type
 
 Each job in **Resume Job** shows its work type (spraying, seeding…) under its
 status, as picked or typed at **New Job**. A job started without one says _No
-work type_ (_Next beta._).
+work type_ (_Next beta._)<!-- next-beta #469 -->.
 
 ## Speeds in km/h
 
