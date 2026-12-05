@@ -55,6 +55,13 @@ slow down to is shown (Fork Extras: **Slow down before a Go around bend**).
 The side the tractor goes round an obstacle is chosen for each pass on its
 own, once the obstacle is behind the tractor.
 
+**A fence corner in the way** (_Next beta._): where a corner or a spike of a
+hard fence comes over a pass, and the implement does not fit past it, the pass
+goes round it in the same way and the rest of the pass is worked. Before, the
+pass ended there with a U-turn. This is for a corner up to 60 m long with 20 m
+of the pass clear before and after it; with no room to go round, the pass ends
+there as before.
+
 ## Hard, low or soft
 
 Tap an obstacle's level in the list to go **Hard → Low → Soft**.

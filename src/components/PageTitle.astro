@@ -1,0 +1,38 @@
+---
+import Default from '@astrojs/starlight/components/PageTitle.astro';
+import { latestBeta, longDate } from '../fork-status';
+
+// Under each page's title: when the page was last changed, and which beta is
+// out, so a reader can tell whether the page and the beta they run match.
+const route = Astro.locals.starlightRoute;
+const updated = route.lastUpdated;
+const body = route.entry.body ?? '';
+const hasNext = body.includes('Next beta');
+---
+
+<Default />
+<p class="page-dates" data-pagefind-ignore>
+  {updated && <>Page updated {longDate(updated)}. </>}
+  Latest beta:{' '}
+  <a href="https://github.com/renatorgr/AgOpenWeb/releases/tag/beta">
+    {longDate(latestBeta.date)}
+  </a>
+  .
+  {hasNext && (
+    <>
+      {' '}
+      What is marked <strong>Next beta</strong> is not in it yet.
+    </>
+  )}
+</p>
+
+<style>
+  .page-dates {
+    margin-top: 0.5rem;
+    font-size: var(--sl-text-sm);
+    color: var(--sl-color-gray-3);
+  }
+  .page-dates a {
+    color: inherit;
+  }
+</style>

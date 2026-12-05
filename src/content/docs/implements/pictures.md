@@ -90,3 +90,12 @@ the wheels roll.
 
 The tractor's tail lights sit on its mudguards and light up as brake lights
 when it slows down, and the 3-point links are drawn to the implement's pins.
+
+The GPS antenna is drawn on the tractor (_Next beta._), where **Configure
+Vehicle… › Vehicle › Antenna** puts it: _Antenna pivot_ ahead of the rear axle
+and _Antenna offset_ to the side. With **Dual GPS** on and the antenna set off
+the centre line, the second one is drawn as far to the other side, as two
+antennas side by side are usually mounted. The height is not drawn: the map is
+the ground seen from above.
+
+![Close up of the Case-red tractor on the map with Dual GPS on: two small GPS antennas, black on grey plates, one each side of the cab, 0.75 m from the centre line](./img/map-gps-antennas.png)

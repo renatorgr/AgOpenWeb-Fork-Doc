@@ -67,7 +67,7 @@ uses it. 0 means not measured: a slow 15°/s is taken.
 
 **AutoSteer page › Full › Tune on Line**.
 
-![The Tune on the Line panel: status Ready, what to do now, and the Start, Stop, Use these values and Keep old values buttons](./img/steering-tune-on-line.png)
+![The Tune on the Line panel: status Ready, what to do now, the Try both modes tick (ticked), the Start, Stop, Use these values and Keep old values buttons, and what to do](./img/steering-tune-on-line.png)
 
 1. Drive with AutoSteer on, on a long straight line, at the speed you work at.
    If you work at several speeds, use the fastest: a value found slower can
@@ -81,6 +81,31 @@ uses it. 0 means not measured: a slow 15°/s is taken.
 
 Your own values steer again when AutoSteer goes off, a turn comes, or you
 press **Stop**. Measure again when you work faster.
+
+### Try both modes
+
+:::note[Next beta]
+Not in the beta of 3 December 2026: it comes with the next one.
+:::
+
+Tick **Try both modes, Pure Pursuit and Stanley, and suggest the better one**
+before **Start**:
+
+- Your own mode is tuned first, then the other one at the same speed, from
+  your values for it. It takes about twice as long.
+- The panel says which mode it is measuring now (for example "both modes:
+  Stanley now"), and at the end which one it chose.
+- The better one: first, a value that gets onto the line on both moves (out
+  and back) beats one that only came back; then the clearly quicker one; then
+  the one that goes less past the line; then the one with fewer swings. About
+  the same keeps your own mode.
+- **Use these values** sets the chosen mode too, with its values. The other
+  mode's settings are left as they were.
+- U-turns, the way onto a pass, contour and recorded paths keep steering with
+  your own mode while it runs.
+
+Each mode's run is kept in the
+[calibration history](/steering/calibration-history/), and the comparison too.
 
 ## The results in the log
 

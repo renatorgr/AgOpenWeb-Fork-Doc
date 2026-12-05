@@ -15,14 +15,15 @@ What this adds:
 
 - The implement is drawn as a picture of the real machine, to scale, in the
   colour you choose.
-- Each implement keeps its own headland, U-turn skip and line in each field.
+- Each implement keeps its own headland, U-turn skip and line in each field
+  (_Next beta._)
 - A front implement (a front boom, a header) stays on the pass round a bend,
   and U-turns can be planned for where it goes.
 - A trailed implement gets U-turns that bring it square onto the next pass
   sooner, and the map holds it where its drawbar touches a tyre.
 - A trailed implement can carry its own GPS: the app draws where it really is,
   and can move the tractor's line so the implement stays on its pass on a
-  slope.
+  slope (_Next beta._).
 - A boom high above the ground can pass over a ditch: see
   [Low obstacles](/field/obstacles/#low-obstacles-a-boom-over-a-ditch).
 

@@ -12,8 +12,15 @@ from GitHub.
 
 - It has the same files as the official beta.
 - Its title says when it was built and from which commit.
-- It is built by hand, not on a schedule, once the changes in it have had a
-  clean night of simulated jobs.
+- It is built by hand, not on a schedule, usually once the changes in it have
+  had a clean night of simulated jobs.
+
+## Do these pages match your beta?
+
+These pages follow this fork's code, which is often a few days ahead of the
+beta. Under each page's title is the date the page was last changed and the
+date of the latest beta. What the latest beta does not have yet is marked
+**Next beta**. When a new beta is out, those marks go.
 
 :::caution[Links to the official downloads]
 The official docs and the app's own README point to the official releases.

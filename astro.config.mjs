@@ -108,6 +108,7 @@ export default defineConfig({
         MarkdownContent: './src/components/MarkdownContent.astro',
         SocialIcons: './src/components/SocialIcons.astro',
         Banner: './src/components/ForkBanner.astro',
+        PageTitle: './src/components/PageTitle.astro',
       },
       customCss: [
         '@fontsource-variable/source-sans-3',

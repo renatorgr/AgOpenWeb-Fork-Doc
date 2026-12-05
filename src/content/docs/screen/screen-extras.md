@@ -59,6 +59,19 @@ Remaining… Reset trip):
 Fork Extras: **Field card beside the buttons**, **Rate counts the sections
 on**, **Ground left and time left**.
 
+## Line nudges told
+
+Every nudge of the line, and its reset, is told on the screen with the pass
+after it, for example "Line nudged 20 cm right: now 120 cm>", and written to
+the log. A line chosen that opens already nudged is told too, so a line that
+runs beside its passes all day is seen at once (_Next beta._).
+
+## Resume Job shows the work type
+
+Each job in **Resume Job** shows its work type (spraying, seeding…) under its
+status, as picked or typed at **New Job**. A job started without one says _No
+work type_ (_Next beta._).
+
 ## Speeds in km/h
 
 Speeds, and the messages that mention one, read **km/h** as they did before

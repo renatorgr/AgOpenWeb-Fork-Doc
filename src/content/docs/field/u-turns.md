@@ -148,6 +148,20 @@ Switched off (Fork Extras: **U-turn skip kept per field**), the choice is kept
 until AgOpenWeb closes, and the next field opened gets the last one used. With
 [per implement](/implements/per-implement/) on, each implement keeps its own.
 
+## The first U-turn's side
+
+:::note[Next beta]
+Not in the beta of 3 December 2026: it comes with the next one.
+:::
+
+- The first automatic U-turn on a line, from a pass with room on both sides,
+  goes to the side whose next pass is still to do at that end, as the painted
+  map shows. Before, it always turned away from the AB line, even onto a pass
+  already worked. With no map, or both sides alike, it still turns away
+  from the AB line.
+- The side picked with the U-turn arrow is kept when AutoSteer goes off (a
+  pressure kickout as you press the arrow, say), for a turn not started yet.
+
 ## Slow down before a U-turn
 
 A sound, and the speed to slow down to, when the steering would take the

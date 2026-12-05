@@ -5,6 +5,10 @@ sidebar:
   order: 3
 ---
 
+:::note[Next beta]
+Not in the beta of 3 December 2026: it comes with the next one.
+:::
+
 In the official app a field has one headland, one U-turn skip choice and one
 chosen line, whatever implement you work it with. Work a field with an 8 m
 sprayer and then with a 3 m drill, and the drill gets the sprayer's headland:

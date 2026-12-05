@@ -19,6 +19,12 @@ checked that the same problem happens in the official app.
 
 After **Create Bug Report**, the panel asks who the report is for:
 
+:::note[Next beta]
+Sending to this fork's GitHub is not in the beta of 3 December 2026. In that
+beta, **Save the Report** saves the zip on the device, and a second button
+opens a Telegram chat with this fork's maintainer, to send the zip in.
+:::
+
 ![The whole Bug Report Dump panel after Create Bug Report: an example title and description, Send the report to with this version chosen, an example GitHub username, Take Screenshot, Add Screenshot or File, Send Report, and Save the Report](./img/bug-report-send.png)
 
 _In the app the first choice carries the fork maintainer's name; the picture
@@ -64,7 +70,7 @@ Screenshots and files added in the panel go into the zip either way.
   addresses at the start and at each change, so a report says which link
   dropped.
 - With [Implement GPS](/implements/implement-gps/) on, the last 5 minutes of
-  its file.
+  its file (_Next beta._).
 
 Fork Extras: **Bug report**. Switched off, the panel works as in the official
 app: no Take Screenshot, the background image always in, and Send Report to the
