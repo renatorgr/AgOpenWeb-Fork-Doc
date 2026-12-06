@@ -2,7 +2,7 @@
 title: Front and trailed implements
 description: A front implement kept on the line round bends, U-turns planned for where a front or trailed implement goes, the green path drawn for the implement, and an S onto a line beside a hard fence.
 sidebar:
-  order: 4
+  order: 5
 ---
 
 AutoSteer steers the tractor's rear axle onto the line. An implement on the

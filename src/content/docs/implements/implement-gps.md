@@ -2,7 +2,7 @@
 title: A GPS on a trailed implement
 description: An AiO board with its own GPS on a trailed implement - where the implement really is, its work sensor as the work switch, and the tractor's line moved so the implement stays on its pass on a slope.
 sidebar:
-  order: 5
+  order: 6
 ---
 
 AgOpenWeb works out where a trailed implement is from the tractor's position

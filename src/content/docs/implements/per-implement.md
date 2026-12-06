@@ -2,7 +2,7 @@
 title: Headland, skip and line per implement
 description: Each implement keeps its own headland, U-turn skip and chosen line in each field, and an implement with no headland of its own is offered one in whole passes of its width.
 sidebar:
-  order: 3
+  order: 4
 ---
 
 In the official app a field has one headland, one U-turn skip choice and one

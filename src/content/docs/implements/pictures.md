@@ -17,6 +17,9 @@ All of this is the **Map drawings** extra on the
 [Fork Extras page](/about/fork-extras/). It only changes the drawing: guidance,
 sections and U-turns work the same with it on or off.
 
+Every implement picture, every maker's colour, the wheels and the painted area
+looks are shown in the [Picture gallery](/implements/picture-gallery/).
+
 ## The implement's picture
 
 **Vehicle & Tool › Configure Tool… › Tool › Type › Picture on the map.** The
