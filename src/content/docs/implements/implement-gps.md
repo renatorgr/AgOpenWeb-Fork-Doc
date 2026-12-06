@@ -18,6 +18,7 @@ board of its own, and:
 3. move the tractor's line so the implement stays on its pass.
 
 Each of these is a separate option. Only the third one changes the steering.
+What it measured while sowing: [Drill GPS test results](/implements/implement-gps-results/).
 
 :::note[Trailed implements only]
 This is for a tool of type **Trailing** (Configure Tool… › Tool › Type).
@@ -96,9 +97,11 @@ drive a straight pass both ways on level ground: the card should read about 0.
 A wrong measure moves the line by that much.
 :::
 
-Replaying a day's file from a 3 m drill: the drill's error went from 5.1 cm
-on average to 0.8 cm, and the time it was more than 10 cm off from 15.5 % to
-3.9 %. It has not been driven on a tractor yet.
+Replaying a day's file from a 3 m drill: the drill's error went from 3.8 cm
+on average to 0.4 cm, and the time it was more than 10 cm off from 10.0 % to
+3.7 %. It has not been driven on a tractor yet. The antennas' places, the
+charts of both days of sowing and what else the logs showed are on
+[Drill GPS test results](/implements/implement-gps-results/).
 
 ## Security
 

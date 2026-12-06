@@ -32,4 +32,5 @@ Try its page in the [simulator](https://renatorgr.github.io/Boards/seeder/).
 
 A second AiO board on the drill, in its Implement role, gives the drill's own
 position and a work sensor (a wheel that lifts with the drill). See
-[A GPS on a trailed implement](/implements/implement-gps/).
+[A GPS on a trailed implement](/implements/implement-gps/) and what it
+measured while sowing: [Drill GPS test results](/implements/implement-gps-results/).
