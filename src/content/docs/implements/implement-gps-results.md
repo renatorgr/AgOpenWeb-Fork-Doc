@@ -18,14 +18,18 @@ so far, on sloping fields.
 
 ## The two days at a glance
 
-|                                       | 3 Dec 2026                                 | 5 Dec 2026                               |
-| ------------------------------------- | ------------------------------------------ | ---------------------------------------- |
-| Sowing measured                       | 72 min, 7.9 km of straight passes          | 7 min, 890 m on two passes               |
-| Drill's average offset from the model | 3.8 cm left                                | 1.2 cm left                              |
-| More than 5 cm off                    | 45.5 % of the time                         | 14.3 % of the time                       |
-| More than 10 cm off                   | 10.0 % of the time                         | 5 readings in 4,105                      |
-| Slide for each degree of side slope   | 0.8 cm downhill                            | 1.0 cm downhill                          |
-| With line shift (replayed)            | 0.4 cm; 15.1 % over 5 cm; 3.7 % over 10 cm | 0.1 cm; 4.3 % over 5 cm; none over 10 cm |
+|                                       | 3 Dec 2026                        | 5 Dec 2026                 |
+| ------------------------------------- | --------------------------------- | -------------------------- |
+| Sowing measured                       | 72 min, 7.9 km of straight passes | 7 min, 890 m on two passes |
+| Slide for each degree of side slope   | 0.8 cm downhill                   | 1.0 cm downhill            |
+| **Without (as sown)**                 |                                   |                            |
+| Drill's average offset from the model | 3.8 cm left                       | 1.2 cm left                |
+| More than 5 cm off                    | 45.5 % of the time                | 14.3 % of the time         |
+| More than 10 cm off                   | 10.0 % of the time                | 5 readings in 4,105        |
+| **With line shift (replayed)**        |                                   |                            |
+| Drill's average offset from the model | 0.4 cm left                       | 0.1 cm left                |
+| More than 5 cm off                    | 15.1 % of the time                | 4.3 % of the time          |
+| More than 10 cm off                   | 3.7 % of the time                 | none                       |
 
 Only straight passes count, with AutoSteer on, both receivers RTK fixed and
 the drill in work. Both days use the tractor's roll zero found from the field
