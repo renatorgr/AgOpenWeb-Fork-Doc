@@ -61,7 +61,9 @@ lengths and the width first.
 
 **Colour on the map** gives the picture a plain colour from a list, or any
 colour you pick. The two pictures drawn from photos (the seed drill and the
-front sprayer) keep their own colours.
+front sprayer) keep their own colours. A combine's header left on the first
+entry, **The combine's colour**, is drawn in the combine's colour (**Vehicle ›
+Machine brand**). (_Next beta._)<!-- next-beta #581 -->
 
 ## The look of the work
 

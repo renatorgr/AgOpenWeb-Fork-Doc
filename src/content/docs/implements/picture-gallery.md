@@ -122,12 +122,16 @@ its colour** for any other colour.
 
 ### Combines
 
-![The same combine with a red grain header in eight colours: no brand (grey), Case IH, Claas, Deutz-Fahr, Fendt, John Deere, Massey Ferguson and New Holland yellow](./img/gallery/colours-harvester.jpg)
+![The same combine with a grain header in eight colours, each header in its combine's colour: no brand (grey, with a red header), Case IH red, Claas green, Deutz-Fahr light green, Fendt dark green, John Deere green, Massey Ferguson red and New Holland yellow](./img/gallery/colours-harvester.jpg)
 
 New Holland paints its tractors blue and its combines yellow, so a New Holland
 combine is drawn in the maker's yellow, Pantone 123 C. (_Next beta._)<!-- next-beta #581 -->
 
-The header keeps the implement's colour (**Colour on the map** in the tool).
+Makers paint their headers as their combines, so a header is drawn in its
+combine's colour while the header's **Colour on the map** is left on the first
+entry, which the list then calls **The combine's colour**. Pick another colour
+for a header of another make. A combine with no brand keeps a red header.
+(_Next beta._)<!-- next-beta #581 -->
 
 ### Articulated tractors
 
