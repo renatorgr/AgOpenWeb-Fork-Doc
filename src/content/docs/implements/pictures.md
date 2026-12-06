@@ -49,7 +49,11 @@ lengths and the width first.
 - **Reversible implements change side by themselves.** A reversible plough
   turns over as each U-turn starts, and a centre-pivot mower swings to the
   other side, from the pass and the way the last turn went. There is no
-  setting for it. The painted strip stays where the tool settings put it.
+  setting for it. The painted strip follows them: the plough paints beside the
+  tractor's middle, towards the land not ploughed yet, and the mower paints
+  the strip it cuts (_Next beta._)<!-- next-beta #580 -->. With **Map
+  drawings** off, the strip is where the tool settings put it, as in the
+  official app.
 - With no picture for the tool and vehicle type, the map shows the section
   bars, as in the official app.
 
