@@ -30,6 +30,8 @@ they answer.
   no stop at the wheel set up, the only stop is the page's **Stop** button.
 - Then the wheels move by themselves for one to two minutes: small moves
   first, then swings of up to 15°.
+- With Max Limit under 50 it does not start, and says why: the module is
+  always sent at least 50. (_Next beta._)<!-- next-beta #584 -->
 - You can leave this step out with **Next**.
 
 It was first run on two tractors, standing still and at walking pace, and the

@@ -57,7 +57,10 @@ _In the simulator, with a test sender playing the implement's board._
 
 - A dashed line on the map beside the model: where the implement really is.
 - One row per position in `ImplementGps/ImplementGps_<date>.csv` in the data
-  folder, about 10 MB an hour. The app never deletes these files.
+  folder, about 10 MB an hour. The app never deletes these files. Its last
+  column, `tractor_checks`, says if the tractor's fix was good (`ok`) or its
+  RTK corrections too old (`old_corrections`); only good fixes move the line.
+  (_Next beta._)<!-- next-beta #597 -->
 - A bug report holds the last 5 minutes of that day's file.
 
 Only one board is followed: a second one sending on the same port is said on

@@ -37,6 +37,9 @@ goes off with the alarm.
   does not go off at a bend with the tractor on the line.
 - The same is done for a hard obstacle ahead of the implement, and for an
   implement already inside one while off the line.
+- In a U-turn too, an implement already inside a hard obstacle takes AutoSteer
+  off. The implement is looked at every 0.25 m, and a trailed one is followed
+  along the curve as it is pulled. (_Next beta._)<!-- next-beta #582 -->
 
 ## No line outside a hard boundary
 

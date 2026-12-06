@@ -102,6 +102,14 @@ Each job in **Resume Job** shows its work type (spraying, seeding…) under its
 status, as picked or typed at **New Job**. A job started without one says _No
 work type_.
 
+## Vehicle & Tool starts on the profiles in use
+
+The lists of **Vehicle & Tool** start on the vehicle and tool profiles in use
+each time it opens, and follow them when another screen, a hand test or **New**
+loads another. Before, a list could stay on a profile picked on an earlier
+visit, and **Configure Tool…** loaded that one instead of the one in use.
+(_Next beta._)<!-- next-beta #598 -->
+
 ## Speeds in km/h
 
 Speeds, and the messages that mention one, read **km/h** as they did before
@@ -138,4 +146,6 @@ Fork Extras: **Web cards**.
 With a boundary curve and its extra guidelines, the map drew 7 frames a second
 on an older PC, and the screen froze. Long lines are now drawn with only the
 points that show, and a guideline that doesn't enter the field is not drawn.
+One that crosses only a narrow strip of the field is drawn.
+(_Next beta._)<!-- next-beta #600 -->
 This has no switch.
