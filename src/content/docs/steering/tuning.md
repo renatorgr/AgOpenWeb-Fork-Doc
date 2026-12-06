@@ -59,7 +59,9 @@ before.
 **AutoSteer page › Speed › Wheel speed (°/s)** is how fast the steering turns
 the wheels. Tune the Wheel Response measures it, and the
 [warning to slow down before a U-turn](/field/u-turns/#slow-down-before-a-u-turn)
-uses it. 0 means not measured: a slow 15°/s is taken.
+and the [simulator](/screen/simulator/#the-tractor-of-the-vehicle-profile)
+(_Next beta._)<!-- next-beta #573 --> use it. 0 means not measured: a slow
+15°/s is taken.
 
 ![The AutoSteer page with Full open and the Speed tab chosen: Manual turns, Manual turns speed, Min and Max steer speed, and Wheel speed (°/s) at 0, not measured yet](./img/autosteer-speed.png)
 

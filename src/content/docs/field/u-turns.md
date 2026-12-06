@@ -158,6 +158,30 @@ until AgOpenWeb closes, and the next field opened gets the last one used. With
 - The side picked with the U-turn arrow is kept when AutoSteer goes off (a
   pressure kickout as you press the arrow, say), for a turn not started yet.
 
+## No U-turn tighter than the tractor steers
+
+:::note[Next beta]
+<!-- next-beta #572 #574 -->
+
+Not in the beta of 5 December 2026: it comes with the next one.
+:::
+
+AutoSteer never steers past **Max Steer Angle**, so the tightest turn the
+tractor makes is its wheelbase over the tangent of that angle: a 2.7 m
+wheelbase at 23° turns no tighter than 6.4 m.
+
+- A **U-turn radius** set tighter than that is refused, for an automatic or a
+  manual U-turn: no U-turn is planned, the sound of a U-turn that can't be
+  made plays once, and the message says which radius to set, for example "No
+  U-turn: the U-turn radius of 4.3 m is tighter than AutoSteer steers this
+  tractor (…). Set the U-turn radius to 6.4 m or more - take over manually".
+- Before, such a turn was planned anyway: the wheels stayed at the maximum
+  angle and the tractor ran wide of the turn.
+- Change the U-turn radius, the Max Steer Angle or the wheelbase, and the
+  U-turn is planned again.
+- [Go around](/field/obstacles/#going-round) bends already keep to the same
+  limit.
+
 ## Slow down before a U-turn
 
 A sound, and the speed to slow down to, when the steering would take the

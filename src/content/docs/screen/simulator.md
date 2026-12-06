@@ -21,6 +21,28 @@ worked out from it, are counted as at 1x.
 Fork Extras: **The simulator's 10x is a time-lapse** (switched only with the
 10x off).
 
+## The tractor of the vehicle profile
+
+:::note[Next beta]
+<!-- next-beta #573 #575 -->
+
+Not in the beta of 5 December 2026: it comes with the next one.
+:::
+
+The official simulator turns as a 2 m tractor with very fast wheels (180°/s),
+whatever the vehicle profile, so it turns tighter than the real tractor.
+
+In this fork the simulator drives the tractor of the vehicle profile:
+
+- it turns with the profile's **wheelbase**;
+- its wheels move at the measured
+  [Wheel speed](/steering/tuning/#wheel-speed) (a slow 15°/s when not
+  measured);
+- its position comes from the **antenna**, as a real receiver's does.
+
+The map's front wheels and the steer bar show the wheels as they are turned;
+the simulator bar keeps the angle asked.
+
 ## Bench
 
 ![The simulator bar: SIM, GPS, RST, the steering slider, the speed with its arrows, Stop, 10x and the reverse button](./img/simulator-bar.png)

@@ -69,6 +69,9 @@ implement goes, not where the tractor's rear axle goes:
 
 Only the drawing changes. The turn itself follows the setting below.
 
+With Fork Extras › **Map drawings** off, the green path is drawn for the
+tractor, as the official app does (_Next beta._)<!-- next-beta #577 -->.
+
 ## U-turns planned for the implement
 
 **Configure Tool… › U-Turn › U-turns planned for.** The choices depend on the
