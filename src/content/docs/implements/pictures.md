@@ -90,7 +90,9 @@ On **Vehicle & Tool › Configure Vehicle… › Vehicle**:
   harvester in its colour, or pick any colour.
 - **Wheels**: single wheels, or dual wheels at the front, the rear or both.
 - **Tyres, as written on them**: type the sizes printed on the front and rear
-  tyres (for example 540/65R38), and the wheels are drawn that size.
+  tyres (for example 540/65R38), and the wheels are drawn that size. On a
+  combine, Front is the drive wheels and Rear the steering wheels; on an
+  articulated tractor, each half's tyres. (_Next beta._)<!-- next-beta #606 -->
 - **Cab roof, 0 for the picture's own**: the roof's **Width**, **Length**
   and **Back edge ahead of the rear axle**. With a width and a length, the
   tractor is drawn with its roof at that size, the cab's base a little wider
@@ -98,7 +100,8 @@ On **Vehicle & Tool › Configure Vehicle… › Vehicle**:
   the track wide whatever the tractor. A tractor only.
 
 **Screen & Alerts › Display › Rolling Wheels** makes the tyres' tread move as
-the wheels roll.
+the wheels roll. Off, the tyres look the same, standing still, and the drive
+tyres' lugs point the way they drive. (_Next beta._)<!-- next-beta #606 -->
 
 ![The whole Screen & Alerts panel: Display with Rolling Wheels on, Guidance Bar, UI Size, Field Card Background at 50 %, VT & Web Cards, On-Screen Buttons and Alerts & Sounds](./img/screen-alerts.png)
 

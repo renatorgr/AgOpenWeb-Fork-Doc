@@ -145,9 +145,12 @@ for a header of another make. A combine with no brand keeps a red header.
 
 ![A combine with single and with dual front wheels, and an articulated tractor with single and with dual wheels](./img/gallery/wheels-harvester-articulated.jpg)
 
-On a tractor, the tyre sizes typed in **Tyres, as written on them** set how
-wide and tall the wheels are drawn. These pictures use 480/65R28 at the front
-and 600/65R38 at the rear.
+The tyre sizes typed in **Tyres, as written on them** set how wide and tall
+the wheels are drawn: on a tractor, and on a combine and an articulated
+tractor too (_Next beta._)<!-- next-beta #606 -->. These pictures use
+480/65R28 and 600/65R38 on the tractor, 800/70R32 drive and 600/65R28
+steering tyres on the combine, and 710/70R42 all round on the articulated
+tractor.
 
 ## Painted area
 

@@ -37,6 +37,9 @@ _An example pack, made for these pages._
 - **Failed** offers a bug report with the title and description already
   written: the test, the step it failed at, your note, and each step with what
   you said of it.
+- **Bug Report** opened from the menu while a test is being done is filled
+  with that test, at the step it is on. Words you typed there are kept.
+  (_Next beta._)<!-- next-beta #602 -->
 - **Done today** is one line to copy into a chat, such as
   `Hand tests 30 Nov: 73 ✅, 60 ❌`.
 - While a test runs, what the app tells you (messages, alarms, AutoSteer on

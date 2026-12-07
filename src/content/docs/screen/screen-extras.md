@@ -96,6 +96,10 @@ after it, for example "Line nudged 20 cm right: now 120 cm>", and written to
 the log. A line chosen that opens already nudged is told too, so a line that
 runs beside its passes all day is seen at once.
 
+Notes at the same moment are all shown, joined, and a nudge reads as the pass
+label shows it: the side as the driver sees it, in inches with imperial units.
+(_Next beta._)<!-- next-beta #601 -->
+
 ## Resume Job shows the work type
 
 Each job in **Resume Job** shows its work type (spraying, seeding…) under its
@@ -109,6 +113,14 @@ each time it opens, and follow them when another screen, a hand test or **New**
 loads another. Before, a list could stay on a profile picked on an earlier
 visit, and **Configure Tool…** loaded that one instead of the one in use.
 (_Next beta._)<!-- next-beta #598 -->
+
+## A screen reloads after an update
+
+A screen left open while the app is updated (the tablet's browser, a second
+screen) loads the new page by itself, so it never reads the new app's data
+with the old page. A restart of the same version changes nothing. Screens
+opened before this update still need one reload by hand.
+(_Next beta._)<!-- next-beta #608 -->
 
 ## Speeds in km/h
 
@@ -138,6 +150,8 @@ cards beside the map.
   network. A module found is asked for its own name, so it is listed by name.
 - Each card has a zoom button, and its header buttons are big enough to hit in
   a moving cab.
+- A search that can't finish shows what it found so far and says _The search
+  did not finish_. (_Next beta._)<!-- next-beta #605 -->
 
 Fork Extras: **Web cards**.
 
