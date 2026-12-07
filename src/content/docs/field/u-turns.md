@@ -193,3 +193,16 @@ With the implement already nearer a hard boundary than the U-turn distance (a
 pass along the fence), the manual U-turn button did nothing, even to turn away
 from the fence. Now the turn is made as long as the implement stays inside the
 boundary.
+
+## The official app's new U-turn planner
+
+The official app is building a new U-turn planner that will replace today's
+U-turns. It can be tried in this fork with Fork Extras: **U-turns by the new
+planner (being built, for testing)**.
+
+- **Off at first**, as in the official app. It changes the next time AgOpenWeb
+  starts.
+- On, it makes the automatic and manual U-turns.
+- **For the simulator only.** Not for the field yet: two AutoSteer guards stand
+  aside with it (an obstacle ahead with no turn before it, and a line joined in
+  the headland that runs out of the field).

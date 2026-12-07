@@ -52,9 +52,9 @@ Screenshots and files added in the panel go into the zip either way.
 
 - **Take Screenshot** adds a picture of the whole screen, as it is at that
   moment, without the Bug Report panel over it.
-- **The field's background photo is left out** unless **Include the field's
-  background image** is ticked. It can be 10 MB or more, and is rarely what a
-  bug is about.
+- **The field's background photo is left out**, whatever its file is called,
+  unless **Include the field's background image** is ticked. It can be 10 MB or
+  more, and is rarely what a bug is about.
 - **What you were told**: every message shown, alarm sound, module message and
   dialog (with the button pressed) is in the log as a `[Screen]` line. A
   message sent with no screen connected says so, and an answer names its
@@ -72,3 +72,28 @@ Screenshots and files added in the panel go into the zip either way.
 Fork Extras: **Bug report**. Switched off, the panel works as in the official
 app: no Take Screenshot, the background image always in, and Send Report to the
 official maintainers.
+
+## The whole day's logs
+
+A report holds only the last 5 minutes of GPS positions and the last lines of
+the log, and a report is not always made within 5 minutes of what went wrong.
+So this fork keeps the whole day:
+
+- Every GPS position and every line of the log go to the `DayLogs` folder in
+  the data folder, a file a day (`gps_<date>.csv`, `log_<date>.txt`). The GPS
+  rows also have `sats`, `hdop` and `rtk_hold_m` at the end.
+- A report sent to the fork's maintainer takes everything written since the
+  last report sent (with none sent yet, today's), and the implement's GPS file
+  too. Send one at the end of each job and it holds the whole job.
+- Limits: a report takes at most about 40 MB of them, the newest kept, and
+  what does not fit waits for the next report; a day's file stops at 256 MB;
+  the folder is kept under 2 GB by deleting whole days, oldest first; nothing
+  is written with under 512 MB free on the disk.
+- A file attached that would make the report larger than the 50 MB the report
+  service takes is refused.
+- A report holding them is not sent to the official maintainers: make it
+  again to send it there.
+
+Fork Extras: **Whole day's logs kept, and sent with a report** (on at first).
+Off, nothing is kept and a report has the last 5 minutes, as in the official
+app.

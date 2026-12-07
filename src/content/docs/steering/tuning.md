@@ -29,7 +29,8 @@ they answer.
   wheel by hand, or switch the steer switch off, until the module lets go. With
   no stop at the wheel set up, the only stop is the page's **Stop** button.
 - Then the wheels move by themselves for one to two minutes: small moves
-  first, then swings of up to 15°.
+  first, then swings of up to 20° from where they started. Wheels that go on
+  past 22° stop the test.
 - With Max Limit under 50 it does not start, and says why: the module is
   always sent at least 50.
 - You can leave this step out with **Next**.
@@ -83,7 +84,9 @@ and the [simulator](/screen/simulator/#the-tractor-of-the-vehicle-profile) use i
    **Overshoot Reduction** (Stanley), and says the speed they were found at.
 
 Your own values steer again when AutoSteer goes off, a turn comes, or you
-press **Stop**. Measure again when you work faster.
+press **Stop**. Closing the panel stops the run too, and so does a change to
+the dead zones, the tool's offset, width or overlap, or another tool profile
+loaded. Measure again when you work faster.
 
 ### Try both modes
 
