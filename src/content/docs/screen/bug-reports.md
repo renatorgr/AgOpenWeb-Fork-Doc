@@ -58,11 +58,11 @@ Screenshots and files added in the panel go into the zip either way.
 - **What you were told**: every message shown, alarm sound, module message and
   dialog (with the button pressed) is in the log as a `[Screen]` line. A
   message sent with no screen connected says so, and an answer names its
-  dialog. (_Next beta._)<!-- next-beta #587 -->
+  dialog.
 - **The steer wizard's results** as `[Steer wizard]` lines, and every
   calibration value in `calibrations.txt` (see
   [Calibration history](/steering/calibration-history/)). A push that goes
-  the wrong way writes its readings. (_Next beta._)<!-- next-beta #588 -->
+  the wrong way writes its readings.
 - **The network links**: the log names the computer's links and their
   addresses at the start and at each change, so a report says which link
   dropped.

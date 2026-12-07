@@ -60,7 +60,6 @@ _In the simulator, with a test sender playing the implement's board._
   folder, about 10 MB an hour. The app never deletes these files. Its last
   column, `tractor_checks`, says if the tractor's fix was good (`ok`) or its
   RTK corrections too old (`old_corrections`); only good fixes move the line.
-  (_Next beta._)<!-- next-beta #597 -->
 - A bug report holds the last 5 minutes of that day's file.
 
 Only one board is followed: a second one sending on the same port is said on

@@ -39,7 +39,7 @@ goes off with the alarm.
   implement already inside one while off the line.
 - In a U-turn too, an implement already inside a hard obstacle takes AutoSteer
   off. The implement is looked at every 0.25 m, and a trailed one is followed
-  along the curve as it is pulled. (_Next beta._)<!-- next-beta #582 -->
+  along the curve as it is pulled.
 
 ## No line outside a hard boundary
 

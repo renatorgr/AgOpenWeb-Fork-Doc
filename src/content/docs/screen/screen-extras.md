@@ -98,7 +98,6 @@ runs beside its passes all day is seen at once.
 
 Notes at the same moment are all shown, joined, and a nudge reads as the pass
 label shows it: the side as the driver sees it, in inches with imperial units.
-(_Next beta._)<!-- next-beta #601 -->
 
 ## Resume Job shows the work type
 
@@ -112,7 +111,6 @@ The lists of **Vehicle & Tool** start on the vehicle and tool profiles in use
 each time it opens, and follow them when another screen, a hand test or **New**
 loads another. Before, a list could stay on a profile picked on an earlier
 visit, and **Configure Tool…** loaded that one instead of the one in use.
-(_Next beta._)<!-- next-beta #598 -->
 
 ## A screen reloads after an update
 
@@ -120,7 +118,6 @@ A screen left open while the app is updated (the tablet's browser, a second
 screen) loads the new page by itself, so it never reads the new app's data
 with the old page. A restart of the same version changes nothing. Screens
 opened before this update still need one reload by hand.
-(_Next beta._)<!-- next-beta #608 -->
 
 ## Speeds in km/h
 
@@ -151,7 +148,7 @@ cards beside the map.
 - Each card has a zoom button, and its header buttons are big enough to hit in
   a moving cab.
 - A search that can't finish shows what it found so far and says _The search
-  did not finish_. (_Next beta._)<!-- next-beta #605 -->
+  did not finish_.
 
 Fork Extras: **Web cards**.
 
@@ -161,5 +158,4 @@ With a boundary curve and its extra guidelines, the map drew 7 frames a second
 on an older PC, and the screen froze. Long lines are now drawn with only the
 points that show, and a guideline that doesn't enter the field is not drawn.
 One that crosses only a narrow strip of the field is drawn.
-(_Next beta._)<!-- next-beta #600 -->
 This has no switch.

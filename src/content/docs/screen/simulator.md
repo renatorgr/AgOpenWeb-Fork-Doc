@@ -23,12 +23,6 @@ Fork Extras: **The simulator's 10x is a time-lapse** (switched only with the
 
 ## The tractor of the vehicle profile
 
-:::note[Next beta]
-<!-- next-beta #573 #575 -->
-
-Not in the beta of 5 December 2026: it comes with the next one.
-:::
-
 The official simulator turns as a 2 m tractor with very fast wheels (180°/s),
 whatever the vehicle profile, so it turns tighter than the real tractor.
 

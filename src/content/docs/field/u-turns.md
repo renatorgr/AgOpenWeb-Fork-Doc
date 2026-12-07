@@ -160,12 +160,6 @@ until AgOpenWeb closes, and the next field opened gets the last one used. With
 
 ## No U-turn tighter than the tractor steers
 
-:::note[Next beta]
-<!-- next-beta #572 #574 -->
-
-Not in the beta of 5 December 2026: it comes with the next one.
-:::
-
 AutoSteer never steers past **Max Steer Angle**, so the tightest turn the
 tractor makes is its wheelbase over the tangent of that angle: a 2.7 m
 wheelbase at 23° turns no tighter than 6.4 m.

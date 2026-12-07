@@ -51,7 +51,7 @@ lengths and the width first.
   other side, from the pass and the way the last turn went. There is no
   setting for it. The painted strip follows them: the plough paints beside the
   tractor's middle, towards the land not ploughed yet, and the mower paints
-  the strip it cuts (_Next beta._)<!-- next-beta #580 -->. With **Map
+  the strip it cuts. With **Map
   drawings** off, the strip is where the tool settings put it, as in the
   official app.
 - With no picture for the tool and vehicle type, the map shows the section
@@ -63,7 +63,7 @@ lengths and the width first.
 colour you pick. The two pictures drawn from photos (the seed drill and the
 front sprayer) keep their own colours. A combine's header left on the first
 entry, **The combine's colour**, is drawn in the combine's colour (**Vehicle ›
-Machine brand**). (_Next beta._)<!-- next-beta #581 -->
+Machine brand**).
 
 ## The look of the work
 
@@ -92,7 +92,7 @@ On **Vehicle & Tool › Configure Vehicle… › Vehicle**:
 - **Tyres, as written on them**: type the sizes printed on the front and rear
   tyres (for example 540/65R38), and the wheels are drawn that size. On a
   combine, Front is the drive wheels and Rear the steering wheels; on an
-  articulated tractor, each half's tyres. (_Next beta._)<!-- next-beta #606 -->
+  articulated tractor, each half's tyres.
 - **Cab roof, 0 for the picture's own**: the roof's **Width**, **Length**
   and **Back edge ahead of the rear axle**. With a width and a length, the
   tractor is drawn with its roof at that size, the cab's base a little wider
@@ -101,7 +101,7 @@ On **Vehicle & Tool › Configure Vehicle… › Vehicle**:
 
 **Screen & Alerts › Display › Rolling Wheels** makes the tyres' tread move as
 the wheels roll. Off, the tyres look the same, standing still, and the drive
-tyres' lugs point the way they drive. (_Next beta._)<!-- next-beta #606 -->
+tyres' lugs point the way they drive.
 
 ![The whole Screen & Alerts panel: Display with Rolling Wheels on, Guidance Bar, UI Size, Field Card Background at 50 %, VT & Web Cards, On-Screen Buttons and Alerts & Sounds](./img/screen-alerts.png)
 

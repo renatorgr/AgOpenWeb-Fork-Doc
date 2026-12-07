@@ -31,7 +31,7 @@ they answer.
 - Then the wheels move by themselves for one to two minutes: small moves
   first, then swings of up to 15°.
 - With Max Limit under 50 it does not start, and says why: the module is
-  always sent at least 50. (_Next beta._)<!-- next-beta #584 -->
+  always sent at least 50.
 - You can leave this step out with **Next**.
 
 It was first run on two tractors, standing still and at walking pace, and the
@@ -61,8 +61,7 @@ before.
 **AutoSteer page › Speed › Wheel speed (°/s)** is how fast the steering turns
 the wheels. Tune the Wheel Response measures it, and the
 [warning to slow down before a U-turn](/field/u-turns/#slow-down-before-a-u-turn)
-and the [simulator](/screen/simulator/#the-tractor-of-the-vehicle-profile)
-(_Next beta._)<!-- next-beta #573 --> use it. 0 means not measured: a slow
+and the [simulator](/screen/simulator/#the-tractor-of-the-vehicle-profile) use it. 0 means not measured: a slow
 15°/s is taken.
 
 ![The AutoSteer page with Full open and the Speed tab chosen: Manual turns, Manual turns speed, Min and Max steer speed, and Wheel speed (°/s) at 0, not measured yet](./img/autosteer-speed.png)

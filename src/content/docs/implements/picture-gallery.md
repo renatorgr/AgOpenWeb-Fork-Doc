@@ -15,16 +15,6 @@ with the tractor driving up the page, on a guidance line. Each implement drove
 a few metres with its sections on, so the strip behind it shows the
 [texture of its work](#painted-area).
 
-:::note[Next beta]
-<!-- next-beta #579 #580 -->
-
-These pictures come from two fork changes not in the beta yet: the drawbar
-drawn to the tractor's pin, the header on the combine's feeder, the sprayer's
-wheel tracks at the tractor's track width, the rakes' windrows, the roller's
-two shades, and the ploughs and the mower conditioner painting where they
-work.
-:::
-
 ## Implements
 
 **Vehicle & Tool › Configure Tool… › Tool › Type › Picture on the map.** Under
@@ -125,13 +115,12 @@ its colour** for any other colour.
 ![The same combine with a grain header in eight colours, each header in its combine's colour: no brand (grey, with a red header), Case IH red, Claas green, Deutz-Fahr light green, Fendt dark green, John Deere green, Massey Ferguson red and New Holland yellow](./img/gallery/colours-harvester.jpg)
 
 New Holland paints its tractors blue and its combines yellow, so a New Holland
-combine is drawn in the maker's yellow, Pantone 123 C. (_Next beta._)<!-- next-beta #581 -->
+combine is drawn in the maker's yellow, Pantone 123 C.
 
 Makers paint their headers as their combines, so a header is drawn in its
 combine's colour while the header's **Colour on the map** is left on the first
 entry, which the list then calls **The combine's colour**. Pick another colour
 for a header of another make. A combine with no brand keeps a red header.
-(_Next beta._)<!-- next-beta #581 -->
 
 ### Articulated tractors
 
@@ -147,7 +136,7 @@ for a header of another make. A combine with no brand keeps a red header.
 
 The tyre sizes typed in **Tyres, as written on them** set how wide and tall
 the wheels are drawn: on a tractor, and on a combine and an articulated
-tractor too (_Next beta._)<!-- next-beta #606 -->. These pictures use
+tractor too. These pictures use
 480/65R28 and 600/65R38 on the tractor, 800/70R32 drive and 600/65R28
 steering tyres on the combine, and 710/70R42 all round on the articulated
 tractor.
