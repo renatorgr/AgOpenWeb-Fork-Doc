@@ -53,6 +53,51 @@ of the same instant, and where the working centre is against the model.
 
 _In the simulator, with a test sender playing the implement's board._
 
+### Zero the roll without level ground
+
+:::note[Next beta]
+<!-- next-beta #651 -->
+<!-- next-beta #653 -->
+
+Not in the beta of 7 December 2026.
+:::
+
+With no level place for the implement, **Zero by turning round…** (under Zero
+roll) opens the card **Implement Roll Zero**. Turned round on the same spot, the
+ground's roll reads the other way while the board's own mounting error reads
+the same, so the mean of the two ways is the zero. The card has no dark
+background: the map shows while the implement is turned round.
+
+1. Lift the implement and stand still. The card's three checks must be green:
+   **RTK fixed**, **The antennas' heading** (a dual receiver, `$PAOGI`) and
+   **Standing still**. Press **Zero by turning round**: the roll is averaged for
+   10 s.
+2. Turn round on the same spot. The card shows how far it is turned, on a bar
+   from 20° left to 20° right of turned round, green within 5°, and how far the
+   implement is from its first spot, green within 50 cm across and 5 m along.
+   No marks on the ground are needed.
+3. With all of it green, stand still and press **Turned round: measure the
+   second way**: 10 s more.
+
+The zero is put in **Zero roll** and saved, and a message says it with how
+much the ground tilts there.
+
+![The Implement Roll Zero card twice. Left, before it starts: Not started, three green checks (RTK fixed, The antennas' heading ($PAOGI, a dual receiver), Standing still), the Zero by turning round button, the steps and Roll zero in use 0.00°. Right, after the first way with the implement turned round: Turned 177.7° in green, a bar from 20° left to 20° right with the green part 5° either side of 180° and the pin just right of the middle, Pointing 2.3° right of turned round (5° at most), From the first spot 12 cm across (50 at most) and 0.8 m along (5 at most), the buttons Turned round: measure the second way and Cancel, and First way: roll 1.59° as sent](./img/implement-roll-zero-card.png)
+
+_In the app, with a test sender playing the implement's board: ready to start,
+then turned round 2.3° past and 12 cm from the first spot._
+
+- A way is refused, with a message saying why, when the implement's GPS is not
+  RTK fixed or sends no roll, has no dual heading, moves or turns, goes silent
+  for 2 s, when the roll wanders (more than 0.3°) or there are fewer than 50
+  fixes. The second way is also refused when the turn or the spot is outside
+  its limits; the first way is then kept, so there is no need to drive round
+  again.
+- The second way must be measured within 30 minutes. **Cancel** stops it. A
+  zero of more than 20° is not taken.
+- Every run, refused ones too, goes in the
+  [calibration history](/steering/calibration-history/).
+
 ### What it draws and records
 
 - A dashed line on the map beside the model: where the implement really is.

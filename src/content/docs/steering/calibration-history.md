@@ -20,7 +20,10 @@ For each vehicle profile, one line per run:
 - the CPD and Ackermann circles (the diameter, the angle held, the measures
   used, the value before);
 - Tune the Wheel Response and Tune on Line, each value tried and what was
-  found.
+  found;
+- the implement's
+  [roll zero by turning round](/implements/implement-gps/#zero-the-roll-without-level-ground),
+  each way. (_Next beta._)<!-- next-beta #651 -->
 
 A run stopped part way keeps what it had measured.
 
