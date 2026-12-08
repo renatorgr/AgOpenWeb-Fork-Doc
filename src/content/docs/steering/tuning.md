@@ -1,6 +1,6 @@
 ---
 title: Tune the steering
-description: The steer wizard's Tune the Wheel Response step, Tune on Line on the AutoSteer page, each side's own Minimum To Move and the left and right balance, and the wheel speed.
+description: The steer wizard's Tune the Wheel Response step, Tune on Line on the AutoSteer page, each side's own Minimum To Move and the left and right balance, the wheel speed, and Smart WAS Calibration.
 sidebar:
   order: 2
 ---
@@ -143,6 +143,40 @@ before **Start**:
 
 Each mode's run is kept in the
 [calibration history](/steering/calibration-history/), and the comparison too.
+
+## Smart WAS Calibration
+
+:::note[Next beta]
+<!-- next-beta #657 -->
+
+Not in the beta of 8 December 2026. There every sample counts, curves and the
+way back onto the line too, and **Apply** can be pressed again at once on the
+same samples.
+:::
+
+**AutoSteer page › Smart WAS Calibration** learns the wheel angle sensor's zero
+from the angle the wheels hold to stay on the line. That angle changes with the
+implement's load, so:
+
+- Do it while working as you usually do: the implement in work, at your
+  working speed, on long straight passes. AutoSteer on, above 2 km/h, within
+  0.5 m of the line.
+- A sample counts only where the tractor drives straight for 10 m before it and
+  10 m after it, within 5 cm. Curves, U-turns, the way back onto the line and
+  Tune on Line's moves are left out. Fixes lost, a jump in the position, or a
+  fix the app turns down or holds after RTK is lost start the 10 m again.
+- **Statistics** shows two more rows: **With a section on** (the share of the
+  samples taken with a section on) and **Left out, not straight** (how many
+  readings were left out).
+- Press **Apply** once the confidence reaches 40 % or more. Apply starts again
+  with no samples, so it is offered again only after 200 new ones, taken with
+  the new zero.
+- Another vehicle or tool profile, or a change to the WAS zero, Counts per
+  Degree, Ackermann or Invert WAS, starts it again with no samples.
+
+Each Apply is kept in the
+[calibration history](/steering/calibration-history/), with what its samples
+were taken in.
 
 ## The results in the log
 

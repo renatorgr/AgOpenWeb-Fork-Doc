@@ -21,6 +21,9 @@ For each vehicle profile, one line per run:
   used, the value before);
 - Tune the Wheel Response and Tune on Line, each value tried and what was
   found;
+- Smart WAS's Apply, and what its samples were taken in: the share with a
+  section on, the mean speed, the samples left out and the tool profile
+  (_Next beta._)<!-- next-beta #657 -->;
 - the implement's
   [roll zero by turning round](/implements/implement-gps/#zero-the-roll-without-level-ground),
   each way;
