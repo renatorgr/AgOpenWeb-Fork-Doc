@@ -50,6 +50,21 @@ than the other. The step measures each side and can set:
 
 They are on the AutoSteer page, under the gains, and can be changed by hand.
 
+An example, on a steering whose left side turns about a quarter faster than the
+right: the step finds it, sets **Slow the Faster Side** to left 20 % and checks
+that the module takes it. Both sides started to move at PWM 48, so they keep the
+same Minimum To Move.
+
+![The Tune the Wheel Response step after a run, before the values are taken: Use these values and Keep the old values, then the result. Minimum To Move 44 to 46 (first movement at PWM 48 to the right, 48 to the left), Max Limit 89 to 89 (about 21°/s), Proportional Gain 14 to 14, Slow the Faster Side 0 to left 20. The left side turns 1.24 times as fast as the other for each PWM above where it starts to move: it is driven at 80 % above its Minimum To Move, so both sides answer alike.](./img/tune-sides-result.png)
+
+After **Use these values** the boxes hold what the step found:
+
+![The same step after Use these values: In use now, Minimum To Move 46, Max Limit 89, Proportional Gain 14, Slow the Faster Side left 20 %, wheel speed 21°/s. The boxes: Minimum To Move Right 46 and Left 46, Max Limit 89, Proportional Gain 14, Slow the Faster Side -20, Wheel speed 21.3.](./img/tune-sides-in-use.png)
+
+_A run in the app on the emulated steer module of its own tests, set up with the
+left side 1.25 times as fast as the right. A real steering gives its own
+numbers._
+
 :::note[Needs this fork's steer module firmware]
 The steer module must know these two values: the
 [v4.5_AiO_WEB firmware](/modules/steer-module/) of 30 Nov 2026 or newer. With
