@@ -23,7 +23,7 @@ For each vehicle profile, one line per run:
   found;
 - the implement's
   [roll zero by turning round](/implements/implement-gps/#zero-the-roll-without-level-ground),
-  each way. (_Next beta._)<!-- next-beta #651 -->
+  each way.
 
 A run stopped part way keeps what it had measured.
 

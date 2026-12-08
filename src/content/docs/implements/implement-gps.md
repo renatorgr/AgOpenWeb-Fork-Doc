@@ -15,14 +15,19 @@ board of its own, and:
 
 1. draw where the implement really is beside the model, and record it;
 2. take the implement's own work sensor as the work switch;
-3. move the tractor's line so the implement stays on its pass.
+3. switch the sections and paint the worked area where the implement really
+   is (_Next beta._)<!-- next-beta #654 -->;
+4. move the tractor's line so the implement stays on its pass.
 
-Each of these is a separate option. Only the third one changes the steering.
+Each of these is a separate option. Only the last one changes the steering.
 What it measured while sowing: [Drill GPS test results](/implements/implement-gps-results/).
 
 :::note[Trailed implements only]
 This is for a tool of type **Trailing** (Configure Tool… › Tool › Type).
-Sections, the painted area and the U-turns still use the model.
+The steering and the U-turns always use the model. So do the sections and the
+painted area, unless
+[Sections and painting where it really is](#sections-and-painting-where-it-really-is)
+is on (_Next beta._)<!-- next-beta #654 -->.
 :::
 
 ## The board on the implement
@@ -49,18 +54,12 @@ The card then shows what is heard (the fix, the rate, the satellites, the
 correction age), whether each position was paired with the tractor's position
 of the same instant, and where the working centre is against the model.
 
-![The Implement GPS card in Network IO: Implement 5 cm left of the model, the fix heard 10 a second with RTK fixed, the roll and the WORK input, then the antenna measures, Invert roll, Zero roll and the two options](./img/implement-gps-card.png)
+![The Implement GPS card in Network IO, in two halves side by side. Left: Implement 3 cm left of the model, the fix heard 10 a second with RTK fixed, Same instant as the tractor's fix, the roll and the WORK input, the antenna measures, Invert roll and Zero roll. Right: Zero by turning round, the options Its WORK input is the work switch and Move the line so the implement stays on it (not ticked), and Sections and painting where it really is (ticked), with Sections and painting by its GPS: 3 cm left of the model](./img/implement-gps-card.png)
 
-_In the simulator, with a test sender playing the implement's board._
+_In the app, with test senders playing both receivers. The card is long: its
+top half on the left, its bottom half on the right._
 
 ### Zero the roll without level ground
-
-:::note[Next beta]
-<!-- next-beta #651 -->
-<!-- next-beta #653 -->
-
-Not in the beta of 7 December 2026.
-:::
 
 With no level place for the implement, **Zero by turning round…** (under Zero
 roll) opens the card **Implement Roll Zero**. Turned round on the same spot, the
@@ -105,7 +104,6 @@ then turned round 2.3° past and 12 cm from the first spot._
   bar over the tractor's green one, with its number under them. It is the roll
   as used, after its **Zero roll**, and + is right side down. It goes away when
   the implement's GPS stops for 2 s or Implement GPS is off.
-  (_Next beta._)<!-- next-beta #648 -->
 - One row per position in `ImplementGps/ImplementGps_<date>.csv` in the data
   folder, about 10 MB an hour. The app never deletes these files. Its last
   column, `tractor_checks`, says if the tractor's fix was good (`ok`) or its
@@ -125,6 +123,53 @@ of the tractor module's work switch:
   **Configure Tool… › Tool › Switches › Work switch** is set.
 - With the board silent for 2 s, or a firmware that does not send the input, it
   reads as **not in work**: the sections go off and a message says why.
+
+## Sections and painting where it really is
+
+:::note[Next beta]
+<!-- next-beta #654 -->
+
+Not in the beta of 8 December 2026: it comes with the next one.
+:::
+
+The model follows the tractor's pin and never slides, so on a slope a drill
+sows a few centimetres off the strip the map paints. With this option, the
+sections are switched on and off, and the worked area painted, where the
+implement's own GPS puts it.
+
+- The implement turns about the same pin as the model: its place is the
+  model's, turned by the difference between the two headings.
+- Only the sections and the painted area move. The steering, the U-turns and
+  the section bars drawn on the map stay on the model; the dashed line shows
+  where the implement is.
+- Its GPS is followed while both receivers are RTK fixed with a position of
+  the same instant, and the implement is within 15° of the model. Without that
+  for 1 s, the model's place is used again.
+- It moves to its GPS's place, and back to the model's, by at most 3° a metre
+  driven, so the painted area has no step. Nothing moves while the tractor
+  stands still.
+- A **Trailing** tool only. With another type the box stays ticked, and the
+  card says it is not used.
+
+The line under the tick box says what is used:
+
+- **Sections and painting by its GPS: 3 cm left of the model** (or right, or
+  on the model).
+- **Sections going back to the model's place**, while it eases back.
+- **Sections and painting by the model**, and why: no position from its GPS
+  for 2 s, no pose of the implement, a receiver is not RTK fixed, the
+  tractor's fix is on old corrections or held since RTK was lost, more than
+  15° off the model, or no fix of both receivers at the same instant in the
+  last second.
+- **Not used: the tool is not a trailed one.**
+
+The app's log says each time it starts and stops following the implement's
+GPS, so a bug report shows it.
+
+:::caution[Check the measures first]
+As for moving the line: measure the antenna's place and zero the roll first. A
+wrong measure moves the sections and the painted area by that much.
+:::
 
 ## Move the line so the implement stays on it
 

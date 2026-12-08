@@ -14,14 +14,8 @@ build.
 
 ![The Fork Extras page as it opens: eight folded groups, Steering, U-turns, Field, headland and obstacles, Field card, Map and screen, Simulator, Bug reports, logs and diagnostics, and Cards and AgShare, each saying how many of its extras are on](./img/fork-extras-groups.png)
 
-:::note[Next beta]
-<!-- next-beta #647 -->
-
-The page shows the extras in 8 groups that fold: tap a group to open it. Each
-group says how many of its extras are on. In the beta of 7 December 2026 they
-are one long list.
-:::
-
+- The extras are in 8 groups that fold: tap a group to open it. Each group
+  says how many of its extras are on.
 - Every extra is **on** at first, except the diagnostics line and the new
   U-turn planner, which are off as in the official app.
 - The choice is kept **on this computer**, not in the vehicle or tool profile.

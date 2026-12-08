@@ -87,7 +87,7 @@ on its own, and the result says which:
 :::note[Next beta]
 <!-- next-beta #652 -->
 
-Not in the beta of 7 December 2026. There a valve that answers late can make
+Not in the beta of 8 December 2026. There a valve that answers late can make
 the check say the firmware does not know the values when it does: run the step
 again.
 :::

@@ -105,7 +105,7 @@ nobody made. The app now asks, once the field is open and no other dialog is
 showing: **Remove the nudge**, or **Keep it** if the line was nudged on
 purpose. It never asks while AutoSteer is on, so the line never moves under
 the tractor. Kept, the line is saved with this implement's width and not asked
-about again. (_Next beta._)<!-- next-beta #649 -->
+about again.
 
 ## Resume Job shows the work type
 
