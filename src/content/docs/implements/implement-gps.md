@@ -56,6 +56,11 @@ _In the simulator, with a test sender playing the implement's board._
 ### What it draws and records
 
 - A dashed line on the map beside the model: where the implement really is.
+- On the roll gauge (lower right of the map), the implement's roll: an orange
+  bar over the tractor's green one, with its number under them. It is the roll
+  as used, after its **Zero roll**, and + is right side down. It goes away when
+  the implement's GPS stops for 2 s or Implement GPS is off.
+  (_Next beta._)<!-- next-beta #648 -->
 - One row per position in `ImplementGps/ImplementGps_<date>.csv` in the data
   folder, about 10 MB an hour. The app never deletes these files. Its last
   column, `tractor_checks`, says if the tractor's fix was good (`ok`) or its

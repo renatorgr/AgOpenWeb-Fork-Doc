@@ -99,6 +99,14 @@ runs beside its passes all day is seen at once.
 Notes at the same moment are all shown, joined, and a nudge reads as the pass
 label shows it: the side as the driver sees it, in inches with imperial units.
 
+A line saved before the app kept the width of its passes, opened with an
+implement whose passes it does not fit, shows what is left over as a nudge
+nobody made. The app now asks, once the field is open and no other dialog is
+showing: **Remove the nudge**, or **Keep it** if the line was nudged on
+purpose. It never asks while AutoSteer is on, so the line never moves under
+the tractor. Kept, the line is saved with this implement's width and not asked
+about again. (_Next beta._)<!-- next-beta #649 -->
+
 ## Resume Job shows the work type
 
 Each job in **Resume Job** shows its work type (spraying, seeding…) under its
