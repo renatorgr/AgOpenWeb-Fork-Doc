@@ -2,7 +2,7 @@
 title: Hold the line when RTK is lost
 description: When RTK corrections drop, the jump in the position is taken out so the tractor stays on its pass for up to 3 minutes.
 sidebar:
-  order: 3
+  order: 4
 ---
 
 Without corrections (no mobile signal in a valley, an NTRIP caster down) the

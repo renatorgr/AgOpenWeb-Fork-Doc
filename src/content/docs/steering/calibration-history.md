@@ -2,7 +2,7 @@
 title: Calibration history
 description: Every value a calibration measures is kept, for each vehicle, and goes into a bug report.
 sidebar:
-  order: 4
+  order: 5
 ---
 
 A calibration that is run again overwrites the setting. To compare runs, or to
@@ -23,7 +23,9 @@ For each vehicle profile, one line per run:
   found;
 - the implement's
   [roll zero by turning round](/implements/implement-gps/#zero-the-roll-without-level-ground),
-  each way.
+  each way;
+- the tractor's [roll zero by turning round](/steering/roll-zero/), each way.
+  (_Next beta._)<!-- next-beta #656 -->
 
 A run stopped part way keeps what it had measured.
 

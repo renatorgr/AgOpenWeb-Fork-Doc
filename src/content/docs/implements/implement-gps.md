@@ -96,6 +96,9 @@ then turned round 2.3° past and 12 cm from the first spot._
   zero of more than 20° is not taken.
 - Every run, refused ones too, goes in the
   [calibration history](/steering/calibration-history/).
+- The tractor's own roll can be zeroed the same way, in the steer wizard:
+  [Zero the roll without level ground](/steering/roll-zero/).
+  (_Next beta._)<!-- next-beta #656 -->
 
 ### What it draws and records
 

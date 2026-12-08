@@ -2,7 +2,7 @@
 title: Bench test
 description: Let the simulator move the real steering, to test a steering motor or valve on the bench.
 sidebar:
-  order: 5
+  order: 6
 ---
 
 The official app keeps the simulator away from the real steering. For a bench

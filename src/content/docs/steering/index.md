@@ -1,6 +1,6 @@
 ---
 title: Steering
-description: Measure the steering instead of guessing, tune the guidance on a line, balance a steering that answers differently to each side, and hold the line when RTK is lost.
+description: Measure the steering instead of guessing, tune the guidance on a line, balance a steering that answers differently to each side, zero the roll without level ground, and hold the line when RTK is lost.
 sidebar:
   order: 1
 childList: true
