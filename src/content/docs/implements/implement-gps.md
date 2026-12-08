@@ -100,6 +100,11 @@ then turned round 2.3° past and 12 cm from the first spot._
 ### What it draws and records
 
 - A dashed line on the map beside the model: where the implement really is.
+  It is drawn only while the implement's receiver has RTK: solid when RTK
+  fixed, pale on RTK float. With plain GPS or DGPS (its corrections not
+  arriving) its place is metres out, so it is not drawn, and the card says:
+  **The implement's receiver has no RTK (its corrections are not arriving):
+  not drawn, its place is metres out**. (_Next beta._)<!-- next-beta #655 -->
 - On the roll gauge (lower right of the map), the implement's roll: an orange
   bar over the tractor's green one, with its number under them. It is the roll
   as used, after its **Zero roll**, and + is right side down. It goes away when
@@ -108,6 +113,8 @@ then turned round 2.3° past and 12 cm from the first spot._
   folder, about 10 MB an hour. The app never deletes these files. Its last
   column, `tractor_checks`, says if the tractor's fix was good (`ok`) or its
   RTK corrections too old (`old_corrections`); only good fixes move the line.
+  A row with nothing worked out says why in its `no_pose` column, such as
+  `not_rtk` for the implement's receiver without RTK.
 - A bug report holds the last 5 minutes of that day's file.
 
 Only one board is followed: a second one sending on the same port is said on
