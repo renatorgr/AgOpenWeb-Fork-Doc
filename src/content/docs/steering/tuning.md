@@ -72,6 +72,26 @@ another firmware they stay at 0, the wizard says so, and the module steers as
 before.
 :::
 
+Before it offers them, the step checks that the module takes them, by the PWM
+the module reports while it drives each side. Each value is kept or left out
+on its own, and the result says which:
+
+- **kept as found** when the check can't tell (too few readings, or a
+  difference too small to show): a firmware that does not know them leaves
+  them out, which changes nothing;
+- **one left out, the other kept**, when the module took only one of them;
+- **driven otherwise**, when the module drives with them, but not as the
+  firmware they are made for: check which firmware the steer module runs;
+- **update the steer module's firmware** only when neither value was taken.
+
+:::note[Next beta]
+<!-- next-beta #652 -->
+
+Not in the beta of 7 December 2026. There a valve that answers late can make
+the check say the firmware does not know the values when it does: run the step
+again.
+:::
+
 ### Wheel speed
 
 **AutoSteer page › Speed › Wheel speed (°/s)** is how fast the steering turns
