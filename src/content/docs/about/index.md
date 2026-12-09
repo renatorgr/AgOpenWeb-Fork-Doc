@@ -26,6 +26,25 @@ the tool, fields, guidance lines and section control, read the
 [official docs](https://docs.agopenweb.org). Those pages are right for this
 version too. These pages only say what is added or done differently.
 
+## How to tell it from the official app
+
+:::note[Next beta]
+<!-- next-beta #659 -->
+
+Not in the beta of 8 December 2026: there the app is called AgOpenWeb, as the
+official one is.
+:::
+
+- **File / Application Menu › About** says **Fork: renatorgr/AgOpenWeb
+  (implements-extras)**, a link to this fork's branch on GitHub, and under it
+  **With changes not in the official version**.
+- The app is called **AgOpenWeb (fork)**: in the browser tab, the desktop
+  window, the page a desktop shows when it only serves other screens, the
+  Android app under its icon and in its notification, the iPad app, and a page
+  installed from the browser.
+
+![The top of About: AgOpenWeb, Version 26.7.8 and the commit, then Fork: renatorgr/AgOpenWeb (implements-extras) as a blue link, and With changes not in the official version](./img/about-fork.png)
+
 ## Each extra can be switched off
 
 The [Fork Extras page](/about/fork-extras/) in the app switches most extras off
