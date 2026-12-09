@@ -44,11 +44,12 @@ switched off.
 
 ### Steering
 
-| Extra                                | Off                                                                                                              |
-| ------------------------------------ | ---------------------------------------------------------------------------------------------------------------- |
-| A front implement round bends        | The tractor steers the pass itself, and a front implement runs outside it round a bend. Only with AutoSteer off. |
-| An S onto a line beside a hard fence | The line is joined as anywhere else: a front implement can swing over the fence. Only with AutoSteer off.        |
-| Steering tests                       | No Tune the Wheel Response step in the wizard, no Tune on Line, no Bench. Only with AutoSteer off.               |
+| Extra                                                                          | Off                                                                                                                                                                   |
+| ------------------------------------------------------------------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| A front implement round bends                                                  | The tractor steers the pass itself, and a front implement runs outside it round a bend. Only with AutoSteer off.                                                      |
+| An S onto a line beside a hard fence                                           | The line is joined as anywhere else: a front implement can swing over the fence. Only with AutoSteer off.                                                             |
+| Steering tests                                                                 | No Tune the Wheel Response step in the wizard, no Tune on Line, no Bench. Only with AutoSteer off.                                                                    |
+| Each implement's own steer angle in work (_Next beta._)<!-- next-beta #662 --> | One WAS zero for every implement, nothing added in work, and Smart WAS takes every reading for the WAS zero. The setting is hidden and kept. Only with AutoSteer off. |
 
 ### U-turns
 

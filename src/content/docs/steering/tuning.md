@@ -164,10 +164,14 @@ implement's load, so:
 - A sample counts only where the tractor drives straight for 10 m before it and
   10 m after it, within 5 cm. Curves, U-turns, the way back onto the line and
   Tune on Line's moves are left out. Fixes lost, a jump in the position, or a
-  fix the app turns down or holds after RTK is lost start the 10 m again.
-- **Statistics** shows two more rows: **With a section on** (the share of the
-  samples taken with a section on) and **Left out, not straight** (how many
-  readings were left out).
+  fix the app turns down for its quality or HDOP, or holds after RTK is lost,
+  start the 10 m again. When NTRIP drops and the receiver keeps its RTK fix on
+  old corrections, the samples still count
+  (_Next beta._)<!-- next-beta #660 -->.
+- **Statistics** shows more rows: **With a section on** (the share of the
+  samples taken with a section on), **Left out, not straight** (how many
+  readings were left out) and **Left out, poor GPS fix** (how many were left
+  out for a fix turned down) (_Next beta._)<!-- next-beta #660 -->.
 - Press **Apply** once the confidence reaches 40 % or more. Apply starts again
   with no samples, so it is offered again only after 200 new ones, taken with
   the new zero.
@@ -177,6 +181,47 @@ implement's load, so:
 Each Apply is kept in the
 [calibration history](/steering/calibration-history/), with what its samples
 were taken in.
+
+### Each implement's own steer angle in work
+
+:::note[Next beta]
+<!-- next-beta #662 -->
+
+Not in the beta of 8 December 2026: there one WAS zero serves every implement,
+lifted or in work.
+:::
+
+A no-till drill in work pulls the tractor's rear to one side, so the wheels
+need another angle to go straight in work than with the drill lifted. A WAS
+zero learned either way leaves the tractor beside its line the other way.
+
+- The WAS zero stays the tractor's own, set with the implement lifted.
+- Each tool profile keeps its own **Steer angle in work** (**Configure Tool… ›
+  Tool › Switches**, up to 5° either way, 0 adds nothing), added to the
+  steering while the work switch says in work. It needs the work switch set in
+  the same tab.
+- The work switch must say the other thing for 0.5 s first, then the angle
+  eases in or out at 1° a second. AutoSteer engaged in work adds it at once.
+
+Smart WAS learns both, telling the samples apart by the work switch:
+
+- Lifted, they give the tractor's WAS zero: the **Statistics** card is then
+  called **Tractor (implement lifted)**.
+- In work, they give the implement's angle, in a new card **Implement in
+  work**: what the work switch says **Now**, **Samples in work**, **Steer angle
+  in work**, **Confidence**, **Left out, just lowered or lifted** (the 5 s
+  after each change) and **In use** (the angle set and the angle added now).
+- Drive some long straight passes lifted and some in work, AutoSteer on, at
+  your working speed.
+- **Apply** puts in the WAS zero once it reaches 40 % confidence, and the
+  implement's angle with it once that reaches 40 % too, into the tool profile
+  in use. The angle is never applied alone: it is measured against the samples
+  lifted.
+
+Fork Extras: **Each implement's own steer angle in work** (on at first,
+switched only with AutoSteer off). Off, one WAS zero serves every implement,
+nothing is added in work and Smart WAS takes every reading for the WAS zero.
+The setting is hidden, and kept for when it is switched on again.
 
 ## The results in the log
 
