@@ -16,7 +16,7 @@ board of its own, and:
 1. draw where the implement really is beside the model, and record it;
 2. take the implement's own work sensor as the work switch;
 3. switch the sections and paint the worked area where the implement really
-   is (_Next beta._)<!-- next-beta #654 -->;
+   is;
 4. move the tractor's line so the implement stays on its pass.
 
 Each of these is a separate option. Only the last one changes the steering.
@@ -27,7 +27,7 @@ This is for a tool of type **Trailing** (Configure Tool… › Tool › Type).
 The steering and the U-turns always use the model. So do the sections and the
 painted area, unless
 [Sections and painting where it really is](#sections-and-painting-where-it-really-is)
-is on (_Next beta._)<!-- next-beta #654 -->.
+is on.
 :::
 
 ## The board on the implement
@@ -98,7 +98,6 @@ then turned round 2.3° past and 12 cm from the first spot._
   [calibration history](/steering/calibration-history/).
 - The tractor's own roll can be zeroed the same way, in the steer wizard:
   [Zero the roll without level ground](/steering/roll-zero/).
-  (_Next beta._)<!-- next-beta #656 -->
 
 ### What it draws and records
 
@@ -107,7 +106,7 @@ then turned round 2.3° past and 12 cm from the first spot._
   fixed, pale on RTK float. With plain GPS or DGPS (its corrections not
   arriving) its place is metres out, so it is not drawn, and the card says:
   **The implement's receiver has no RTK (its corrections are not arriving):
-  not drawn, its place is metres out**. (_Next beta._)<!-- next-beta #655 -->
+  not drawn, its place is metres out**.
 - On the roll gauge (lower right of the map), the implement's roll: an orange
   bar over the tractor's green one, with its number under them. It is the roll
   as used, after its **Zero roll**, and + is right side down. It goes away when
@@ -135,12 +134,6 @@ of the tractor module's work switch:
   reads as **not in work**: the sections go off and a message says why.
 
 ## Sections and painting where it really is
-
-:::note[Next beta]
-<!-- next-beta #654 -->
-
-Not in the beta of 8 December 2026: it comes with the next one.
-:::
 
 The model follows the tractor's pin and never slides, so on a slope a drill
 sows a few centimetres off the strip the map paints. With this option, the

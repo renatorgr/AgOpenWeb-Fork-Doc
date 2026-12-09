@@ -28,13 +28,6 @@ version too. These pages only say what is added or done differently.
 
 ## How to tell it from the official app
 
-:::note[Next beta]
-<!-- next-beta #659 -->
-
-Not in the beta of 8 December 2026: there the app is called AgOpenWeb, as the
-official one is.
-:::
-
 - **File / Application Menu › About** says **Fork: renatorgr/AgOpenWeb
   (implements-extras)**, a link to this fork's branch on GitHub, and under it
   **With changes not in the official version**.

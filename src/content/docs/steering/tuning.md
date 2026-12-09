@@ -84,14 +84,6 @@ on its own, and the result says which:
   firmware they are made for: check which firmware the steer module runs;
 - **update the steer module's firmware** only when neither value was taken.
 
-:::note[Next beta]
-<!-- next-beta #652 -->
-
-Not in the beta of 8 December 2026. There a valve that answers late can make
-the check say the firmware does not know the values when it does: run the step
-again.
-:::
-
 ### Wheel speed
 
 **AutoSteer page › Speed › Wheel speed (°/s)** is how fast the steering turns
@@ -146,14 +138,6 @@ Each mode's run is kept in the
 
 ## Smart WAS Calibration
 
-:::note[Next beta]
-<!-- next-beta #657 -->
-
-Not in the beta of 8 December 2026. There every sample counts, curves and the
-way back onto the line too, and **Apply** can be pressed again at once on the
-same samples.
-:::
-
 **AutoSteer page › Smart WAS Calibration** learns the wheel angle sensor's zero
 from the angle the wheels hold to stay on the line. That angle changes with the
 implement's load, so:
@@ -187,7 +171,7 @@ were taken in.
 :::note[Next beta]
 <!-- next-beta #662 -->
 
-Not in the beta of 8 December 2026: there one WAS zero serves every implement,
+Not in the beta of 9 December 2026: there one WAS zero serves every implement,
 lifted or in work.
 :::
 

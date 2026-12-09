@@ -5,12 +5,6 @@ sidebar:
   order: 3
 ---
 
-:::note[Next beta]
-<!-- next-beta #656 -->
-
-Not in the beta of 8 December 2026: it comes with the next one.
-:::
-
 **Zero Roll** in the steer wizard's **Roll Calibration** step needs level
 ground, and ground that looks level may not be. The step now also has **No
 level ground › Zero by turning round**. Turned round on the same spot, the

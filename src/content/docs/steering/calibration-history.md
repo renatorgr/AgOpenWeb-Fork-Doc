@@ -22,15 +22,13 @@ For each vehicle profile, one line per run:
 - Tune the Wheel Response and Tune on Line, each value tried and what was
   found;
 - Smart WAS's Apply, and what its samples were taken in: the share with a
-  section on, the mean speed, the samples left out and the tool profile
-  (_Next beta._)<!-- next-beta #657 -->;
+  section on, the mean speed, the samples left out and the tool profile;
 - the implement's own steer angle in work that Smart WAS applies, with its
   samples in work and the angle before (_Next beta._)<!-- next-beta #662 -->;
 - the implement's
   [roll zero by turning round](/implements/implement-gps/#zero-the-roll-without-level-ground),
   each way;
 - the tractor's [roll zero by turning round](/steering/roll-zero/), each way.
-  (_Next beta._)<!-- next-beta #656 -->
 
 A run stopped part way keeps what it had measured.
 
