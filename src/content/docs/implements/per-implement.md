@@ -52,8 +52,8 @@ one round the whole boundary. A headland drawn edge by edge is kept as it is.
   pass, with no made-up nudge: its place is read in the width it was counted
   in, the implement in use or another tool profile whose passes it is whole
   of.
-- The field's own files hold the implement in use, so AgOpenGPS and AgShare
-  read one headland, as before. The copies for each implement are in
+- The field's own files hold the implement in use, so the official app and
+  AgShare read one headland, as before. The copies for each implement are in
   `PerImplement.json` beside them.
 - The skip choice is the field's only with
   [U-turn skip kept per field](/field/u-turns/#u-turn-skip-kept-per-field) on.

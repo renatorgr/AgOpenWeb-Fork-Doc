@@ -10,7 +10,8 @@ sidebar:
 Get the [beta build of this fork](https://github.com/renatorgr/AgOpenWeb/releases/tag/beta)
 from GitHub.
 
-- It has the same files as the official beta.
+- It has the official beta's files for Windows, Linux and Android, but no
+  macOS `.dmg` (see [Installing](#installing)).
 - Its title says when it was built and from which commit.
 - It is built by hand, not on a schedule, usually once the changes in it have
   had a clean night of simulated jobs.
@@ -32,6 +33,11 @@ Those give you the official build, without this fork's changes.
 Install it as the official app: follow
 [Install](https://docs.agopenweb.org/software/install/) in the official docs
 for your system. The same hardware, settings and fields work.
+
+There is no fork build to download for a Mac: build it yourself (see
+[The branches](#the-branches)). A Mac or an iPad can also show the fork's
+screen in its browser, from the computer that runs it: see
+[Using a second screen](https://docs.agopenweb.org/software/install/second-screen/).
 
 ## Keeping it up to date
 

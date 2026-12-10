@@ -33,8 +33,8 @@ version too. These pages only say what is added or done differently.
   **With changes not in the official version**.
 - The app is called **AgOpenWeb (fork)**: in the browser tab, the desktop
   window, the page a desktop shows when it only serves other screens, the
-  Android app under its icon and in its notification, the iPad app, and a page
-  installed from the browser.
+  Android app under its icon and in its notification, the iPad app (built
+  yourself: the beta has none), and a page installed from the browser.
 
 ![The top of About: AgOpenWeb, Version 26.7.8 and the commit, then Fork: renatorgr/AgOpenWeb (implements-extras) as a blue link, and With changes not in the official version](./img/about-fork.png)
 

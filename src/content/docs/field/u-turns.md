@@ -40,7 +40,8 @@ _Drawing, not to scale: a pass that crosses the headland round a notch in the fi
 What AutoSteer does when it is turned on, or the line is moved or changed,
 with the tractor in the headland facing the field:
 
-- **Nearest point**: steer to the nearest point of the line, as AgOpenGPS.
+- **Nearest point**: steer to the nearest point of the line, as the official
+  app does.
 - **Ask**: steer to the nearest point, and offer the way to the start of the
   pass, with a sound and two buttons.
 - **Start of the pass**: drive through the headland to where the pass begins,
