@@ -48,13 +48,13 @@ implement's own GPS:
 
 ![The Module role card on the Settings tab: This module is on Implement, and under it Implement saved: it takes effect when the module restarts, with a Restart now button](./img/fw-role-saved.png)
 
-![The two questions, side by side. Left, after Save: Make this module an implement's GPS? After the restart it never steers and sends nothing to AgOpenWeb. Never on the tractor's own module. Right, after Restart now: Restart the Teensy now? GPS stops for a few seconds. Each with Cancel and OK](./img/fw-role-ok.png)
+![The two questions, side by side. Left, after Save: Make this module an implement's GPS? After the restart it never steers, and its positions go to UDP 9990 (Network IO > Implement GPS in renatorgr/AgOpenWeb), never to the program as the tractor's GPS. Never on the tractor's own module. Right, after Restart now: Restart the Teensy now? GPS stops for a few seconds. Each with Cancel and OK](./img/fw-role-ok.png)
 
 After the restart the page is at `x.x.x.130` (`http://aio-implement.local/`).
 Its title line ends in **implement**, and the Status tab opens with
 **Implement mode**:
 
-![The top of the page after the restart: Teensy 4.1 Settings, v4.5_AiO_WEB, 192.168.5.130, implement; under the tabs, the green note Implement mode: this module is a GPS on an implement. Its positions go to UDP 9990, 10 a second, never to AgOpenWeb; it answers no hello and never steers. WORK input closed to ground, sent as W1 at the end of each position](./img/fw-role-status.png)
+![The top of the page after the restart: Teensy 4.1 Settings, v4.5_AiO_WEB, 192.168.5.130, implement; under the tabs, the green note Implement mode: this module is a GPS on an implement. Its positions go to UDP 9990, 10 a second, where renatorgr/AgOpenWeb reads them (Network IO > Implement GPS), never as the tractor's GPS (9999); it answers no hello and never steers. WORK input closed to ground, sent as W1 at the end of each position](./img/fw-role-status.png)
 
 _In the [module page simulator](https://renatorgr.github.io/Boards/teensy/),
 with a dual F9P and a TM171, in its light theme._
@@ -62,8 +62,7 @@ with a dual F9P and a TM171, in its light theme._
 - It sends its positions to UDP 9990, ten a second, with its **WORK** input at
   the end of each.
 - It sends nothing to the app's port 9999 and **never steers**.
-- "Never to AgOpenWeb" on the page means it is never the app's tractor GPS.
-  This fork reads port 9990 itself, in **Network IO › Implement GPS**.
+- This fork reads port 9990 in **Network IO › Implement GPS**.
 - Never choose **Implement** on the tractor's own module. To undo it, choose
   **Tractor** the same way: Save, OK, Restart now.
 
