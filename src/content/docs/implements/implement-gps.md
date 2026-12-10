@@ -35,7 +35,8 @@ is on.
 - An AiO v4.5 board with its GPS receiver (a dual antenna works best), running
   the [steer module firmware](/modules/steer-module/) of this fork.
 - On its web page: **Settings › Module role › Implement**, then Save. The
-  role is taken at the next start.
+  role is taken at the next start. Step by step, with pictures:
+  [Implement role](/modules/steer-module/#implement-role-a-gps-on-an-implement).
 - Plug it into the tractor's network with a cable. It sends its positions to
   UDP port 9990 and does not steer.
 
