@@ -138,6 +138,14 @@ The **Ignore worked tracks** skip mode works differently:
   headland is left to the headland laps.
 - **The number of rows skipped counts in this mode too**: with 3 rows the turn
   goes four passes over, and the passes left are done on the way back.
+- AutoSteer turned on in the headland goes to the nearest pass still to do
+  that the way through the headland reaches straight, and says so ("AutoSteer
+  joins pass 3R, the nearest one still to do"). Moving the line a pass, or
+  another track, is your own choice and is left alone. Fork Extras: **The
+  U-turn tab's extras**.
+- Lined up on a pass still to do that lies only in the headland band along a
+  fence, AutoSteer keeps that pass and goes off 20 m before the fence. Before,
+  it sent the tractor to a pass further over (_Next beta._)<!-- next-beta #668 -->.
 
 ## U-turn skip kept per field
 
