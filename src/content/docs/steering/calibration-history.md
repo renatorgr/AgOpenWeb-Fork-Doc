@@ -24,7 +24,7 @@ For each vehicle profile, one line per run:
 - Smart WAS's Apply, and what its samples were taken in: the share with a
   section on, the mean speed, the samples left out and the tool profile;
 - the implement's own steer angle in work that Smart WAS applies, with its
-  samples in work and the angle before (_Next beta._)<!-- next-beta #662 -->;
+  samples in work and the angle before;
 - the implement's
   [roll zero by turning round](/implements/implement-gps/#zero-the-roll-without-level-ground),
   each way;

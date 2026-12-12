@@ -150,12 +150,11 @@ implement's load, so:
   Tune on Line's moves are left out. Fixes lost, a jump in the position, or a
   fix the app turns down for its quality or HDOP, or holds after RTK is lost,
   start the 10 m again. When NTRIP drops and the receiver keeps its RTK fix on
-  old corrections, the samples still count
-  (_Next beta._)<!-- next-beta #660 -->.
+  old corrections, the samples still count.
 - **Statistics** shows more rows: **With a section on** (the share of the
   samples taken with a section on), **Left out, not straight** (how many
   readings were left out) and **Left out, poor GPS fix** (how many were left
-  out for a fix turned down) (_Next beta._)<!-- next-beta #660 -->.
+  out for a fix turned down).
 - Press **Apply** once the confidence reaches 40 % or more. Apply starts again
   with no samples, so it is offered again only after 200 new ones, taken with
   the new zero.
@@ -167,13 +166,6 @@ Each Apply is kept in the
 were taken in.
 
 ### Each implement's own steer angle in work
-
-:::note[Next beta]
-<!-- next-beta #662 -->
-
-Not in the beta of 9 December 2026: there one WAS zero serves every implement,
-lifted or in work.
-:::
 
 A no-till drill in work pulls the tractor's rear to one side, so the wheels
 need another angle to go straight in work than with the drill lifted. A WAS

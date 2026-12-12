@@ -145,7 +145,7 @@ The **Ignore worked tracks** skip mode works differently:
   U-turn tab's extras**.
 - Lined up on a pass still to do that lies only in the headland band along a
   fence, AutoSteer keeps that pass and goes off 20 m before the fence. Before,
-  it sent the tractor to a pass further over (_Next beta._)<!-- next-beta #668 -->.
+  it sent the tractor to a pass further over.
 
 ## U-turn skip kept per field
 
@@ -196,12 +196,12 @@ taken.
 Fork Extras: **Slow down before a U-turn**. The turn is steered the same
 either way.
 
-The official app now has its own notice, kept beside this one
-(_Next beta._)<!-- next-beta #670 -->: with the approach alarm, a tractor more
-than 1 km/h over the speed a turn of the U-turn radius is comfortable at gets
-"Slow to 11 km/h for the turn." That speed is shown under the radius in the
-U-Turn settings (11 km/h at a 6 m radius). It is about how the turn feels in the cab;
-this fork's warning is about whether the steering keeps up. Both may show.
+The official app now has its own notice, kept beside this one: with the
+approach alarm, a tractor more than 1 km/h over the speed a turn of the U-turn
+radius is comfortable at gets "Slow to 11 km/h for the turn." That speed is
+shown under the radius in the U-Turn settings (11 km/h at a 6 m radius). It is
+about how the turn feels in the cab; this fork's warning is about whether the
+steering keeps up. Both may show.
 
 ## A manual U-turn beside a hard fence
 
