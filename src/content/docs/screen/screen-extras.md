@@ -65,6 +65,13 @@ Remaining… Reset trip):
     product going out.
   - Both are kept with the job, so a job opened again goes on from them. Both
     start again when the job's applied area is deleted.
+- **Session**, the first row of the trip rows, before Trip area
+  (_Next beta._)<!-- next-beta #671 -->: the ground painted and the work time
+  since AgOpenWeb was opened, over every field and job, as "0.32 ha in 0:01".
+  For one job worked since AgOpenWeb opened, it is that job's Actual and Work
+  time. Closing a field, opening another job or deleting a job's applied area
+  takes nothing from it. It starts at 0 each time AgOpenWeb opens and is kept
+  nowhere. It goes with **Ground left, time left and work time** off.
 
 ### See-through and compact
 
@@ -78,6 +85,11 @@ how solid the card's background is, so the map shows through it:
 - Its rows are closer together, and **Reset trip** and **Unpainted in an
   area** sit side by side, so the card is shorter and narrower at UI size
   115 % and 150 %.
+- The card is only as wide as its rows (_Next beta._)<!-- next-beta #671 -->:
+  about 204 px at UI size 100 % and 305 px at 150 % on a 1368 × 840 screen
+  (it was 252 and 377). When the field's name and the job's do not fit on one
+  line, the job's name goes on a line of its own under it. Remaining is in
+  whole per cent, with one decimal under 10 %.
 - Where it still covers the roll gauge, the zoom buttons or the clock (150 % on
   a short screen), those are hidden while it is open, as a solid card hid
   them.

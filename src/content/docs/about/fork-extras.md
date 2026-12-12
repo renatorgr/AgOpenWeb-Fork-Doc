@@ -71,12 +71,12 @@ switched off.
 
 ### Field card
 
-| Extra                                | Off                                                                                                                |
-| ------------------------------------ | ------------------------------------------------------------------------------------------------------------------ |
-| Field card beside the buttons        | The field data card opens under the fix readout, over the map.                                                     |
-| Field card see-through and compact   | The card is solid, its rows and buttons spaced as before.                                                          |
-| Rate counts the sections on          | Rate is the speed times the whole implement, even with the sections off.                                           |
-| Ground left, time left and work time | Remaining is the boundary less the area worked; time left is at the speed times the whole implement. No work time. |
+| Extra                                | Off                                                                                                                                   |
+| ------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------- |
+| Field card beside the buttons        | The field data card opens under the fix readout, over the map.                                                                        |
+| Field card see-through and compact   | The card is solid, its rows and buttons spaced as before.                                                                             |
+| Rate counts the sections on          | Rate is the speed times the whole implement, even with the sections off.                                                              |
+| Ground left, time left and work time | Remaining is the boundary less the area worked; time left is at the speed times the whole implement. No work time and no Session row. |
 
 ### Map and screen
 
