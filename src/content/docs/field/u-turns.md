@@ -196,6 +196,13 @@ taken.
 Fork Extras: **Slow down before a U-turn**. The turn is steered the same
 either way.
 
+The official app now has its own notice, kept beside this one
+(_Next beta._)<!-- next-beta #670 -->: with the approach alarm, a tractor more
+than 1 km/h over the speed a turn of the U-turn radius is comfortable at gets
+"Slow to 11 km/h for the turn." That speed is shown under the radius in the
+U-Turn settings (11 km/h at a 6 m radius). It is about how the turn feels in the cab;
+this fork's warning is about whether the steering keeps up. Both may show.
+
 ## A manual U-turn beside a hard fence
 
 With the implement already nearer a hard boundary than the U-turn distance (a
