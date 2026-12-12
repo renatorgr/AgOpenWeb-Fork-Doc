@@ -72,13 +72,16 @@ Remaining… Reset trip):
   time. Closing a field, opening another job or deleting a job's applied area
   takes nothing from it. It starts at 0 each time AgOpenWeb opens and is kept
   nowhere. It goes with **Ground left, time left and work time** off.
+- An hour is written **h**: Rate and Pace read ha/h (ac/h in imperial), and
+  so does the rate on the status bar's Stats page, where the official app
+  writes ha/hr (_Next beta._)<!-- next-beta #672 -->.
 
 ### See-through and compact
 
 **Screen & Alerts › Field Card Background** (100 %, 75 %, 50 %, 25 %) sets
 how solid the card's background is, so the map shows through it:
 
-![The field data card at 50 %: the map shows through its background, and its words, with a light halo, still read. Rows Total, Worked, Remaining, Time left, Pace, Work time, Sections on, Overlap, Actual, Rate, Trip area and Trip distance, then Reset trip and Unpainted in an area side by side](./img/field-card-see-through.png)
+![The field data card at 50 %: the map shows through its background, and its words, with a light halo, still read. The card is only as wide as its rows: Total, Worked, Remaining in whole per cent, Time left, Pace in ha/h, Work time, Sections on, Overlap, Actual, Rate, Session (0.27 ha in 0:03), Trip area and Trip distance, then Reset trip and Unpainted in an area side by side](./img/field-card-see-through.png)
 
 - Its words keep an outline and a halo in the card's own colour, so they
   still read over the map. Its buttons stay solid.
