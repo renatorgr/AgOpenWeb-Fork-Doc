@@ -51,10 +51,11 @@ implement's own GPS:
 ![The two questions, side by side. Left, after Save: Make this module an implement's GPS? After the restart it never steers, and its positions go to UDP 9990 (Network IO > Implement GPS in renatorgr/AgOpenWeb), never to the program as the tractor's GPS. Never on the tractor's own module. Right, after Restart now: Restart the Teensy now? GPS stops for a few seconds. Each with Cancel and OK](./img/fw-role-ok.png)
 
 After the restart the page is at `x.x.x.130` (`http://aio-implement.local/`).
-Its title line ends in **implement**, and the Status tab opens with
+Its title reads **Teensy · Implement** (**Teensy · Tractor** on the tractor's
+module), with an orange band along the top, and the Status tab opens with
 **Implement mode**:
 
-![The top of the page after the restart: Teensy 4.1 Settings, v4.5_AiO_WEB, 192.168.5.130, implement; under the tabs, the green note Implement mode: this module is a GPS on an implement. Its positions go to UDP 9990, 10 a second, where renatorgr/AgOpenWeb reads them (Network IO > Implement GPS), never as the tractor's GPS (9999); it answers no hello and never steers. WORK input closed to ground, sent as W1 at the end of each position](./img/fw-role-status.png)
+![The top of the page after the restart: an orange band along the top, then Teensy · Implement, v4.5_AiO_WEB, 192.168.5.130; under the tabs, the green note Implement mode: this module is a GPS on an implement. Its positions go to UDP 9990, 10 a second, where renatorgr/AgOpenWeb reads them (Network IO > Implement GPS), never as the tractor's GPS (9999); it answers no hello and never steers. WORK input closed to ground, sent as W1 at the end of each position](./img/fw-role-status.png)
 
 _In the [module page simulator](https://renatorgr.github.io/Boards/teensy/),
 with a dual F9P and a TM171, in its light theme._
