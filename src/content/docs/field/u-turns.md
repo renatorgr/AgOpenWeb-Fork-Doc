@@ -22,7 +22,11 @@ turn the first time.
 
 ## The U-turn tab's extra settings
 
-![Configure Tool, U-Turn tab: the official settings at the top, then this fork's Drive across a headland gap, Joining a new line in the headland, Dead end, U-turns planned for, Teardrop U-turn at obstacles, U-turns near the crop and Going around obstacles; under them the official hints, among them the speed a turn of this radius is comfortable up to](./img/tool-uturn.png)
+![Configure Tool, U-Turn tab: the official settings at the top, then this fork's Drive across a headland gap, Joining a new line in the headland, Dead end, U-turns planned for, Teardrop U-turn at obstacles, U-turns near the crop and Going around obstacles. Each of this fork's settings has an orange question mark in a ring beside its name; the one of Dead end is pressed and its note shows under the setting. Under them the official hints, among them the speed a turn of this radius is comfortable up to](./img/tool-uturn.png)
+
+Each of this fork's settings on the tab has an orange **?** beside its name:
+tap it to show or hide a short note on what the setting does. The notes start
+folded, so the tab scrolls less (_Next beta._)<!-- next-beta #673 -->.
 
 ### Drive across a headland gap up to
 
