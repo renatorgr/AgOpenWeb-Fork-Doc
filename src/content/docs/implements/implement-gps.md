@@ -200,8 +200,8 @@ A wrong measure moves the line by that much.
 
 Replaying a day's file from a 3 m drill: the drill's error went from 3.8 cm
 on average to 0.4 cm, and the time it was more than 10 cm off from 10.0 % to
-3.7 %. It has not been driven on a tractor yet. The antennas' places, the
-charts of both days of sowing and what else the logs showed are on
+3.7 %. It has been on in the tractor since 8 December. The antennas' places,
+the charts of each day of sowing and what else the logs showed are on
 [Drill GPS test results](/implements/implement-gps-results/).
 
 ## Security

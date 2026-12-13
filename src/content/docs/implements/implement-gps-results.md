@@ -1,22 +1,42 @@
 ---
 title: Drill GPS test results
-description: What the second GPS on a trailed seed drill measured while sowing - where the antennas are, how far the drill ran from AgOpenWeb's model on side slopes, and what moving the tractor's line would have done.
+description: What the second GPS on a trailed seed drill measured while sowing - where the antennas are, how far the drill ran from AgOpenWeb's model on side slopes, the gaps and overlaps at the joints day by day, and what was found and fixed.
 sidebar:
   order: 7
 ---
 
+<!-- results-up-to: 2026-12-11 -->
+
 Results from a 3 m trailed no-till seed drill with its own GPS, set up as on
-[A GPS on a trailed implement](/implements/implement-gps/). Two days of sowing
-so far, on sloping fields.
+[A GPS on a trailed implement](/implements/implement-gps/). Five days of
+sowing on sloping fields, from 3 to 11 December 2026.
 
 - **Without**: what was measured, the drill's real place against where
   AgOpenWeb's trailer model puts it.
-- **With line shift**: the same day replayed on a computer with the rule the
-  app uses for **Move the line so the implement stays on it**, and a model of
-  the tractor and the drill following the moved line. It has not been driven
-  on a tractor yet.
+- **With line shift**: the tractor's line moved so the drill stays on its
+  pass (**Move the line so the implement stays on it**). On 3 and 5 December
+  it was replayed on a computer with the app's rule. From 8 December it was
+  on in the tractor.
 
-## The two days at a glance
+## Day by day: the joints between passes
+
+![Bar chart of the gap or overlap at the joints between passes, 3 to 11 December 2026: 1 cm on 5 Dec (first day, on the line), 22 cm on 8 Dec (Smart WAS learned with the drill lifted), 33 cm on 10 Dec (the board's box, with the IMU, tipped to the right), 15 cm on the morning of 11 Dec (box fixed, old roll zero) and 8 cm on the afternoon of 11 Dec (roll zero redone by turning round). Below, six cards: the box tipped over, Smart WAS learned with the drill up, the roll zero done in the field by turning round, the drill sliding downhill on slopes, weak internet in the cab meaning old RTK corrections, and the work sensor missing when the drill tilts right. At the bottom, what is still to do.](./img/drill-gps/joints-by-day.png)
+
+Passes are sown in opposite directions. If the seed lands off to one side,
+one joint gets a gap and the next one an overlap of the size in the chart: how
+far the seed lands from its pass, added for the two directions (the tractor's
+steering and the drill's offset). Medians of straight passes with AutoSteer on
+and both receivers RTK fixed.
+
+| Day                | Joints | What made the difference                                    |
+| ------------------ | ------ | ----------------------------------------------------------- |
+| 5 Dec              | 1 cm   | First day on the line, 9 minutes measured                   |
+| 8 Dec              | 22 cm  | The tractor ran 10 cm left: Smart WAS learned, drill lifted |
+| 10 Dec             | 33 cm  | The board's box, with the IMU inside, tipped to the right   |
+| 11 Dec (morning)   | 15 cm  | Box fixed, the old roll zero still set                      |
+| 11 Dec (afternoon) | 8 cm   | Roll zero redone in the field by turning round              |
+
+## 3 and 5 December at a glance
 
 |                                       | 3 Dec 2026                        | 5 Dec 2026                 |
 | ------------------------------------- | --------------------------------- | -------------------------- |
@@ -61,6 +81,69 @@ antennas' distance behind the pin (about 3.7 m, worked out from the logs)._
 - On level ground it read about 1 cm left of the model (3.5 cm on 3 Dec).
 - Seven minutes on two passes is a first look, not a result.
 
+## 8 December: first day with the line shift on
+
+![Chart for 8 December, 35 minutes of sowing on straight passes. The drill was more than 5 cm off the model 26 % of the time without the line shift and 21 % as driven with it; measuring all the time it would have been 7 % (replayed). The line shift could measure only 31 % of the sowing time: the rest the tractor's RTK corrections were too old (57 %), the work sensor read lifted (26 %), or both. A line chart: the drill slid downhill about 1 cm per degree of roll. A dot chart by pass: driven one way the seed fell about 10 cm to one side of its pass, driven back about 12 cm to the other, so a pass sown both ways has its two halves 28 cm apart.](./img/drill-gps/offsets-8-dec.png)
+
+- The drill slid downhill about 1 cm for each degree of side slope, as on 3
+  and 5 Dec. On level ground it ran 1.7 cm left of the model.
+- The line shift moves the line only from a measure it trusts: both receivers
+  RTK fixed with fresh corrections, and the drill in work. That day the
+  tractor's corrections were too old for 57 % of the sowing time and the work
+  sensor read "lifted" for 26 % of it, so it measured only 31 % of the time.
+- The bigger error was the tractor: on straight passes it ran 9 to 10 cm left
+  of its line both ways, while AutoSteer asked about 1.5° right. The evening
+  before, **Smart WAS** had moved the wheel angle sensor's zero by 1.5°,
+  learned on short runs on a slope with the drill lifted. On 5 Dec, with the
+  drill sowing on the same line, the tractor ran on its line.
+- For a few minutes after the app was restarted, the drill's receiver had no
+  RTK and the map drew the drill up to 1.5 m aside. Since then the drill is
+  drawn from its GPS only with RTK.
+
+## 9 December: the steering zero, drill up or down
+
+Smart WAS run again on the same tractor, at the end of the day:
+
+- With the drill lifted it found the zero nearly right: 0.15° off. With the
+  drill down and sowing it found it 1.41° off (761 readings). So the angle
+  that drives the tractor straight changes by about 1.5° with the drill's
+  pull: about 10 cm sideways.
+- Earlier that day it had left out every reading while the internet in the
+  cab was down and the receiver kept its RTK fix on old corrections.
+
+Since then **Smart WAS** learns only on straight stretches, keeps the readings
+taken on old corrections, and each implement can keep its own steer angle for
+work: see [Smart WAS Calibration](/steering/tuning/#smart-was-calibration).
+
+## 10 December: the board's box tipped over
+
+- The tractor was on its line: 1.5 and 0.8 cm off its line, the two ways.
+- But the real drill ran 16 to 19 cm to the **right** of the model in **both**
+  directions, and the joints were about 33 cm.
+- The tractor's roll read about 6° too much: the box of the AiO board, with
+  the IMU inside, had tipped to the right. The roll brings the position down
+  from the antennas, 2.80 m high, to the ground, so the real tractor ran about
+  25 cm to the side of where the app put it, and the drill with it.
+- When the roll is off the same way in both directions, check how the board's
+  box is fixed first.
+
+## 11 December: box fixed, roll zero redone
+
+- **Morning**, box fixed but the old roll zero (−1.1°) still set: the drill
+  ran 5.5 and 9.3 cm **left** of the model, the two ways; joints about 15 cm.
+- After lunch the tractor's roll zero was found again by turning round on
+  the same spot (see [Roll zero by turning round](/steering/roll-zero/)): the
+  roll read −2.94° one way and +1.53° the other, so the zero is −0.71°.
+- **Afternoon**: the drill ran 0.2 and 3.6 cm left of the model, the two ways,
+  about 4 cm; joints about 8 cm. The other part was the tractor, about 2 cm
+  left of its line both ways: a small error in the wheel angle sensor's zero.
+- The tractor's corrections were older than 5 s for 60 to 73 % of the driving
+  time, so the line shift acted only 22 to 33 % of the time. With fresh
+  corrections it acted 84 to 96 % of the time and the joints were about 4 cm;
+  with old ones, about 9 cm.
+
+![Bar chart for the afternoon of 11 December: the share of time the work sensor said "working" while the drill was sowing, by the drill's tilt. 88 % with the left side 4 to 9° lower, 81 %, 70 %, 62 % and 56 % near level, then 53 %, 48 % and 35 % with the right side 4 to 9° lower. Left side down, the metering wheel's arm sits higher and the sensor sees it; right side down, the arm drops and the sensor loses it. Beside it, the day's sowing: morning 1.13 ha painted by the app and 0.43 ha sown but not painted, afternoon 3.83 + 0.81 ha. 1.24 ha of the 6.2 ha sown that day (20 %) was left off the map and painted back afterwards from the GPS logs. The fix: set the sensor so it sees the arm at its lowest working position.](./img/drill-gps/work-sensor-tilt.png)
+
 ## Other things the logs showed
 
 ### In the U-turns
@@ -82,11 +165,18 @@ carries the implement's log and the largest angle of the job.
 
 ### The work sensor
 
-The sensor on the drill's wheel, on the board's **WORK** input, read
-"lifted" for short moments while sowing: on the afternoon of 3 Dec about 19
-times a minute, almost all under 1 s; on 5 Dec mostly in soft ground near
-where the tractor got stuck. Each one turned the section off and left a gap
-on the map. The app does not filter it: the sensor is being adjusted.
+The sensor on the drill, on the board's **WORK** input, reads the arm of the
+metering wheel, on the drill's left side. It read "lifted" for short moments
+while sowing: on the afternoon of 3 Dec about 19 times a minute, almost all
+under 1 s; on 5 Dec mostly in soft ground near where the tractor got stuck;
+on 8 Dec over 1,400 short drops in under 3 hours. Each one turned the section
+off and left a gap on the map.
+
+On 11 Dec the logs showed why: the more the drill's right side is down, the
+more the arm drops out of the sensor's reach (chart above). From 3 to 11 Dec,
+2.6 of the 14.5 ha sown (18 %) was left off the map and painted back from the
+logs. The app does not filter it: the sensor is being moved so it sees the arm
+at its lowest working position.
 
 ### The tractor's roll zero
 
@@ -94,8 +184,12 @@ The roll zero matters: 0.4° wrong is 2 cm at a 2.80 m high antenna, on
 alternate sides each pass. It can be found from the field, without level
 ground: on neighbouring passes driven opposite ways over the same ground, the
 roll read one way and the other way, half added together, is the zero's
-error. For this tractor that gives about −1.1° on both days. The −1.5° set
-on a garage floor that day was 0.4° off: that floor is probably not level.
+error. For this tractor that gave about −1.1° on 3 and 5 Dec. The −1.5° set
+on a garage floor was 0.4° off: that floor is probably not level.
+
+After the board's box was fixed again on 11 Dec, turning round on one spot
+gave −0.71°. The app does this for you: the steer wizard's
+[Zero by turning round](/steering/roll-zero/).
 
 A quick check on any flat place: park, read the roll, turn round onto the
 same spot. With the right zero the two readings are equal and of opposite
@@ -109,10 +203,15 @@ cross-track columns were empty.
 
 ## Still open
 
-- The fixed offset on level ground, 3.5 cm on 3 Dec and 1 cm on 5 Dec, is not
-  explained yet. To check: the drill's roll zero on level ground, the disc
-  rows' centre against the drill's antenna 1 (1.17 m) and the pin to the
-  antennas with a tape, then a straight pass both ways on flat ground (the
-  card should read about 0).
-- The line shift has not been driven on a tractor.
-- Sections and the painted area still follow the model.
+- **The work sensor**: fit it so it sees the metering wheel's arm at its
+  lowest working position (lower sensor, longer target plate or a second
+  sensor).
+- **Internet in the tractor**: the line shift waits for fresh RTK
+  corrections, and they were too old for most of the time on 8 and 11 Dec.
+- **The last 8 cm**: the drill is now about 4 cm off the model and the
+  tractor about 2 cm left of its line both ways. Next: Smart WAS while
+  sowing, on a long straight pass with good signal.
+- The small fixed offset on level ground (3.5 cm on 3 Dec, 1 to 2 cm on 5
+  and 8 Dec) is not explained yet. To check: the drill's roll zero, the disc
+  rows' centre against the drill's antenna 1 and the pin to the antennas with
+  a tape.
