@@ -18,6 +18,9 @@ additions. Full details:
   The running firmware stays if anything fails.
 - **The GPS receiver set up by itself**: it finds the baud rate, identifies the
   receiver (F9P, X20P, UM982, a second F9P) and loads the settings it needs.
+- **New receiver firmware without opening the box**: u-center on a PC reaches
+  the receiver through the module
+  ([below](#new-receiver-firmware-over-the-network)).
 - **TM171 or BNO085 IMU**, found at start-up, with the TM171's calibration and
   settings on the page.
 - **Safety**: a WAS voltage check (a broken wire blocks AutoSteer), outputs off
@@ -68,6 +71,48 @@ with a dual F9P and a TM171, in its light theme._
   **Tractor** the same way: Save, OK, Restart now.
 
 What the app does with it: [A GPS on a trailed implement](/implements/implement-gps/).
+
+## New receiver firmware over the network
+
+A u-blox receiver (X20P, F9P) takes new firmware only on the port wired to
+the Teensy, so it used to mean opening the box. The **GPS** tab's card
+**Receiver firmware update over the network** lets u-center on a PC on the
+tractor's network talk to the receiver through the module. The Teensy only
+passes the bytes on: u-blox's own tool on the PC does the update.
+
+1. Park the tractor, with AutoSteer off and the PC on the network cable (not
+   through the XIAO).
+2. Choose the **Port**: **GPS** for the receiver (or the first F9P of two),
+   **GPS2** for the second F9P.
+3. Press **Start the bridge**, and **OK**. While it is on, the module does not
+   steer and sends no GPS to the app.
+4. On the PC, as the card's **How to connect u-center** says:
+   - u-center 2 (X20P): add a **TCP connection** to the module's address,
+     port **2218**, then update as on a USB cable. **Speed for port 2218** is
+     the receiver's speed: 460800 after the module's settings, 38400 from the
+     factory.
+   - u-center for the F9P, AOGConfigOMatic or u-blox's update tool need a COM
+     port: a program on the PC makes one over the network (RFC 2217) to the
+     module's address, port **2217**.
+5. When it is done, press **Stop**: the Teensy restarts and checks the
+   receiver as at start-up, and loads its settings again if the new firmware
+   came with the factory ones. With nothing from the PC for 15 minutes it
+   stops by itself the same way.
+
+![The card Receiver firmware update over the network, with the bridge on: State ON, GPS port: steering off, no GPS to the program; PC waiting for u-center (port 2218 or 2217); Speed now 460800 baud; Bytes 0 B to the receiver, 0 B back; Ends by itself after 15 min more with nothing from the PC. Then Port GPS, Speed for port 2218 at 460800, the button Stop (the Teensy restarts), Bridge on: connect u-center now, and How to connect u-center opened with its three steps](./img/fw-rx-bridge-card.png)
+
+While it is on, every tab of the page says so at the top:
+
+![The top of the page with the bridge on: Teensy · Tractor, v4.5_AiO_WEB, 192.168.5.126, the tabs, and a red note: Receiver bridge on (GPS tab): steering off, no GPS to the program. Stop it there when the update is done; it ends by itself after 15 min with nothing from the PC](./img/fw-rx-bridge-warning.png)
+
+_In the [module page simulator](https://renatorgr.github.io/Boards/teensy/),
+with an X20P, the tractor parked, in its light theme._
+
+- A cut in the middle (power, cable, the PC) does not harm a u-blox receiver:
+  start the bridge and the update again.
+- A receiver card that says the firmware is wrong now points to this card.
+- In the Boards firmware since 13 December 2026; not yet tried with u-center
+  on a tractor.
 
 ## The XIAO on the GPS2 port
 
