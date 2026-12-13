@@ -35,9 +35,15 @@ scheduled check keeps them in step, twice a day.
 3. **New beta**: when the beta release names another commit than
    `latestBeta.commit`, set `latestBeta` to it and take its marks off:
    `python3 scripts/next_beta.py --fork <clone> --beta <commit> --apply`.
-4. `npx prettier --write .`, `npx astro build`, then
+4. **Drill GPS results**: when a new day of the seed drill's GPS logs has
+   been analysed, add it to `src/content/docs/implements/implement-gps-results.md`
+   (a section for the day, its row in the day-by-day table, and what changed
+   under "Still open"), then move the date in its
+   `<!-- results-up-to: YYYY-MM-DD -->` comment to that day. Charts only in
+   English, with no field or farm names and no coordinates.
+5. `npx prettier --write .`, `npx astro build`, then
    `python3 scripts/check_site.py --private-words <file kept outside this repository>`.
-5. Commit to `main`; the site deploys by itself.
+6. Commit to `main`; the site deploys by itself.
 
 ## Rules for the pages
 
