@@ -246,9 +246,15 @@ only.
 - **On at first**, as the official app now plans with it for everyone.
 - On, the U-turn tab shows its **Max Turn Length** and hides what only the
   method before it reads (see above).
-- Two AutoSteer guards stand aside with it (an obstacle ahead with no turn
-  before it, and a line joined in the headland that runs out of the field),
-  and a [Go around](/field/obstacles/#going-round) obstacle on the pass gets a
-  U-turn before it.
+- With automatic U-turns on, the planner drives round an obstacle on the pass
+  itself, [Go around](/field/obstacles/#going-round) or not, so the pass is not
+  bent round it. With U-turns off, and on a boundary curve's laps, it still is
+  (_Next beta._)<!-- next-beta #677 -->.
+- Two AutoSteer guards (an obstacle ahead with no turn before it, and a line
+  joined in the headland that runs out of the field) go by the planner's
+  answer: they take AutoSteer off only where the planner has no turn, or when
+  it has not answered after a short wait (a second's driving, 1 m at least)
+  (_Next beta._)<!-- next-beta #678 -->. With U-turns off both work as
+  before.
 - Off, the method before the planner makes the U-turns, with its turn style,
   Smoothing and this fork's U-turn settings.
