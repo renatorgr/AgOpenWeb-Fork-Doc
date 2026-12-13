@@ -18,8 +18,8 @@ additions. Full details:
   The running firmware stays if anything fails.
 - **The GPS receiver set up by itself**: it finds the baud rate, identifies the
   receiver (F9P, X20P, UM982, a second F9P) and loads the settings it needs.
-- **New receiver firmware without opening the box**: u-center on a PC reaches
-  the receiver through the module
+- **New receiver firmware without opening the box**: u-blox's update program
+  on a PC reaches the receiver through the module
   ([below](#new-receiver-firmware-over-the-network)).
 - **TM171 or BNO085 IMU**, found at start-up, with the TM171's calibration and
   settings on the page.
@@ -76,34 +76,50 @@ What the app does with it: [A GPS on a trailed implement](/implements/implement-
 
 A u-blox receiver (X20P, F9P) takes new firmware only on the port wired to
 the Teensy, so it used to mean opening the box. The **GPS** tab's card
-**Receiver firmware update over the network** lets u-center on a PC on the
-tractor's network talk to the receiver through the module. The Teensy only
-passes the bytes on: u-blox's own tool on the PC does the update.
+**Receiver firmware update over the network** lets u-blox's update program
+on a PC on the tractor's network talk to the receiver through the module. The
+Teensy only passes the bytes on: u-blox's own program on the PC does the
+update.
 
 1. Park the tractor, with AutoSteer off and the PC on the network cable (not
    through the XIAO).
 2. Choose the **Port**: **GPS** for the receiver (or the first F9P of two),
-   **GPS2** for the second F9P.
+   **GPS2** for the second F9P. **Speed for port 2218** is the receiver's
+   speed: 460800 after the module's settings, 38400 from the factory.
 3. Press **Start the bridge**, and **OK**. While it is on, the module does not
    steer and sends no GPS to the app.
-4. On the PC, as the card's **How to connect u-center** says:
-   - u-center 2 (X20P): add a **TCP connection** to the module's address,
-     port **2218**, then update as on a USB cable. **Speed for port 2218** is
-     the receiver's speed: 460800 after the module's settings, 38400 from the
-     factory.
-   - u-center for the F9P, AOGConfigOMatic or u-blox's update tool need a COM
-     port: a program on the PC makes one over the network (RFC 2217) to the
-     module's address, port **2217**.
-   - u-blox's update tool, `ubxfwupdate`, can also go straight to port
-     **2218** with `-p <module address>:2218` (for example
-     `-p 192.168.5.126:2218`), with no COM port program. It sets the speeds
-     of the update itself.
+4. On the PC, use the card's **The update command** (it is under the Stop
+   button):
+   - Download the new firmware from u-blox. The card says which: for the
+     X20P, the newest HPG from u-blox's ZED-X20P page (HPG 2.12 on
+     13 December 2026); for the F9P, HPG 1.13 (`UBX113.bin`), the firmware
+     the AgOpenGPS settings are made for, the same file for a single F9P and
+     both of a pair (one at a time, Stop in between). A UM982 is a Unicore
+     receiver: u-blox's program does not update it.
+   - Type the file's name in **Firmware file** (its name in Downloads, or the
+     whole path). The box under it then holds the whole command, with the
+     module's address, port **2218**, the bridge's speed and the receiver's
+     safe boot.
+   - Press **Copy the command**, paste it in the Windows **Command Prompt**
+     (cmd, not PowerShell) with no u-center connected, and wait: about 40 s
+     for an X20P, until it says **Firmware Update SUCCESS**.
+   - The program is `ubxfwupdate.exe`, which comes with u-center 2.
 5. When it is done, press **Stop**: the Teensy restarts and checks the
-   receiver as at start-up, and loads its settings again if the new firmware
-   came with the factory ones. With nothing from the PC for 15 minutes it
-   stops by itself the same way.
+   receiver as at start-up. The receiver comes back with its factory
+   settings, and the Teensy loads the AgOpenGPS settings into it by itself.
+   With nothing from the PC for 15 minutes it stops by itself the same way.
+6. If it fails, download the report from the **Firmware** tab before Stop.
+   **Version poll failed** at once means the receiver sits in its loader after
+   a failed try: cut the board's power for 10 s, then start again.
 
-![The card Receiver firmware update over the network, with the bridge on: State ON, GPS port: steering off, no GPS to the program; PC waiting for u-center (port 2218 or 2217); Speed now 460800 baud; Bytes 0 B to the receiver, 0 B back; Ends by itself after 15 min more with nothing from the PC. Then Port GPS, Speed for port 2218 at 460800, the button Stop (the Teensy restarts), Bridge on: connect u-center now, and How to connect u-center opened with its three steps](./img/fw-rx-bridge-card.png)
+The card's **Other programs** says what else can reach the receiver: u-center
+2 with a **TCP connection** to port **2218**, to look at the receiver (its own
+firmware update does not work there, as it does not use the safe boot the
+update needs), and programs that need a COM port (u-center for the F9P,
+AOGConfigOMatic) through a program on the PC that makes one over the network
+(RFC 2217) to port **2217**, not tried for an update yet.
+
+![The card Receiver firmware update over the network, with the bridge on: State ON, GPS port: steering off, no GPS to the program; PC waiting for u-center (port 2218 or 2217); Speed now 460800 baud; Bytes 0 B to the receiver, 0 B back; Ends by itself after 15 min more with nothing from the PC. Then Port GPS, Speed for port 2218 at 460800, the button Stop (the Teensy restarts). Under it, The update command: ZED-X20P: the newest HPG firmware from u-blox's ZED-X20P page (HPG 2.12 on 13 Dec 2026); Firmware file with an example X20P file name; the command box with ubxfwupdate.exe, -p 192.168.5.126:2218, -b 460800:9600:460800 and the safe boot options; the button Copy the command; four steps; and Other programs, folded](./img/fw-rx-bridge-card.png)
 
 While it is on, every tab of the page says so at the top:
 
@@ -124,11 +140,11 @@ with an X20P, the tractor parked, in its light theme._
 - A cut in the middle (power, cable, the PC) does not harm a u-blox receiver:
   start the bridge and the update again.
 - A receiver card that says the firmware is wrong now points to this card.
-- In the Boards firmware since 13 December 2026. First tries with an X20P
-  that day: u-center 2 on port 2218 read the receiver well, but its own
-  update did not work over the network. `ubxfwupdate` straight on port 2218
-  is the way being tried now. A receiver left in its safe boot mode comes back
-  on its old firmware once the board's power is switched off and on.
+- In the Boards firmware since 13 December 2026. That day the card's command
+  (`ubxfwupdate` straight on port 2218, with the safe boot) updated an X20P
+  from HPG 2.11 to 2.12 in 38 s. u-center 2's own update had failed over the
+  network first. A receiver left in its safe boot mode comes back on its old
+  firmware once the board's power is switched off and on.
 
 ## The XIAO on the GPS2 port
 
