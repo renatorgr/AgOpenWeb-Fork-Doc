@@ -94,6 +94,10 @@ passes the bytes on: u-blox's own tool on the PC does the update.
    - u-center for the F9P, AOGConfigOMatic or u-blox's update tool need a COM
      port: a program on the PC makes one over the network (RFC 2217) to the
      module's address, port **2217**.
+   - u-blox's update tool, `ubxfwupdate`, can also go straight to port
+     **2218** with `-p <module address>:2218` (for example
+     `-p 192.168.5.126:2218`), with no COM port program. It sets the speeds
+     of the update itself.
 5. When it is done, press **Stop**: the Teensy restarts and checks the
    receiver as at start-up, and loads its settings again if the new firmware
    came with the factory ones. With nothing from the PC for 15 minutes it
@@ -105,14 +109,26 @@ While it is on, every tab of the page says so at the top:
 
 ![The top of the page with the bridge on: Teensy · Tractor, v4.5_AiO_WEB, 192.168.5.126, the tabs, and a red note: Receiver bridge on (GPS tab): steering off, no GPS to the program. Stop it there when the update is done; it ends by itself after 15 min with nothing from the PC](./img/fw-rx-bridge-warning.png)
 
+The buttons the module refuses while the bridge is on are greyed out: the
+Firmware tab's installs, the Settings tab's Save, Restore defaults and the
+notes' Save, the GPS tab's reads and checks, and the IMU tab's. The Settings,
+GPS, IMU and Firmware tabs say why:
+
+![The Firmware tab with the bridge on: under the tabs, the orange note Some buttons are greyed out while the receiver bridge is on (GPS tab): stop it there first. In the Teensy Firmware card, Install from GitHub, Install from a file… and Go back to the previous firmware are greyed out; Restart Teensy, in the This Teensy card, is not](./img/fw-rx-bridge-greyed.png)
+
 _In the [module page simulator](https://renatorgr.github.io/Boards/teensy/),
 with an X20P, the tractor parked, in its light theme._
 
+- The bridge does not start during a TM171 calibration, nor while the
+  receiver is being checked, read or set up.
 - A cut in the middle (power, cable, the PC) does not harm a u-blox receiver:
   start the bridge and the update again.
 - A receiver card that says the firmware is wrong now points to this card.
-- In the Boards firmware since 13 December 2026; not yet tried with u-center
-  on a tractor.
+- In the Boards firmware since 13 December 2026. First tries with an X20P
+  that day: u-center 2 on port 2218 read the receiver well, but its own
+  update did not work over the network. `ubxfwupdate` straight on port 2218
+  is the way being tried now. A receiver left in its safe boot mode comes back
+  on its old firmware once the board's power is switched off and on.
 
 ## The XIAO on the GPS2 port
 
