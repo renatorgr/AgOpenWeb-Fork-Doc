@@ -16,8 +16,9 @@ build.
 
 - The extras are in 8 groups that fold: tap a group to open it. Each group
   says how many of its extras are on.
-- Every extra is **on** at first, except the diagnostics line and the new
-  U-turn planner, which are off as in the official app.
+- Every extra is **on** at first, except the diagnostics line, which is off
+  as in the official app. The U-turn planner is on at first too, as in the
+  official app (_Next beta._)<!-- next-beta #675 -->.
 - The choice is kept **on this computer**, not in the vehicle or tool profile.
 - Each change is written in the log, and a bug report lists the extras that
   are off.
@@ -40,7 +41,7 @@ that, install the official one.
 In the page's groups and order. "Off" is what the app does with the extra
 switched off.
 
-![The whole Fork Extras page with every group opened: each extra with its On or Off button, what it does when on, and the official way when off. The new U-turn planner and the diagnostics line are off](./img/fork-extras-page.png)
+![The whole Fork Extras page with every group opened: each extra with its On or Off button, what it does when on, and the official way when off. Only the diagnostics line is off; the U-turn planner, now named U-turns by the search planner, is on](./img/fork-extras-page.png)
 
 ### Steering
 
@@ -53,12 +54,12 @@ switched off.
 
 ### U-turns
 
-| Extra                                                 | Off                                                                                                                                                                                          |
-| ----------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| The U-turn tab's extras                               | Turned at the first crossing, the nearest point of a new line, AutoSteer off at a dead end, U-turns planned for the tractor, no teardrop, U-turns at the turn line. Only with AutoSteer off. |
-| Slow down before a U-turn                             | No warning; the U-turn is steered the same.                                                                                                                                                  |
-| U-turn skip kept per field                            | The skip choice is kept until AgOpenWeb closes, and the next field opened gets the last one used.                                                                                            |
-| U-turns by the new planner (being built, for testing) | U-turns are made as before. Off at first; changes at the next start.                                                                                                                         |
+| Extra                                                               | Off                                                                                                                                                                                                                                                                         |
+| ------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| The U-turn tab's extras                                             | Turned at the first crossing, the nearest point of a new line, AutoSteer off at a dead end, U-turns planned for the tractor, no teardrop, U-turns at the turn line. Only with AutoSteer off. All but joining a new line act only with the U-turn method before the planner. |
+| Slow down before a U-turn                                           | No warning; the U-turn is steered the same.                                                                                                                                                                                                                                 |
+| U-turn skip kept per field                                          | The skip choice is kept until AgOpenWeb closes, and the next field opened gets the last one used.                                                                                                                                                                           |
+| U-turns by the search planner (_Next beta._)<!-- next-beta #675 --> | The U-turn method before the planner makes them, with its turn style, Smoothing and the U-turn tab's extras. Changes at the next start.                                                                                                                                     |
 
 ### Field, headland and obstacles
 
@@ -126,6 +127,6 @@ off there until its version 1.0. This fork runs them.
 - [Steering tests](/steering/)
 - [Map drawings](/implements/pictures/)
 - [Bug report, whole day's logs](/screen/bug-reports/)
-- [The new U-turn planner](/field/u-turns/#the-official-apps-new-u-turn-planner)
+- [The U-turn planner](/field/u-turns/#the-official-apps-u-turn-planner)
 - [Headland, U-turn skip and line kept per implement](/implements/per-implement/)
 - [The simulator's 10x](/screen/simulator/)

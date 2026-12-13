@@ -1,6 +1,6 @@
 ---
 title: Zero the roll without level ground
-description: The steer wizard's Roll Calibration step finds the tractor's roll zero by measuring it standing one way, then turned round with the rear wheels on the same marks.
+description: The tractor's roll zero found by measuring it standing one way, then turned round with the rear wheels on the same marks, in the steer wizard or from Roll Correction and Vehicle › Roll.
 sidebar:
   order: 3
 ---
@@ -51,6 +51,47 @@ _In the app, with a test sender playing the tractor's receiver: turned round
   place. The zero then stays as it was.
 - Every run with something measured goes in the
   [calibration history](/steering/calibration-history/).
+
+## From Roll Correction or Vehicle › Roll
+
+:::note[Next beta]
+<!-- next-beta #674 -->
+
+Not in the beta of 12 December 2026: there it is only in the steer wizard.
+:::
+
+The same zero by turning round also opens outside the steer wizard, on a
+**Tractor Roll Zero** card:
+
+- **Tools › Utilities › Roll Correction**: the row **No level ground**, under
+  Zero Roll, with **Zero by turning round…**.
+- **Vehicle Configuration › Roll**: **Zero by turning round…** under **Zero
+  Now**.
+
+![Left, Tools, Roll Correction: the roll gauge, Invert roll Off, Zero Roll, then the new row No level ground with Zero by turning round, and Roll Zero Offset 0.40°. Right, the Tractor Roll Zero card it opens: Not started, three green checks (RTK fixed, The antennas' heading ($PAOGI, a dual receiver), Standing still), the button Zero by turning round, the steps in short, Roll zero in use: 0.40°, and A zero found here is saved with the vehicle profile at once](./img/tractor-roll-zero-tools.png)
+
+![Vehicle Configuration, Roll tab: Roll zero 0.397, then the buttons Zero Now, Zero by turning round and Remove Offset, Roll filter and Invert roll](./img/tractor-roll-zero-vehicle.png)
+
+_In the app, with a test sender playing the tractor's receiver._
+
+- The card has the same checks, turn bar and rear axle spot as the wizard's
+  step, and the same steps and limits. It has no dark screen behind it, so the
+  map stays in sight while the tractor is turned round.
+- A zero found on the card is **saved with the vehicle profile at once**; a
+  message says if it could not be. The wizard's is still saved when the wizard
+  ends.
+- Keep the card open until both ways are measured: closing it stops the run.
+  A run started in the steer wizard goes on there; the card only shows it.
+
+## Zero Roll and Zero Now
+
+**Zero Roll** (the steer wizard, Roll Correction) and **Zero Now** (Vehicle ›
+Roll) take the zero from the roll of the last second, as the receiver or the
+IMU sent it (_Next beta._)<!-- next-beta #674 -->:
+
+- Pressed twice, they give the same zero.
+- With no roll heard in the last second, they are refused and nothing changes.
+- Each one goes in the [calibration history](/steering/calibration-history/).
 
 The implement's GPS has its own
 [roll zero by turning round](/implements/implement-gps/#zero-the-roll-without-level-ground),

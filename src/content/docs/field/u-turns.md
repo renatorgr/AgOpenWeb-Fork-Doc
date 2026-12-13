@@ -14,6 +14,19 @@ Together they are **The U-turn tab's extras** on the
 off), the U-turn tab has only the official settings, and the fork's are kept
 for later.
 
+:::note[Next beta]
+<!-- next-beta #675 -->
+
+**The planner makes the U-turns.** As in the official app, the
+[search planner](/field/u-turns/#the-official-apps-u-turn-planner) now makes
+the U-turns. Its turns do not use this fork's headland gap, dead end way,
+U-turns planned for, teardrop or U-turns near the crop: the U-turn tab hides
+them while the planner runs, with the turn style and Smoothing. **Joining a new
+line in the headland** works with both and stays. To use the others, switch
+off Fork Extras: **U-turns by the search planner**; it changes at the next
+start. In the beta of 12 December 2026 the planner is still off at first.
+:::
+
 :::caution[Simulator first]
 Most of these have been driven many times in the simulator on real field
 shapes, and some on a tractor. Stay in the seat and watch each new kind of
@@ -27,6 +40,8 @@ turn the first time.
 Each of this fork's settings on the tab has an orange **?** beside its name:
 tap it to show or hide a short note on what the setting does. The notes start
 folded, so the tab scrolls less (_Next beta._)<!-- next-beta #673 -->.
+
+_The tab with the planner off, so it shows every setting of this fork._
 
 ### Drive across a headland gap up to
 
@@ -214,16 +229,26 @@ pass along the fence), the manual U-turn button did nothing, even to turn away
 from the fence. Now the turn is made as long as the implement stays inside the
 boundary.
 
-## The official app's new U-turn planner
+## The official app's U-turn planner
 
-The official app is building a new U-turn planner that will replace today's
-U-turns. It can be tried in this fork with Fork Extras: **U-turns by the new
-planner (being built, for testing)**.
+The official app's search planner makes the automatic and manual U-turns in
+place of the method before it. In this fork it is Fork Extras: **U-turns by
+the search planner**, and it changes the next time AgOpenWeb starts.
 
-- **Off at first**, as in the official app. It changes the next time AgOpenWeb
-  starts.
-- On, it makes the automatic and manual U-turns, and the U-turn tab shows its
-  **Max Turn Length**.
-- **For the simulator only.** Not for the field yet: two AutoSteer guards stand
-  aside with it (an obstacle ahead with no turn before it, and a line joined in
-  the headland that runs out of the field).
+:::note[Next beta]
+<!-- next-beta #675 -->
+
+Not in the beta of 12 December 2026: there it is called **U-turns by the new
+planner (being built, for testing)**, is off at first and is for the simulator
+only.
+:::
+
+- **On at first**, as the official app now plans with it for everyone.
+- On, the U-turn tab shows its **Max Turn Length** and hides what only the
+  method before it reads (see above).
+- Two AutoSteer guards stand aside with it (an obstacle ahead with no turn
+  before it, and a line joined in the headland that runs out of the field),
+  and a [Go around](/field/obstacles/#going-round) obstacle on the pass gets a
+  U-turn before it.
+- Off, the method before the planner makes the U-turns, with its turn style,
+  Smoothing and this fork's U-turn settings.
