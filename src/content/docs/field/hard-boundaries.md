@@ -40,6 +40,14 @@ goes off with the alarm.
 - In a U-turn too, an implement already inside a hard obstacle takes AutoSteer
   off. The implement is looked at every 0.25 m, and a trailed one is followed
   along the curve as it is pulled.
+- A U-turn planned ahead cuts the look short at the turn's start only when the
+  tractor will drive on into that turn: within 1.5 m of its way in and 45° of
+  its heading, with the start ahead. With the official app's
+  [U-turn planner](/field/u-turns/#the-official-apps-u-turn-planner), a turn
+  driven wide can leave the tractor several metres off the next pass, or
+  facing back, with the next turn already planned. The fence and hard
+  obstacle checks then look the whole way, so AutoSteer still goes off before
+  the implement crosses (_Next beta._)<!-- next-beta #681 -->.
 
 ## No line outside a hard boundary
 

@@ -5,11 +5,11 @@ sidebar:
   order: 7
 ---
 
-<!-- results-up-to: 2026-12-11 -->
+<!-- results-up-to: 2026-12-14 -->
 
 Results from a 3 m trailed no-till seed drill with its own GPS, set up as on
-[A GPS on a trailed implement](/implements/implement-gps/). Five days of
-sowing on sloping fields, from 3 to 11 December 2026.
+[A GPS on a trailed implement](/implements/implement-gps/). Six days of
+sowing on sloping fields, from 3 to 14 December 2026.
 
 - **Without**: what was measured, the drill's real place against where
   AgOpenWeb's trailer model puts it.
@@ -144,6 +144,37 @@ work: see [Smart WAS Calibration](/steering/tuning/#smart-was-calibration).
 
 ![Bar chart for the afternoon of 11 December: the share of time the work sensor said "working" while the drill was sowing, by the drill's tilt. 88 % with the left side 4 to 9° lower, 81 %, 70 %, 62 % and 56 % near level, then 53 %, 48 % and 35 % with the right side 4 to 9° lower. Left side down, the metering wheel's arm sits higher and the sensor sees it; right side down, the arm drops and the sensor loses it. Beside it, the day's sowing: morning 1.13 ha painted by the app and 0.43 ha sown but not painted, afternoon 3.83 + 0.81 ha. 1.24 ha of the 6.2 ha sown that day (20 %) was left off the map and painted back afterwards from the GPS logs. The fix: set the sensor so it sees the arm at its lowest working position.](./img/drill-gps/work-sensor-tilt.png)
 
+## 14 December: sowing without RTK
+
+No RTK corrections reached the tractor all afternoon (13:22 to 18:55): the
+receivers worked on their own, with no fix better than plain GPS.
+
+- AutoSteer was on for half the driving time (2.3 of 4.6 h). Working speed
+  was about 6.8 km/h.
+- The work sensor flickered all day: 11,408 changes in the day's log. The app
+  painted 3.58 ha; painted again from the drill's log, 5.34 ha. 61 gaps
+  (0.36 ha) are still left; in the two biggest the sensor read "lifted" the
+  whole time.
+- **The position was off by about 1.4 m.** The holes left round 24 trees in
+  the sown passes sat 1.4 m north and 0.2 m east of where the field's
+  obstacles have them (median), the same driving either way along a pass. So
+  it is an offset of the position without RTK, not a delay. The trees were
+  drawn from a photo, which may itself be about 1 m off.
+- The drill's height from its own GPS (its altitude less the tractor's): only
+  the quick step as it is lowered or lifted can be read, about 0.32 m. Without
+  RTK the slow difference drifts by up to 0.5 m a minute.
+- The pressure kickout (the driver turning the steering wheel) took AutoSteer
+  off 142 times. 99 of
+  them were mid-pass on straight passes, and 62 of those had a tree within
+  3 m of the way ahead in the next 30 m: the driver steering round trees that
+  were not marked as obstacles. 31 came with the wheels turned more than 8°,
+  and 11 in automatic U-turns (21 U-turns started, about 7 finished).
+
+![Six zooms, each 30 by 30 m, round three trees in the sown passes. Green is what the app painted, blue what the drill's log adds, and a red outline is the tree as the field's obstacles have it. Not moved, each hole in the paint sits beside its outline; moved 1.4 m south and 0.2 m west, the holes sit on the outlines](./img/drill-gps/tree-holes-14-dec.png)
+
+_Left of each pair the paint as logged, right of it moved 1.4 m south and
+0.2 m west: the holes the trees left then sit on their outlines._
+
 ## Other things the logs showed
 
 ### In the U-turns
@@ -152,6 +183,29 @@ The real drill ran **inside** the model's path in the turns: on the morning
 of 3 Dec, 8 turns, 1 to 21 cm on average, up to 47 cm; over the afternoon's
 turns 8 cm on average. The trailing hitch length that fits the drill's own
 heading best is 4.1 to 4.5 m; 4.15 m was set.
+
+### Back on the pass after a turn
+
+How far the tractor drives after a U-turn lands before the drill is back on
+its pass: the official app's U-turn planner calls it the **settling
+distance** (its **Extension** setting, 20 m at first). Measured on
+14 December from 47 turns of 3 to 11 December, with AutoSteer on for the
+60 m after each landing (U-turns by the method before the planner, radius
+7.7 m):
+
+- **Automatic U-turns** (11): the drill landed 0.74 m off its pass. It was
+  within 5 cm after 14.5 m (median), after 21.9 m in 4 turns of 5, and after
+  43.9 m at most.
+- **Turned by hand, then AutoSteer** (36): the drill landed 0.14 m off. Within
+  5 cm after 11.7 m (median), and after 19.2 m in 4 turns of 5.
+- So the 20 m the planner starts with fits this drill.
+- In the automatic turns the tractor turned about 2° less than AutoSteer
+  asked (worked out from its path, slip included): about 18° at the median,
+  so the real radius was about 8.2 m, not 7.7 m. 5 m before landing the
+  tractor was still 32° off the pass (11° when turned by hand): that is why
+  the drill landed further off.
+
+![Line chart: the drill's working centre from the tractor's track, in cm, against the distance driven after the turn lands, 0 to 60 m. Automatic U-turns (median of 11) start about 80 cm off and are within 5 cm from about 15 m; turned by hand then AutoSteer (median of 36) start about 14 cm off and are within 5 cm from about 10 m. A line marks the planner's default Extension of 20 m. Thin lines show each turn](./img/drill-gps/settling-after-turns.png)
 
 ### The largest angle
 
@@ -175,8 +229,9 @@ off and left a gap on the map.
 On 11 Dec the logs showed why: the more the drill's right side is down, the
 more the arm drops out of the sensor's reach (chart above). From 3 to 11 Dec,
 2.6 of the 14.5 ha sown (18 %) was left off the map and painted back from the
-logs. The app does not filter it: the sensor is being moved so it sees the arm
-at its lowest working position.
+logs. On 14 Dec it changed 11,408 times in the day, and the app painted only
+3.58 of the 5.34 ha sown. The app does not filter it: the sensor is being
+moved so it sees the arm at its lowest working position.
 
 ### The tractor's roll zero
 
@@ -208,6 +263,7 @@ cross-track columns were empty.
   sensor).
 - **Internet in the tractor**: the line shift waits for fresh RTK
   corrections, and they were too old for most of the time on 8 and 11 Dec.
+  On 14 Dec none came at all, and the position was about 1.4 m off.
 - **The last 8 cm**: the drill is now about 4 cm off the model and the
   tractor about 2 cm left of its line both ways. Next: Smart WAS while
   sowing, on a long straight pass with good signal.
