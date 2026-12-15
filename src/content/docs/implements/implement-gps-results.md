@@ -187,8 +187,9 @@ heading best is 4.1 to 4.5 m; 4.15 m was set.
 ### Back on the pass after a turn
 
 How far the tractor drives after a U-turn lands before the drill is back on
-its pass: the official app's U-turn planner calls it the **settling
-distance** (its **Extension** setting, 20 m at first). Measured on
+its pass: the official app's U-turn planner calls it the **Settling
+distance** (on **Configure Tool… › U-Turn**, called Extension before; 20 m at
+first). Measured on
 14 December from 47 turns of 3 to 11 December, with AutoSteer on for the
 60 m after each landing (U-turns by the method before the planner, radius
 7.7 m):

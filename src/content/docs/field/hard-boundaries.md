@@ -47,7 +47,7 @@ goes off with the alarm.
   driven wide can leave the tractor several metres off the next pass, or
   facing back, with the next turn already planned. The fence and hard
   obstacle checks then look the whole way, so AutoSteer still goes off before
-  the implement crosses (_Next beta._)<!-- next-beta #681 -->.
+  the implement crosses.
 
 ## No line outside a hard boundary
 

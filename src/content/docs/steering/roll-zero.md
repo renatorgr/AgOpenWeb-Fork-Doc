@@ -54,12 +54,6 @@ _In the app, with a test sender playing the tractor's receiver: turned round
 
 ## From Roll Correction or Vehicle › Roll
 
-:::note[Next beta]
-<!-- next-beta #674 -->
-
-Not in the beta of 12 December 2026: there it is only in the steer wizard.
-:::
-
 The same zero by turning round also opens outside the steer wizard, on a
 **Tractor Roll Zero** card:
 
@@ -87,7 +81,7 @@ _In the app, with a test sender playing the tractor's receiver._
 
 **Zero Roll** (the steer wizard, Roll Correction) and **Zero Now** (Vehicle ›
 Roll) take the zero from the roll of the last second, as the receiver or the
-IMU sent it (_Next beta._)<!-- next-beta #674 -->:
+IMU sent it:
 
 - Pressed twice, they give the same zero.
 - With no roll heard in the last second, they are refused and nothing changes.

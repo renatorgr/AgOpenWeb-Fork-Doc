@@ -55,7 +55,7 @@ slow down to is shown (Fork Extras: **Slow down before a Go around bend**).
 With the official app's [U-turn planner](/field/u-turns/#the-official-apps-u-turn-planner)
 and automatic U-turns on, the planner drives round an obstacle on the pass
 itself, so the pass is not bent round it. The bend is still used with U-turns
-off and on a boundary curve's laps (_Next beta._)<!-- next-beta #677 -->.
+off and on a boundary curve's laps.
 
 The side the tractor goes round an obstacle is chosen for each pass on its
 own, once the obstacle is behind the tractor.

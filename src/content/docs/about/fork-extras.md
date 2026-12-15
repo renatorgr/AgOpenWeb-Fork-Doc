@@ -18,7 +18,7 @@ build.
   says how many of its extras are on.
 - Every extra is **on** at first, except the diagnostics line, which is off
   as in the official app. The U-turn planner is on at first too, as in the
-  official app (_Next beta._)<!-- next-beta #675 -->.
+  official app.
 - The choice is kept **on this computer**, not in the vehicle or tool profile.
 - Each change is written in the log, and a bug report lists the extras that
   are off.
@@ -54,12 +54,12 @@ switched off.
 
 ### U-turns
 
-| Extra                                                               | Off                                                                                                                                                                                                                                                                         |
-| ------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| The U-turn tab's extras                                             | Turned at the first crossing, the nearest point of a new line, AutoSteer off at a dead end, U-turns planned for the tractor, no teardrop, U-turns at the turn line. Only with AutoSteer off. All but joining a new line act only with the U-turn method before the planner. |
-| Slow down before a U-turn                                           | No warning; the U-turn is steered the same.                                                                                                                                                                                                                                 |
-| U-turn skip kept per field                                          | The skip choice is kept until AgOpenWeb closes, and the next field opened gets the last one used.                                                                                                                                                                           |
-| U-turns by the search planner (_Next beta._)<!-- next-beta #675 --> | The U-turn method before the planner makes them, with its turn style, Smoothing and the U-turn tab's extras. Changes at the next start.                                                                                                                                     |
+| Extra                         | Off                                                                                                                                                                                                                                                                         |
+| ----------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| The U-turn tab's extras       | Turned at the first crossing, the nearest point of a new line, AutoSteer off at a dead end, U-turns planned for the tractor, no teardrop, U-turns at the turn line. Only with AutoSteer off. All but joining a new line act only with the U-turn method before the planner. |
+| Slow down before a U-turn     | No warning; the U-turn is steered the same.                                                                                                                                                                                                                                 |
+| U-turn skip kept per field    | The skip choice is kept until AgOpenWeb closes, and the next field opened gets the last one used.                                                                                                                                                                           |
+| U-turns by the search planner | The U-turn method before the planner makes them, with its turn style, Smoothing and the U-turn tab's extras. Changes at the next start.                                                                                                                                     |
 
 ### Field, headland and obstacles
 

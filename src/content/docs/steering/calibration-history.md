@@ -14,7 +14,7 @@ measures**, even the ones the app does not use yet.
 For each vehicle profile, one line per run:
 
 - the roll zero and the WAS zero; the roll zero of **Zero Roll** and **Zero
-  Now** too (_Next beta._)<!-- next-beta #674 -->;
+  Now** too;
 - the motor test's ramp;
 - the maximum steering angle (both locks, where it started, whether it was
   still turning);

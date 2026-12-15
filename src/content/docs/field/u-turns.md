@@ -14,17 +14,15 @@ Together they are **The U-turn tab's extras** on the
 off), the U-turn tab has only the official settings, and the fork's are kept
 for later.
 
-:::note[Next beta]
-<!-- next-beta #675 -->
-
-**The planner makes the U-turns.** As in the official app, the
-[search planner](/field/u-turns/#the-official-apps-u-turn-planner) now makes
-the U-turns. Its turns do not use this fork's headland gap, dead end way,
-U-turns planned for, teardrop or U-turns near the crop: the U-turn tab hides
-them while the planner runs, with the turn style and Smoothing. **Joining a new
-line in the headland** works with both and stays. To use the others, switch
-off Fork Extras: **U-turns by the search planner**; it changes at the next
-start. In the beta of 12 December 2026 the planner is still off at first.
+:::note[The planner makes the U-turns]
+As in the official app, the
+[search planner](/field/u-turns/#the-official-apps-u-turn-planner) makes the
+U-turns, on at first. Its turns do not use this fork's headland gap, dead end
+way, U-turns planned for, teardrop or U-turns near the crop: the U-turn tab
+hides them while the planner runs, with the turn style and Smoothing.
+**Joining a new line in the headland** works with both and stays. To use the
+others, switch off Fork Extras: **U-turns by the search planner**; it changes
+at the next start.
 :::
 
 :::caution[Simulator first]
@@ -39,7 +37,7 @@ turn the first time.
 
 Each of this fork's settings on the tab has an orange **?** beside its name:
 tap it to show or hide a short note on what the setting does. The notes start
-folded, so the tab scrolls less (_Next beta._)<!-- next-beta #673 -->.
+folded, so the tab scrolls less.
 
 _The tab with the planner off, so it shows every setting of this fork._
 
@@ -235,30 +233,24 @@ The official app's search planner makes the automatic and manual U-turns in
 place of the method before it. In this fork it is Fork Extras: **U-turns by
 the search planner**, and it changes the next time AgOpenWeb starts.
 
-:::note[Next beta]
-<!-- next-beta #675 -->
-
-Not in the beta of 12 December 2026: there it is called **U-turns by the new
-planner (being built, for testing)**, is off at first and is for the simulator
-only.
-:::
-
 - **On at first**, as the official app now plans with it for everyone.
 - On, the U-turn tab shows its **Max Turn Length** and hides what only the
-  method before it reads (see above).
+  method before it reads (see above). There the Extension is called
+  **Settling distance**: the straight run the implement needs on the next
+  pass to be back on the line after a turn. For a trailed seed drill the
+  logs say 20 m fits: see
+  [Back on the pass after a turn](/implements/implement-gps-results/#back-on-the-pass-after-a-turn).
 - With automatic U-turns on, the planner drives round an obstacle on the pass
   itself, [Go around](/field/obstacles/#going-round) or not, so the pass is not
-  bent round it. With U-turns off, and on a boundary curve's laps, it still is
-  (_Next beta._)<!-- next-beta #677 -->.
+  bent round it. With U-turns off, and on a boundary curve's laps, it still is.
 - That holds at the very end of each of the planner's turns too: the next
   pass is no longer bent there, the tractor no longer follows such a bend past
   the planner's next turn, and **No room to go around … on this pass** no
-  longer shows at every turn's end (_Next beta._)<!-- next-beta #679 -->.
+  longer shows at every turn's end.
 - Two AutoSteer guards (an obstacle ahead with no turn before it, and a line
   joined in the headland that runs out of the field) go by the planner's
   answer: they take AutoSteer off only where the planner has no turn, or when
-  it has not answered after a short wait (a second's driving, 1 m at least)
-  (_Next beta._)<!-- next-beta #678 -->. With U-turns off both work as
+  it has not answered after a short wait (a second's driving, 1 m at least). With U-turns off both work as
   before.
 - Off, the method before the planner makes the U-turns, with its turn style,
   Smoothing and this fork's U-turn settings.
