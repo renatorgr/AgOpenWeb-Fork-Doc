@@ -160,6 +160,14 @@ receivers worked on their own, with no fix better than plain GPS.
   obstacles have them (median), the same driving either way along a pass. So
   it is an offset of the position without RTK, not a delay. The trees were
   drawn from a photo, which may itself be about 1 m off.
+- **AutoSteer swung more on its line.** Over 7.6 km of straight passes, the
+  distance from the line changed by 12.8 cm within 20 m (median; 6.5 cm on
+  11 Dec with RTK) and crossed from one side to the other 9.2 times every
+  100 m (2.4 with RTK). Standing still, the position wandered 15 to 50 cm in
+  2 to 3 minutes. In the field the joints overlapped one way and left gaps of
+  20 to 30 cm the other.
+- The roll read −0.61° one way and +0.42° the other: the roll zero and the
+  board's box were still right.
 - The drill's height from its own GPS (its altitude less the tractor's): only
   the quick step as it is lowered or lifted can be read, about 0.32 m. Without
   RTK the slow difference drifts by up to 0.5 m a minute.
@@ -200,6 +208,9 @@ first). Measured on
 - **Turned by hand, then AutoSteer** (36): the drill landed 0.14 m off. Within
   5 cm after 11.7 m (median), and after 19.2 m in 4 turns of 5.
 - So the 20 m the planner starts with fits this drill.
+- Tried again with the 16 turns of 14 December (all turned by hand): without
+  RTK the two receivers' own errors (4.5 cm, against 1.5 cm with RTK) hide
+  the settling. It needs another day with RTK on both.
 - In the automatic turns the tractor turned about 2° less than AutoSteer
   asked (worked out from its path, slip included): about 18° at the median,
   so the real radius was about 8.2 m, not 7.7 m. 5 m before landing the
@@ -264,7 +275,8 @@ cross-track columns were empty.
   sensor).
 - **Internet in the tractor**: the line shift waits for fresh RTK
   corrections, and they were too old for most of the time on 8 and 11 Dec.
-  On 14 Dec none came at all, and the position was about 1.4 m off.
+  On 14 Dec none came at all: the position was about 1.4 m off and the
+  tractor swung about twice as much on its line.
 - **The last 8 cm**: the drill is now about 4 cm off the model and the
   tractor about 2 cm left of its line both ways. Next: Smart WAS while
   sowing, on a long straight pass with good signal.
