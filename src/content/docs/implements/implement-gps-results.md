@@ -5,11 +5,11 @@ sidebar:
   order: 7
 ---
 
-<!-- results-up-to: 2026-12-15 -->
+<!-- results-up-to: 2026-12-16 -->
 
 Results from a 3 m trailed no-till seed drill with its own GPS, set up as on
-[A GPS on a trailed implement](/implements/implement-gps/). Seven days of
-sowing on sloping fields, from 3 to 15 December 2026.
+[A GPS on a trailed implement](/implements/implement-gps/). Eight days of
+sowing on sloping fields, from 3 to 16 December 2026.
 
 - **Without**: what was measured, the drill's real place against where
   AgOpenWeb's trailer model puts it.
@@ -196,8 +196,8 @@ all afternoon (13:03 to 19:21).
   blipped 7.5 times every 100 m, and on some passes it read "lifted" most of
   the time, so whole passes were not painted.
 - Painted again from the logs, the field (14 and 15 Dec) went from 9.90 ha
-  on the app's map to 12.00 of 14.31 ha, with 18 single strips the driver
-  confirmed were sown. Outside the obstacles, 1.37 ha is left.
+  on the app's map to 12.15 of 14.31 ha, with the single strips the driver
+  marked as sown. Outside the obstacles, 1.22 ha is left.
 - The app paints only inside the boundary. With the position 1.4 m north,
   sowing along the north fence fell outside it and was not painted.
 - **The position offset did not change**: the holes round 25 trees sat 0.61
@@ -215,6 +215,28 @@ all afternoon (13:03 to 19:21).
 - The pressure kickout took AutoSteer off 150 times.
 
 ![Line chart: the drill's distance from its own steady line, in cm, against the distance driven after each of six planner U-turns landed, 0 to 80 m, with a band of plus or minus 10 cm and a dashed line at the 20 m Settling distance. The drill lands 20 to 90 cm off; four turns are inside the band before 20 m, two by about 26 m. Later bumps of up to 30 cm are GPS noise without RTK](./img/drill-gps/planner-settling-15-dec.png)
+
+## 16 December: the work sensor and the drill's tilt
+
+The same beta, again without RTK all day, on a 3.8 ha sloping field with
+trees.
+
+- **The work sensor reads "lifted" once the drill's right side is about 2°
+  down.** On straight runs along the passes, on AutoSteer at sowing speed, the
+  share of each run it read "working" (by length) was 0.91 with the left side
+  4 to 9° down (8 runs), 0.88 at −4 to −2° (34 runs), 0.74 at −2 to 0° (26
+  runs) and 0.71 at 0 to +2° (15 runs), then only 0.18 at +2 to +4° (3 runs)
+  and 0.11 at +4 to +9° (4 runs).
+- At the top of the field, driving south with the drill 4 to 5° right side
+  down, whole passes sown between 14:19 and 14:36 were not painted.
+- Painted again from the logs: short gaps of up to 40 m between "working"
+  readings on straight runs (1,268 filled, 145 left) added 0.40 ha, and 9
+  whole runs with the drill right side down added 0.075 ha. Inside the
+  boundary the map went from 1.98 to 2.45 ha.
+- The same as on 11 December, only sharper: the sensor must see the arm at
+  its lowest working position.
+
+![Bar chart: the share of each straight run on AutoSteer that the drill's work input read working, by the drill's roll in degrees, plus meaning right side down. 0.91 from −9 to −4 (8 runs), 0.88 from −4 to −2 (34 runs), 0.74 from −2 to 0 (26 runs), 0.71 from 0 to +2 (15 runs), then 0.18 from +2 to +4 (3 runs) and 0.11 from +4 to +9 (4 runs), those two in purple](./img/drill-gps/work-vs-roll-16-dec.png)
 
 ## Other things the logs showed
 
@@ -279,7 +301,9 @@ more the arm drops out of the sensor's reach (chart above). From 3 to 11 Dec,
 2.6 of the 14.5 ha sown (18 %) was left off the map and painted back from the
 logs. On 14 Dec it changed 11,408 times in the day, and the app painted only
 3.58 of the 5.34 ha sown; on 15 Dec, 12,794 times, about 7.5 short blips
-every 100 m with the drill down. The app does not filter it: the sensor is being
+every 100 m with the drill down. On 16 Dec it read "working" on only 11 to
+18 % of each run once the drill's right side was 2° or more down, against 71
+to 91 % below that. The app does not filter it: the sensor is being
 moved so it sees the arm at its lowest working position.
 
 ### The tractor's roll zero
@@ -309,11 +333,12 @@ cross-track columns were empty.
 
 - **The work sensor**: fit it so it sees the metering wheel's arm at its
   lowest working position (lower sensor, longer target plate or a second
-  sensor).
+  sensor). On 16 Dec it lost the arm on most of each run once the drill's
+  right side was 2° down.
 - **Internet in the tractor**: the line shift waits for fresh RTK
   corrections, and they were too old for most of the time on 8 and 11 Dec.
-  On 14 and 15 Dec none came at all: the position was about 1.4 m off and
-  the tractor swung about twice as much on its line.
+  On 14, 15 and 16 Dec none came at all: on 14 and 15 Dec the position was
+  about 1.4 m off and the tractor swung about twice as much on its line.
 - **The last 8 cm**: the drill is now about 4 cm off the model and the
   tractor about 2 cm left of its line both ways. Next: Smart WAS while
   sowing, on a long straight pass with good signal.
