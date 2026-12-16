@@ -127,6 +127,18 @@ Each job in **Resume Job** shows its work type (spraying, seeding…) under its
 status, as picked or typed at **New Job**. A job started without one says _No
 work type_.
 
+A job started without a work type, or with the wrong one, can get one later
+(_Next beta._)<!-- next-beta #687 -->: in **Fields and Jobs**, pick the job in
+the list, type or pick its work type in the **Work Type** box (called _New
+Job — Work Type_ before) and press **Set on Job** beside it. The button stays
+greyed until a job of the field is picked and a type is in the box. The job
+open in the app can be changed too. The screen then says, for example,
+_2026-12-16: work type Seeding_, and the jobs list and **Resume Job** show the
+new type. A save that fails says _The work type of … could not be changed_ and
+why. The same box still gives a new job its work type at **Start New Job**.
+
+![Fields and Jobs on the Demo field: the job 2026-12-16, started without a work type, is picked in the Jobs list, Seeding is typed in the Work Type box, and the Set on Job button beside the box can be pressed](./img/fields-jobs-set-on-job.png)
+
 ## Vehicle & Tool starts on the profiles in use
 
 The lists of **Vehicle & Tool** start on the vehicle and tool profiles in use
