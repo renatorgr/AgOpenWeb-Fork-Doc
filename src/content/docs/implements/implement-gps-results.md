@@ -196,8 +196,8 @@ all afternoon (13:03 to 19:21).
   blipped 7.5 times every 100 m, and on some passes it read "lifted" most of
   the time, so whole passes were not painted.
 - Painted again from the logs, the field (14 and 15 Dec) went from 9.90 ha
-  on the app's map to 11.86 of 14.31 ha. Of the 2.45 ha left, 0.94 ha is
-  inside the obstacles.
+  on the app's map to 12.00 of 14.31 ha, with 18 single strips the driver
+  confirmed were sown. Outside the obstacles, 1.37 ha is left.
 - The app paints only inside the boundary. With the position 1.4 m north,
   sowing along the north fence fell outside it and was not painted.
 - **The position offset did not change**: the holes round 25 trees sat 0.61

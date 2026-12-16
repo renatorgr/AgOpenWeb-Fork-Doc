@@ -163,6 +163,11 @@ The **Ignore worked tracks** skip mode works differently:
 - Lined up on a pass still to do that lies only in the headland band along a
   fence, AutoSteer keeps that pass and goes off 20 m before the fence. Before,
   it sent the tractor to a pass further over.
+- Lined up on the pass shown, AutoSteer turned on in the headland keeps that
+  pass, worked or not, when the tractor is within a pass width of its line,
+  heading within 45° of it, with the crop ahead within 150 m. Before, when no
+  way in fitted the turning radius, it sent the tractor 1 to 6 passes over
+  (_Next beta._)<!-- next-beta #684 -->.
 
 ## U-turn skip kept per field
 
