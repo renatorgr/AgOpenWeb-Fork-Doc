@@ -34,6 +34,19 @@ Install it as the official app: follow
 [Install](https://docs.agopenweb.org/software/install/) in the official docs
 for your system. The same hardware, settings and fields work.
 
+:::caution[On Android]
+The fork's Android app of the beta of 15 December 2026 has the official app's
+name inside (`com.agopenweb.android`) but another signing key, so Android will
+not install it over the official app. Uninstalling the official app deletes
+its folder with your fields and profiles, so copy it off first:
+
+1. Connect the tablet to a computer by USB (**File transfer**) and copy
+   `Android/data/com.agopenweb.android/files/AgOpenWeb` to the computer.
+2. Uninstall the official app, then install the fork's APK.
+3. Start the fork's app once and close it.
+4. Copy the `AgOpenWeb` folder back to the same place.
+   :::
+
 There is no fork build to download for a Mac: build it yourself (see
 [The branches](#the-branches)). A Mac or an iPad can also show the fork's
 screen in its browser, from the computer that runs it: see
