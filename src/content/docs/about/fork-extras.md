@@ -97,11 +97,11 @@ switched off.
 
 ### Bug reports, logs and diagnostics
 
-| Extra                                         | Off                                                                                                      |
-| --------------------------------------------- | -------------------------------------------------------------------------------------------------------- |
-| Bug report                                    | No Take Screenshot, the field's background image always in, and Send Report to the official maintainers. |
-| Whole day's logs kept, and sent with a report | Nothing is kept: a report has the last 5 minutes of GPS positions and the last lines of the log.         |
-| Diagnostics line (FPS, LINK, CTRL)            | Off by default: shown only with the `.show_dev_overlay` file in the AgOpenWeb folder, as official.       |
+| Extra                                         | Off                                                                                                                                                     |
+| --------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Bug report: screenshot and field image        | No Take Screenshot, and the field's background image always in. Send Report still goes to this fork's maintainer (_Next beta._)<!-- next-beta #693 -->. |
+| Whole day's logs kept, and sent with a report | Nothing is kept: a report has the last 5 minutes of GPS positions and the last lines of the log.                                                        |
+| Diagnostics line (FPS, LINK, CTRL)            | Off by default: shown only with the `.show_dev_overlay` file in the AgOpenWeb folder, as official.                                                      |
 
 ### Cards and AgShare (off in the official app)
 
