@@ -23,6 +23,9 @@ additions. Full details:
   ([below](#new-receiver-firmware-over-the-network)).
 - **TM171 or BNO085 IMU**, found at start-up, with the TM171's calibration and
   settings on the page.
+- **A second wheel angle from an IMU on the wheel**, for testing only: shown
+  on the page beside the WAS, never used to steer
+  ([below](#wheel-imu-test)).
 - **Safety**: a WAS voltage check (a broken wire blocks AutoSteer), outputs off
   at once on a crash, and the reason AutoSteer went off sent to the app's
   screen.
@@ -169,6 +172,50 @@ light theme._
   from HPG 2.11 to 2.12 in 38 s. u-center 2's own update had failed over the
   network first. A receiver left in its safe boot mode comes back on its old
   firmware once the board's power is switched off and on.
+
+## Wheel IMU (test)
+
+A second wheel angle, from an IMU fitted on the steered wheel's knuckle, beside
+the WAS. **Test only**: the module shows it on its page and keeps the last 5
+minutes, but never steers with it. If the tests show it right (within about
+0.5° driving straight and 1° in turns), a later version may steer with it, or
+use it to check the WAS.
+
+- **The node**: a TM171 and a XIAO ESP32-C3 in a box on the knuckle, on the
+  CAN bus with the Keya (CAN3, 250 kbit/s, AmpSeal pins 16 CAN H and 17
+  CAN L). Parts and wiring:
+  [WheelImu_XIAO README](https://github.com/renatorgr/Boards/tree/main/Firmware/WheelImu_XIAO).
+  There is nothing to set: the module finds the node by its first frame and
+  says so in its messages.
+- **How the angle is found**: the wheel's IMU turns with the tractor and with
+  the wheels, the tractor's own IMU (TM171 or BNO085) only with the tractor.
+  The difference is the wheel angle.
+- **What it learns after every start**, from the GPS while you drive: which
+  way the node turns (in the first turn), the zero (driving straight above
+  2 km/h, from the tractor's turn rate, its speed and the wheelbase the app
+  sends), each side's scale (in gentle curves of 4° to 15°: U-turns are too
+  sharp) and the drift after each U-turn.
+- It needs the tractor's IMU and its direction, which the IMU card learns in
+  the first turn (or set it on the **Settings** tab). Set the tractor's TM171
+  to 100 Hz on the **IMU** tab for the best result.
+- A frame lost for 0.2 s, the node's TM171 silent or a jump in its angle: the
+  wheels may have turned meanwhile, so the zero is learned again before the
+  angle counts.
+
+The card **Wheel IMU (test)** on the **Status** tab shows only when a node is
+heard:
+
+![The card Wheel IMU (test): the angle -0.1° in large figures, then WAS now -0.1°, Difference 0.0°, State ready (test only) in green, Angle from the GPS -0.1°, Zero 1.36° learned 52 s, Scale left / right not learned yet, Drift per turn (left / right) not measured yet, Node (CAN) 100 frames/s with 2 missed, node v1, Its TM171 100 Hz with QoS 4 of 5, the note Test only: this angle is never used to steer, and the button Save the last 5 minutes (CSV)](./img/fw-wheel-imu-card.png)
+
+_In the [module page simulator](https://renatorgr.github.io/Boards/teensy/)
+with **Wheel IMU (test)** ticked, about two minutes after the start, before the
+scale is learned._
+
+- **Save the last 5 minutes (CSV)** downloads 10 rows a second: time, WAS,
+  IMU, angle from the GPS, the angle asked for, speed, zero and flags. Drive a
+  few passes and U-turns, save it and send it: that is the test.
+- A module in the implement role notes the node and does nothing with it.
+- In the Boards firmware since 18 December 2026.
 
 ## The XIAO on the GPS2 port
 
