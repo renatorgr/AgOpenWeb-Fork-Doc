@@ -36,7 +36,7 @@ version too. These pages only say what is added or done differently.
   Android app under its icon and in its notification, the iPad app (built
   yourself: the beta has none), and a page installed from the browser.
 - On Android it is an app of its own, installed beside the official app, with
-  its own folder: see [On Android](/about/download/#on-android). (_Next beta._)<!-- next-beta #694 -->
+  its own folder: see [On Android](/about/download/#on-android).
 
 ![The top of About: AgOpenWeb, Version 26.7.8 and the commit, then Fork: renatorgr/AgOpenWeb (implements-extras) as a blue link, and With changes not in the official version](./img/about-fork.png)
 

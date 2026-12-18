@@ -9,7 +9,7 @@ The official app's **Send Report** goes to the **official** maintainers, as an
 issue on AgOpenGPS-Official/AgOpenWeb. Their report service takes reports only
 from the official app, and a problem with one of this fork's changes is not
 theirs to fix. So in this fork **Send Report** always sends the report to this
-fork's maintainer. (_Next beta._)<!-- next-beta #693 -->
+fork's maintainer.
 
 :::caution[Report this fork's problems to this fork]
 To report a problem to the official maintainers, first check that it happens
@@ -44,14 +44,6 @@ GitHub login instead._
   and opens it in the browser, to be saved on the device and sent another way.
 - Screenshots and files added in the panel go into the zip.
 
-:::note[Next beta]
-<!-- next-beta #693 -->
-
-Not in the beta of 15 December 2026: there the panel still asks who the report
-is for. Choose the first choice, this version: the official maintainers'
-service does not take reports from this fork.
-:::
-
 ## What this fork adds to a report
 
 - **Take Screenshot** adds a picture of the whole screen, as it is at that
@@ -75,7 +67,7 @@ service does not take reports from this fork.
 
 Fork Extras: **Bug report: screenshot and field image**. Switched off: no Take
 Screenshot and the background image always in, as in the official app. Send
-Report still goes to this fork's maintainer. (_Next beta._)<!-- next-beta #693 -->
+Report still goes to this fork's maintainer.
 
 ## The whole day's logs
 

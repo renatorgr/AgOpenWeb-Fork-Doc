@@ -38,7 +38,7 @@ for your system. The same hardware, settings and fields work.
 
 The fork's Android app is an app of its own, **AgOpenWeb (fork)**, installed
 beside the official app, with its own folder
-(`Android/data/com.agopenweb.android.fork/files/AgOpenWeb`). (_Next beta._)<!-- next-beta #694 -->
+(`Android/data/com.agopenweb.android.fork/files/AgOpenWeb`).
 
 To bring your fields and profiles from the official app:
 
@@ -54,22 +54,6 @@ A fork app from the beta of 15 December 2026 or earlier took the official
 app's place (`com.agopenweb.android`). Uninstalling it deletes its folder with
 your fields and profiles, so copy that folder to a computer first, then into
 the new app's folder as above.
-
-:::note[Next beta]
-<!-- next-beta #694 -->
-
-Not in the beta of 15 December 2026: its Android app has the official app's
-name inside (`com.agopenweb.android`) but another signing key, so Android will
-not install it over the official app. Uninstalling the official app deletes its
-folder with your fields and profiles, so copy it off first:
-
-1. Connect the tablet to a computer by USB (**File transfer**) and copy
-   `Android/data/com.agopenweb.android/files/AgOpenWeb` to the computer.
-2. Uninstall the official app, then install the fork's APK.
-3. Start the fork's app once and close it.
-4. Copy the `AgOpenWeb` folder back to the same place.
-
-:::
 
 ### On a Mac
 

@@ -127,8 +127,7 @@ Each job in **Resume Job** shows its work type (spraying, seeding…) under its
 status, as picked or typed at **New Job**. A job started without one says _No
 work type_.
 
-A job started without a work type, or with the wrong one, can get one later
-(_Next beta._)<!-- next-beta #687 -->: in **Fields and Jobs**, pick the job in
+A job started without a work type, or with the wrong one, can get one later: in **Fields and Jobs**, pick the job in
 the list, type or pick its work type in the **Work Type** box (called _New
 Job — Work Type_ before) and press **Set on Job** beside it. The button stays
 greyed until a job of the field is picked and a type is in the box. The job

@@ -51,7 +51,7 @@ goes off with the alarm.
 - While a U-turn is driven with AutoSteer on, an implement more than 0.5 m
   further over a hard boundary than it was when the turn started takes
   AutoSteer off with the alarm: "AutoSteer off: the U-turn is taking the
-  implement over the hard boundary. Steer by hand." (_Next beta._)<!-- next-beta #686 --> Before, the fence check was off in a turn, so a turn
+  implement over the hard boundary. Steer by hand." Before, the fence check was off in a turn, so a turn
   driven wider than its path (wheels slower than it asks) could take an 8 m
   boom more than 2 m over the fence. It is measured at a point every 0.25 m
   across the implement, and starts again when AutoSteer comes back on, the
@@ -59,6 +59,16 @@ goes off with the alarm.
   implement's place can't be read, it goes off too: "AutoSteer off: the
   implement's place against the hard boundary can't be read in this U-turn.
   Steer by hand."
+- With AutoSteer on, at any moment (in a U-turn, on a line, reversing), the
+  tractor more than 0.3 m inside an obstacle not set to Drive through, hard,
+  low or soft, takes AutoSteer off with the alarm: "AutoSteer off: the tractor
+  is in Inner 2. Steer by hand." (with that obstacle's number). The tractor's
+  pivot is looked at. Before, nothing watched the tractor in a soft obstacle:
+  a U-turn driven too fast for the steering could be lost, and the line then
+  took the tractor back onto the next pass across a soft Go around obstacle.
+  In the simulator the tractor went up to 3.2 m in without this, and stops 0.3
+  to 0.4 m in with it. When the tractor's place against the obstacle can't be
+  read, it goes off too.
 
 ## No line outside a hard boundary
 
