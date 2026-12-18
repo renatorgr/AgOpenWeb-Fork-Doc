@@ -2,7 +2,7 @@
 title: Drill GPS test results
 description: What the second GPS on a trailed seed drill measured while sowing - where the antennas are, how far the drill ran from AgOpenWeb's model on side slopes, the gaps and overlaps at the joints day by day, and what was found and fixed.
 sidebar:
-  order: 7
+  order: 8
 ---
 
 <!-- results-up-to: 2026-12-16 -->

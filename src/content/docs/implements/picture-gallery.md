@@ -2,7 +2,7 @@
 title: Picture gallery
 description: Every implement picture this fork draws on the map, the tractors, combines and articulated tractors in each maker's colour, their wheels, and the looks of the painted area.
 sidebar:
-  order: 3
+  order: 4
 ---
 
 Every picture the **Map drawings** extra can draw, as the app shows it. How
