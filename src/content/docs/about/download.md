@@ -34,18 +34,44 @@ Install it as the official app: follow
 [Install](https://docs.agopenweb.org/software/install/) in the official docs
 for your system. The same hardware, settings and fields work.
 
-:::caution[On Android]
-The fork's Android app of the beta of 15 December 2026 has the official app's
+### On Android
+
+The fork's Android app is an app of its own, **AgOpenWeb (fork)**, installed
+beside the official app, with its own folder
+(`Android/data/com.agopenweb.android.fork/files/AgOpenWeb`). (_Next beta._)<!-- next-beta #694 -->
+
+To bring your fields and profiles from the official app:
+
+1. Install the fork's APK, start the fork's app once and close it.
+2. Connect the tablet to a computer by USB (**File transfer**).
+3. Copy the official app's `AgOpenWeb` folder
+   (`Android/data/com.agopenweb.android/files/AgOpenWeb`) over the fork's
+   (`Android/data/com.agopenweb.android.fork/files/AgOpenWeb`).
+
+Each new beta installs over the last one and keeps them.
+
+A fork app from the beta of 15 December 2026 or earlier took the official
+app's place (`com.agopenweb.android`). Uninstalling it deletes its folder with
+your fields and profiles, so copy that folder to a computer first, then into
+the new app's folder as above.
+
+:::note[Next beta]
+<!-- next-beta #694 -->
+
+Not in the beta of 15 December 2026: its Android app has the official app's
 name inside (`com.agopenweb.android`) but another signing key, so Android will
-not install it over the official app. Uninstalling the official app deletes
-its folder with your fields and profiles, so copy it off first:
+not install it over the official app. Uninstalling the official app deletes its
+folder with your fields and profiles, so copy it off first:
 
 1. Connect the tablet to a computer by USB (**File transfer**) and copy
    `Android/data/com.agopenweb.android/files/AgOpenWeb` to the computer.
 2. Uninstall the official app, then install the fork's APK.
 3. Start the fork's app once and close it.
 4. Copy the `AgOpenWeb` folder back to the same place.
-   :::
+
+:::
+
+### On a Mac
 
 There is no fork build to download for a Mac: build it yourself (see
 [The branches](#the-branches)). A Mac or an iPad can also show the fork's
