@@ -17,7 +17,7 @@ build.
 - The extras are in 8 groups that fold: tap a group to open it. Each group
   says how many of its extras are on.
 - Every extra is **on** at first, except the diagnostics line, which is off
-  as in the official app. The U-turn planner is on at first too, as in the
+  as in the official app, and the XTE display filter (_Next beta._)<!-- next-beta #699 -->. The U-turn planner is on at first too, as in the
   official app.
 - The choice is kept **on this computer**, not in the vehicle or tool profile.
 - Each change is written in the log, and a bug report lists the extras that
@@ -41,7 +41,7 @@ that, install the official one.
 In the page's groups and order. "Off" is what the app does with the extra
 switched off.
 
-![The whole Fork Extras page with every group opened: each extra with its On or Off button, what it does when on, and the official way when off. Only the diagnostics line is off; the U-turn planner, now named U-turns by the search planner, is on](./img/fork-extras-page.png)
+![The whole Fork Extras page with every group opened: each extra with its On or Off button, what it does when on, and the official way when off. Only the diagnostics line and the XTE display filter are off; the U-turn planner, now named U-turns by the search planner, is on](./img/fork-extras-page.png)
 
 ### Steering
 
@@ -87,6 +87,7 @@ switched off.
 | Tilt and view buttons folded away      | The tilt, zoom and view mode buttons always show.                                                                                                                                                                                                                                                                                                                                                                                              |
 | Buttons hidden on the Bar Buttons page | Every button shows on the bars.                                                                                                                                                                                                                                                                                                                                                                                                                |
 | Speeds in km/h                         | Speeds read "kph".                                                                                                                                                                                                                                                                                                                                                                                                                             |
+| XTE display filter                     | Off at first: the light bar shows the real distance from the line. (_Next beta._)<!-- next-beta #699 -->                                                                                                                                                                                                                                                                                                                                       |
 
 ### Simulator
 
@@ -117,7 +118,7 @@ off there until its version 1.0. This fork runs them.
 ## Where each extra is explained
 
 - [Field card, see-through card, rate, ground left and work time, km/h, bar
-  buttons, camera pad, SIM button, diagnostics line](/screen/screen-extras/)
+  buttons, camera pad, SIM button, diagnostics line, XTE display filter](/screen/screen-extras/)
 - [Front implement round bends, S beside a fence, U-turns planned for an
   implement](/implements/front-and-trailed/)
 - [Go around, low obstacles and the obstacle tools](/field/obstacles/)
