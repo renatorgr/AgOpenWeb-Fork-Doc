@@ -189,10 +189,14 @@ minutes, but never steers with it. If the tests show it right (within about
 0.5° driving straight and 1° in turns), a later version may steer with it, or
 use it to check the WAS.
 
-- **The node**: a TM171 and a XIAO ESP32-C3 in a box on the knuckle, on the
-  CAN bus with the Keya (CAN3, 250 kbit/s, AmpSeal pins 16 CAN H and 17
-  CAN L). Parts and wiring:
-  [WheelImu_XIAO README](https://github.com/renatorgr/Boards/tree/main/Firmware/WheelImu_XIAO).
+- **The node**: a small board in a box on the knuckle, with an ESP32-C3 and
+  its own IMU (an ST LSM6DSK320X), on the CAN bus with the Keya (CAN3,
+  250 kbit/s, AmpSeal pins 16 CAN H and 17 CAN L). A TM171 wired to the board
+  is used in place of its chip when it sends at power-up. The board is drawn
+  but not yet made:
+  [WheelImu_Board](https://github.com/renatorgr/Boards/tree/main/WheelImu_Board),
+  and its program
+  [WheelImu_Node](https://github.com/renatorgr/Boards/tree/main/Firmware/WheelImu_Node).
   There is nothing to set: the module finds the node by its first frame and
   says so in its messages.
 - **How the angle is found**: the wheel's IMU turns with the tractor and with
@@ -206,18 +210,25 @@ use it to check the WAS.
 - It needs the tractor's IMU and its direction, which the IMU card learns in
   the first turn (or set it on the **Settings** tab). Set the tractor's TM171
   to 100 Hz on the **IMU** tab for the best result.
-- A frame lost for 0.2 s, the node's TM171 silent or a jump in its angle: the
+- A frame lost for 0.2 s, the node's IMU silent or a jump in its angle: the
   wheels may have turned meanwhile, so the zero is learned again before the
   angle counts.
 
 The card **Wheel IMU (test)** on the **Status** tab shows only when a node is
 heard:
 
-![The card Wheel IMU (test): the angle -0.1° in large figures, then WAS now -0.1°, Difference 0.0°, State ready (test only) in green, Angle from the GPS -0.1°, Zero 1.36° learned 52 s, Scale left / right not learned yet, Drift per turn (left / right) not measured yet, Node (CAN) 100 frames/s with 2 missed, node v1, Its TM171 100 Hz with QoS 4 of 5, the note Test only: this angle is never used to steer, and the button Save the last 5 minutes (CSV)](./img/fw-wheel-imu-card.png)
+![The card Wheel IMU (test): the angle -0.9° in large figures, then WAS now -1.1°, Difference 0.1°, State ready (test only) in green, Angle from the GPS -1.1°, Zero 1.36° learned 53 s, Scale left / right not learned yet, Drift per turn (left / right) not measured yet, Node (CAN) 100 frames/s with 2 missed, node v2, Its IMU the board's chip (LSM6DSK320X) at 100 Hz, the note Test only: this angle is never used to steer, and the button Save the last 5 minutes (CSV)](./img/fw-wheel-imu-card.png)
 
 _In the [module page simulator](https://renatorgr.github.io/Boards/teensy/)
 with **Wheel IMU (test)** ticked, about two minutes after the start, before the
 scale is learned._
+
+- **Its IMU**, the card's last line, says which IMU the node uses: the
+  board's chip (LSM6DSK320X) with its rate, or a TM171 with its rate and its
+  QoS out of 5.
+- If the node starts again with the other IMU, the module says so in its
+  messages and learns everything again, which way it turns too: the other IMU
+  may be fitted another way up, and its scale and drift are its own.
 
 - **Save the last 5 minutes (CSV)** downloads 10 rows a second: time, WAS,
   IMU, angle from the GPS, the angle asked for, speed, zero and flags. Drive a
