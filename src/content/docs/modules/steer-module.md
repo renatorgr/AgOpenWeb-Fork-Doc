@@ -21,8 +21,9 @@ additions. Full details:
 - **New receiver firmware without opening the box**: u-blox's update program
   on a PC reaches the receiver through the module
   ([below](#new-receiver-firmware-over-the-network)).
-- **TM171 or BNO085 IMU**, found at start-up, with the TM171's calibration and
-  settings on the page.
+- **TM171, BNO085 or LSM6DSK320X IMU**, found at start-up, with the TM171's
+  calibration and settings on the page. The LSM6DSK320X (since 18 December 2026) is a small board in the AiO v4.5 Micro's BNO085 slot, read on I2C like
+  a BNO085; not tried with a real chip yet.
 - **A second wheel angle from an IMU on the wheel**, for testing only: shown
   on the page beside the WAS, never used to steer
   ([below](#wheel-imu-test)).
@@ -200,7 +201,7 @@ use it to check the WAS.
   There is nothing to set: the module finds the node by its first frame and
   says so in its messages.
 - **How the angle is found**: the wheel's IMU turns with the tractor and with
-  the wheels, the tractor's own IMU (TM171 or BNO085) only with the tractor.
+  the wheels, the tractor's own IMU (TM171, BNO085 or LSM6DSK320X) only with the tractor.
   The difference is the wheel angle.
 - **What it learns after every start**, from the GPS while you drive: which
   way the node turns (in the first turn), the zero (driving straight above
