@@ -12,13 +12,14 @@ build.
 
 ## How the switches behave
 
-![The Fork Extras page as it opens: eight folded groups, Steering, U-turns, Field, headland and obstacles, Field card, Map and screen, Simulator, Bug reports, logs and diagnostics, and Cards and AgShare, each saying how many of its extras are on](./img/fork-extras-groups.png)
+![The Fork Extras page as it opens: eight folded groups, Steering, U-turns, Field, headland and obstacles, Field card, Map and screen, Simulator, Bug reports, logs and diagnostics, and Cards and AgShare, each saying how many of its extras are on: Steering 4 of 5, Map and screen 6 of 7, Bug reports, logs and diagnostics 1 of 3, the others all on](./img/fork-extras-groups.png)
 
 - The extras are in 8 groups that fold: tap a group to open it. Each group
   says how many of its extras are on.
 - Every extra is **on** at first, except the diagnostics line, which is off
-  as in the official app, and the XTE display filter. The U-turn planner is on at first too, as in the
-  official app.
+  as in the official app, the XTE display filter, the colours on the Steer
+  Response slider and the whole day's logs. The U-turn planner is on at first
+  too, as in the official app.
 - The choice is kept **on this computer**, not in the vehicle or tool profile.
 - Each change is written in the log, and a bug report lists the extras that
   are off.
@@ -41,7 +42,7 @@ that, install the official one.
 In the page's groups and order. "Off" is what the app does with the extra
 switched off.
 
-![The whole Fork Extras page with every group opened: each extra with its On or Off button, what it does when on, and the official way when off. Only the diagnostics line and the XTE display filter are off; the U-turn planner, now named U-turns by the search planner, is on](./img/fork-extras-page.png)
+![The whole Fork Extras page with every group opened: each extra with its On or Off button, what it does when on, and the official way when off. Off: the colours on the Steer Response slider, the XTE display filter, the whole day's logs and the diagnostics line; the U-turn planner, named U-turns by the search planner, is on](./img/fork-extras-page.png)
 
 ### Steering
 
@@ -51,6 +52,7 @@ switched off.
 | An S onto a line beside a hard fence     | The line is joined as anywhere else: a front implement can swing over the fence. Only with AutoSteer off.                                                             |
 | Steering tests                           | No Tune the Wheel Response step in the wizard, no Tune on Line, no Bench. Only with AutoSteer off.                                                                    |
 | Each implement's own steer angle in work | One WAS zero for every implement, nothing added in work, and Smart WAS takes every reading for the WAS zero. The setting is hidden and kept. Only with AutoSteer off. |
+| Colours on the Steer Response slider     | Off at first: the slider and its number only, as official.                                                                                                            |
 
 ### U-turns
 
@@ -81,13 +83,15 @@ switched off.
 
 ### Map and screen
 
-| Extra                                  | Off                                                                                                                                                                                                                                                                                                                                                                                                      |
-| -------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Map drawings                           | Section bars instead of implement pictures, the plain coverage colour, the vehicle pictures as they are, no GPS antennas, the green path of a U-turn and of the way onto a pass drawn for the tractor, a reversible plough's or a mower conditioner's strip painted where the tool settings put it, not where it works, and the app's own pictures in place of imported drawings, whose rows are hidden. |
-| Tilt and view buttons folded away      | The tilt, zoom and view mode buttons always show.                                                                                                                                                                                                                                                                                                                                                        |
-| Buttons hidden on the Bar Buttons page | Every button shows on the bars.                                                                                                                                                                                                                                                                                                                                                                          |
-| Speeds in km/h                         | Speeds read "kph".                                                                                                                                                                                                                                                                                                                                                                                       |
-| XTE display filter                     | Off at first: the light bar shows the real distance from the line.                                                                                                                                                                                                                                                                                                                                       |
+| Extra                                                 | Off                                                                                                                                                                                                                                                                                                                                                                                                      |
+| ----------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Map drawings                                          | Section bars instead of implement pictures, the plain coverage colour, the vehicle pictures as they are, no GPS antennas, the green path of a U-turn and of the way onto a pass drawn for the tractor, a reversible plough's or a mower conditioner's strip painted where the tool settings put it, not where it works, and the app's own pictures in place of imported drawings, whose rows are hidden. |
+| Tilt and view buttons folded away                     | The tilt, zoom and view mode buttons always show.                                                                                                                                                                                                                                                                                                                                                        |
+| Buttons hidden on the Bar Buttons page                | Every button shows on the bars.                                                                                                                                                                                                                                                                                                                                                                          |
+| Speeds in km/h                                        | Speeds read "kph".                                                                                                                                                                                                                                                                                                                                                                                       |
+| XTE display filter                                    | Off at first: the light bar shows the real distance from the line.                                                                                                                                                                                                                                                                                                                                       |
+| A background behind the light bar's number            | The digits sit straight on the map.                                                                                                                                                                                                                                                                                                                                                                      |
+| The full screen button shows and hides Android's bars | In the Android app the button does nothing, and Android's bars show only while swiped in from the edge.                                                                                                                                                                                                                                                                                                  |
 
 ### Simulator
 
@@ -98,11 +102,11 @@ switched off.
 
 ### Bug reports, logs and diagnostics
 
-| Extra                                         | Off                                                                                                               |
-| --------------------------------------------- | ----------------------------------------------------------------------------------------------------------------- |
-| Bug report: screenshot and field image        | No Take Screenshot, and the field's background image always in. Send Report still goes to this fork's maintainer. |
-| Whole day's logs kept, and sent with a report | Nothing is kept: a report has the last 5 minutes of GPS positions and the last lines of the log.                  |
-| Diagnostics line (FPS, LINK, CTRL)            | Off by default: shown only with the `.show_dev_overlay` file in the AgOpenWeb folder, as official.                |
+| Extra                                         | Off                                                                                                                                         |
+| --------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------- |
+| Bug report: screenshot and field image        | No Take Screenshot, and the field's background image always in. Send Report still goes to this fork's maintainer.                           |
+| Whole day's logs kept, and sent with a report | Off at first (since 19 December 2026): nothing is kept, and a report has the last 5 minutes of GPS positions and the last lines of the log. |
+| Diagnostics line (FPS, LINK, CTRL)            | Off by default: shown only with the `.show_dev_overlay` file in the AgOpenWeb folder, as official.                                          |
 
 ### Cards and AgShare (off in the official app)
 
@@ -118,7 +122,9 @@ off there until its version 1.0. This fork runs them.
 ## Where each extra is explained
 
 - [Field card, see-through card, rate, ground left and work time, km/h, bar
-  buttons, camera pad, SIM button, diagnostics line, XTE display filter](/screen/screen-extras/)
+  buttons, camera pad, SIM button, diagnostics line, XTE display filter,
+  background behind the light bar's number, Android's full screen
+  button](/screen/screen-extras/)
 - [Front implement round bends, S beside a fence, U-turns planned for an
   implement](/implements/front-and-trailed/)
 - [Go around, low obstacles and the obstacle tools](/field/obstacles/)
@@ -126,6 +132,7 @@ off there until its version 1.0. This fork runs them.
   U-turn](/field/u-turns/)
 - [Field tools](/field/field-tools/)
 - [Steering tests](/steering/)
+- [Colours on the Steer Response slider](/steering/tuning/#colours-on-the-steer-response-slider)
 - [Map drawings](/implements/pictures/)
 - [Bug report, whole day's logs](/screen/bug-reports/)
 - [The U-turn planner](/field/u-turns/#the-official-apps-u-turn-planner)

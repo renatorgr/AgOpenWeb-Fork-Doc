@@ -136,6 +136,26 @@ before **Start**:
 Each mode's run is kept in the
 [calibration history](/steering/calibration-history/), and the comparison too.
 
+### Colours on the Steer Response slider
+
+A guide for those who find the number hard to read: **AutoSteer
+Configuration**'s **Steer Response** (Pure Pursuit) gets a band under its
+slider and a legend under the row: red from 1 to 2 (too aggressive), green
+from 2 to 3.5 (the values most used) and orange from 3.5 to 10 (too slow).
+**Fast** and **Slow** above the slider lose their green and red while the band
+shows. A guide only: the value stays yours, nothing is refused or moved.
+
+- **Off at first.** Switch it on in **File / Application Menu › Fork Extras ›
+  Steering**.
+- The bands come from AgOpenGPS, whose Look Ahead Hold is this same number.
+- An installer's idea.
+
+![AutoSteer Configuration on its Pure Pursuit tab: Steer Response 3.0 between Fast and Slow, both in grey; under the slider a band red, then green, then a long orange part, and the legend Too aggressive, Most used, Too slow; Integral 0% below](./img/steer-response-colours.png)
+
+_In day mode, with the extra on._
+
+Fork Extras: **Colours on the Steer Response slider**.
+
 ## Smart WAS Calibration
 
 **AutoSteer page › Smart WAS Calibration** learns the wheel angle sensor's zero

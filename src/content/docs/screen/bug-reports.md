@@ -73,7 +73,7 @@ Report still goes to this fork's maintainer.
 
 A report holds only the last 5 minutes of GPS positions and the last lines of
 the log, and a report is not always made within 5 minutes of what went wrong.
-So this fork keeps the whole day:
+So this fork can keep the whole day, once its extra is switched on:
 
 - Every GPS position and every line of the log go to the `DayLogs` folder in
   the data folder, a file a day (`gps_<date>.csv`, `log_<date>.txt`). The GPS
@@ -88,6 +88,8 @@ So this fork keeps the whole day:
 - A file attached that would make the report larger than the 50 MB the report
   service takes is refused.
 
-Fork Extras: **Whole day's logs kept, and sent with a report** (on at first).
+Fork Extras: **Whole day's logs kept, and sent with a report** (off at first
+since 19 December 2026: a whole day of your GPS positions kept on your
+computer, and sent with a report, is yours to choose).
 Off, nothing is kept and a report has the last 5 minutes, as in the official
 app.

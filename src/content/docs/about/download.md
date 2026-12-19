@@ -50,6 +50,9 @@ To bring your fields and profiles from the official app:
 
 Each new beta installs over the last one and keeps them.
 
+The full screen button at the top right shows and hides Android's bars:
+[Android's full screen button](/screen/screen-extras/#androids-full-screen-button).
+
 A fork app from the beta of 15 December 2026 or earlier took the official
 app's place (`com.agopenweb.android`). Uninstalling it deletes its folder with
 your fields and profiles, so copy that folder to a computer first, then into

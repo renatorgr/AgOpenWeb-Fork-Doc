@@ -22,15 +22,16 @@ switches the simulator, and never changes a steering setting.
 2. **Load Tests…** picks a pack file (`.json`, 512 kB at most). It is kept and
    read again at the next start.
 3. The list groups the tests by machine or place, with the minutes each takes
-   and the last result (✅ passed, ❌ failed, ⏹ stopped).
+   and the last result (✅ passed, ❌ failed, ⏹ stopped). Tap a group's
+   header to fold its tests (▾ / ▸).
 4. Tap a test to start it. The window shows **Do** and **Should** for each
    step, and the buttons **As Expected**, **Not as Expected** (opens a note),
    **◀ Back**, **Note…** and **Stop Test**.
 5. At the end it asks **Passed** or **Failed**.
 
-| The list                                                                                                                                                | A step                                                                                |
-| ------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------- |
-| ![The Hand Tests window with an example pack: three tests grouped by Simulator and Tractor, each with its minutes and steps](./img/hand-tests-list.png) | ![A test's step: Do, Should, and the buttons to answer it](./img/hand-tests-step.png) |
+| The list                                                                                                                                                                                                                                                                               | A step                                                                                |
+| -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------- |
+| ![The Hand Tests window with an example pack: the Simulator group open with two tests, each with its minutes and steps, the Tractor group folded, Done today, Copy and Load Tests, and the Shared folder block with Sync Now, Find Drive Folder and Folder](./img/hand-tests-list.png) | ![A test's step: Do, Should, and the buttons to answer it](./img/hand-tests-step.png) |
 
 _An example pack, made for these pages._
 
@@ -44,6 +45,32 @@ _An example pack, made for these pages._
 - While a test runs, what the app tells you (messages, alarms, AutoSteer on
   and off) is noted with it, so a result says what the app did as well as what
   you saw.
+
+## See the map through the window
+
+**◐** on the window's top line makes it see-through: its ground and buttons
+at 25 %, the words outlined, in the list and during a test. Tap it again for a
+solid window. This choice and the groups folded are kept by that screen's
+browser.
+
+![The Hand Tests window see-through over the map: the tractor and its seed drill show through the window's ground, the tests and buttons still readable](./img/hand-tests-see-through.png)
+
+## A shared folder
+
+The tests and the results can go through a folder of a cloud drive on the
+computer (Google Drive for desktop, for example), so a new list reaches the
+tablet and the results come back without copying files by hand. Under the
+list, **Shared folder**:
+
+- **Find Drive Folder** looks for the folder in the computer's cloud drives;
+  **Folder…** takes a path typed in.
+- **Sync Now** looks at once. The window also looks when the list opens with
+  no test being done.
+- A look loads the folder's newest `.json` file with `hand-tests` in its
+  name, when it is not the pack in use (during a test it waits for the end),
+  and copies your results there as `hand-test-results-<computer>.jsonl`.
+- The folder chosen is kept for that computer. With none, the tests come from
+  **Load Tests…** and the results stay on the computer.
 
 ## Tests the app sets up
 
