@@ -133,6 +133,9 @@ with the bridge on.
    With nothing from the PC for 15 minutes it stops by itself the same way.
    If a program on the PC is still connected (an update running), Stop first
    asks for a tick on **Stop it anyway**, so an update is not cut by mistake.
+   If the GPS tab still shows no receiver data a minute after Stop, cut the
+   board's power for 10 s. The `.bat` file says the same after its SUCCESS
+   line.
 6. If it fails, download the report from the **Firmware** tab before Stop.
    **Version poll failed** at once means the receiver sits in its loader after
    a failed try: cut the board's power for 10 s, then start again.
@@ -172,6 +175,11 @@ light theme._
   from HPG 2.11 to 2.12 in 38 s. u-center 2's own update had failed over the
   network first. A receiver left in its safe boot mode comes back on its old
   firmware once the board's power is switched off and on.
+- On 19 December 2026 the `.bat` file updated a second X20P, on another
+  board, from HPG 2.11 to 2.12. After Stop it stayed silent until the board's
+  power was cut for 10 s; then it came back at 38400, and the Teensy loaded
+  the AgOpenGPS settings into it by itself (10 Hz). The card and the `.bat`
+  file have said so since that day.
 
 ## Wheel IMU (test)
 
