@@ -166,7 +166,7 @@ of 0, even when the tractor steers well. With this extra on, a distance under
 **Minimum deviation** shows as 0 until it has stayed on one side of the line
 for **Deviation duration**. A larger one shows at once, and once shown the
 number is the real distance until the line is crossed. It holds a small
-distance back for a moment; it does not average. (_Next beta._)<!-- next-beta #699 -->
+distance back for a moment; it does not average.
 
 - **Off at first.** Switch it on in **File / Application Menu › Fork Extras ›
   Map and screen**.

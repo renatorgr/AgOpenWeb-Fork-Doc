@@ -5,12 +5,6 @@ sidebar:
   order: 3
 ---
 
-:::note[Next beta]
-<!-- next-beta #697 -->
-
-Not in the beta of 18 December 2026: this page is for the next beta.
-:::
-
 The map draws the tractor and the implement with the app's own pictures. You
 can import a picture you drew yourself (a better drawing of your own tractor,
 or a machine the app has no picture of) and choose it in the vehicle or tool

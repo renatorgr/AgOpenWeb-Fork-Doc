@@ -16,7 +16,7 @@ What this adds:
 - The implement is drawn as a picture of the real machine, to scale, in the
   colour you choose.
 - A drawing you made of your tractor or implement can be imported and shown
-  in place of the app's picture. (_Next beta._)<!-- next-beta #697 -->
+  in place of the app's picture.
 - Each implement keeps its own headland, U-turn skip and line in each field.
 - A front implement (a front boom, a header) stays on the pass round a bend,
   and U-turns can be planned for where it goes.

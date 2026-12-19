@@ -57,7 +57,7 @@ lengths and the width first.
 - With no picture for the tool and vehicle type, the map shows the section
   bars, as in the official app.
 - **Imported drawing**, under the list: a picture you drew yourself, shown in
-  place of the app's. See [Your own machine pictures](/implements/own-pictures/). (_Next beta._)<!-- next-beta #697 -->
+  place of the app's. See [Your own machine pictures](/implements/own-pictures/).
 
 ### Its colour
 
@@ -101,7 +101,7 @@ On **Vehicle & Tool › Configure Vehicle… › Vehicle**:
   under it. 0 keeps the picture's own roof, which is about three quarters of
   the track wide whatever the tractor. A tractor only.
 - **Imported drawing**: a picture you drew yourself, shown in place of the
-  app's. See [Your own machine pictures](/implements/own-pictures/). (_Next beta._)<!-- next-beta #697 -->
+  app's. See [Your own machine pictures](/implements/own-pictures/).
 
 **Screen & Alerts › Display › Rolling Wheels** makes the tyres' tread move as
 the wheels roll. Off, the tyres look the same, standing still, and the drive
