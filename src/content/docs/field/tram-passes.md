@@ -1,0 +1,48 @@
+---
+title: Tram passes on the map
+description: Every Nth pass drawn in orange, the one the sprayer's tyres will follow, so the drill driver knows which pass leaves the tram tracks.
+sidebar:
+  order: 6
+---
+
+:::note[Next beta]
+<!-- next-beta #719 -->
+
+Not in the beta of 19 December 2026.
+:::
+
+The official app's tram lines come from AgOpenGPS and take some setting up.
+Most machine makers do it a simpler way: they mark every Nth pass, the one the
+sprayer's tyres will follow later. A 3 m drill and a
+24 m sprayer make one pass in 8. This fork can draw those passes on the map.
+
+**Tool Configuration › Tram › Highlight tram passes**. It is **off at first**,
+and it is a setting of the tool profile, not a Fork Extra.
+
+![The Tram tab of Tool Configuration: Tram width 30 m, Tram lights On, Swap outer / inner Off, First tram pass 1, then Highlight tram passes On, First highlighted pass 3, the button Use the pass shown, and the line One pass in 4: tram width 30.0 m ÷ pass width 7.50 m. Highlighted: 3R, 7R, 11R … 2L, 6L …](./img/tram-passes-setting.png)
+
+- **One pass in N**: N is the **Tram width** divided by the pass width (the
+  implement's width less its overlap), rounded. The line under the button says
+  the sum and which passes are highlighted.
+- If the tram width is not a whole number of passes, the line says so: the
+  highlighted passes drift off the tram tracks across the field.
+- **First highlighted pass** is one pass that is a tram pass, counted as the
+  pass label counts on the right of the line: 1 is **1R**. From it, every Nth
+  pass on both sides is highlighted.
+- **Use the pass shown** makes the pass you are on now a highlighted pass:
+  drive onto the pass where the tram tracks start and press it.
+- This is not **First tram pass** above it, which counts in sprayer passes for
+  the tram lines.
+
+![The map with a 7.5 m drill on pass 19R: an orange glow under its guidance line, Tram pass in orange beside the pass label 19R, and the next highlighted passes as orange lines 30 m to the left and to the right](./img/tram-passes-map.png)
+
+_In the simulator: tram width 30 m and a 7.5 m drill, so one pass in 4._
+
+- On the map the highlighted passes are **orange lines**, up to three tram
+  widths either side of the pass you are on.
+- On a highlighted pass the guidance line has an **orange glow**, and the pass
+  label says **Tram pass**.
+- It only draws: the tram lines, the tram lights, the sections and the
+  steering work as before.
+- The official app has nothing like it.
+- An installer's idea.
