@@ -12,7 +12,7 @@ build.
 
 ## How the switches behave
 
-![The Fork Extras page as it opens: eight folded groups, Steering, U-turns, Field, headland and obstacles, Field card, Map and screen, Simulator, Bug reports, logs and diagnostics, and Cards and AgShare, each saying how many of its extras are on: Steering 4 of 5, Map and screen 6 of 7, Bug reports, logs and diagnostics 1 of 3, the others all on](./img/fork-extras-groups.png)
+![The Fork Extras page as it opens: eight folded groups, Steering, U-turns, Field, headland and obstacles, Field card, Map and screen, Simulator, Bug reports, logs and diagnostics, and Cards and AgShare, each saying how many of its extras are on: Steering 4 of 5, Map and screen 4 of 5, Bug reports, logs and diagnostics 1 of 3, the others all on](./img/fork-extras-groups.png)
 
 - The extras are in 8 groups that fold: tap a group to open it. Each group
   says how many of its extras are on.

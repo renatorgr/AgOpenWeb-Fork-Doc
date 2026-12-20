@@ -82,7 +82,7 @@ background: the map shows while the implement is turned round.
 The zero is put in **Zero roll** and saved, and a message says it with how
 much the ground tilts there.
 
-![The Implement Roll Zero card twice. Left, before it starts: Not started, three green checks (RTK fixed, The antennas' heading ($PAOGI, a dual receiver), Standing still), the Zero by turning round button, the steps and Roll zero in use 0.00°. Right, after the first way with the implement turned round: Turned 177.7° in green, a bar from 20° left to 20° right with the green part 5° either side of 180° and the pin just right of the middle, Pointing 2.3° right of turned round (5° at most), From the first spot 12 cm across (50 at most) and 0.8 m along (5 at most), the buttons Turned round: measure the second way and Cancel, and First way: roll 1.59° as sent](./img/implement-roll-zero-card.png)
+![The Implement Roll Zero card twice. Left, before it starts: Not started, three green checks (RTK fixed, The antennas' heading ($PAOGI, a dual receiver), Standing still), the Zero by turning round button, the steps and Roll zero in use 0.00°. Right, after the first way with the implement turned round: Turned 177.7° in green, a bar from 20° left to 20° right with the green part 5° either side of 180° and the pin just left of the middle, Pointing 2.3° left of turned round (5° at most), From the first spot 9 cm across (50 at most) and 0.8 m along (5 at most), the buttons Turned round: measure the second way and Cancel, and First way: roll 1.60° as sent](./img/implement-roll-zero-card.png)
 
 _In the app, with a test sender playing the implement's board: ready to start,
 then turned round 2.3° past and 12 cm from the first spot._

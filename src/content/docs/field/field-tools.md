@@ -35,7 +35,7 @@ opened, and a message says why.
 where the passes end, for the U-turns, and narrow at the sides. Enter the
 width at the ends and at the sides.
 
-![Field Builder, Headland tab, Add Headland: Inset, Draw on Map, From Boundary, and at the end Along the Passes with Ends 9 m, Sides 3 m and the Along the Passes button](./img/field-builder-along-passes.png)
+![Field Builder, Headland tab, Add Headland: Inset, Draw on Map, From Boundary, and at the end Along the Passes with Ends 22.5 m, Sides 7.5 m and the Along the Passes button](./img/field-builder-along-passes.png)
 
 A headland made this way can't be edited point by point. With
 [per implement](/implements/per-implement/) on, each implement is offered one

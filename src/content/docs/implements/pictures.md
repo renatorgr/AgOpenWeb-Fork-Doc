@@ -25,7 +25,7 @@ looks are shown in the [Picture gallery](/implements/picture-gallery/).
 **Vehicle & Tool › Configure Tool… › Tool › Type › Picture on the map.** The
 list shows the pictures that fit the tool type (front, rear, trailing, TBT):
 
-![Tool Configuration, Type tab, all of it: Trailing chosen, Picture on the map set to the seed drill, Painted area set to Texture of the work, and Passes over low obstacles](./img/tool-type-picture.png)
+![Tool Configuration, Type tab, all of it: Trailing chosen, Picture on the map set to the seed drill, Imported drawing set to the app's own picture, and Painted area set to Texture of the work](./img/tool-type-picture.png)
 
 - Seed drill, semi-mounted (3 m, 19 rows)
 - Front sprayer boom (8 m) + rear tank (600 L)
@@ -86,7 +86,7 @@ The pattern lies along the passes of the line in use.
 
 On **Vehicle & Tool › Configure Vehicle… › Vehicle**:
 
-![Vehicle Configuration, Vehicle tab, all of it: Machine brand set to Case IH with its colour, Wheels set to single wheels, the front and rear tyre sizes, the cab roof at 1.75 by 1.65 m with its back edge 0.2 m ahead of the rear axle, then the hitch, wheelbase, track and antenna](./img/vehicle-brand-wheels.png)
+![Vehicle Configuration, Vehicle tab, all of it: Machine brand set to Case IH with its colour, Wheels set to single wheels, the front and rear tyre sizes, Imported drawing set to the app's own picture, the cab roof at 1.75 by 1.65 m with its back edge 0.2 m ahead of the rear axle, then the hitch, wheelbase, track and antenna](./img/vehicle-brand-wheels.png)
 
 - **Machine brand**: pick the maker from the list to draw the tractor or
   harvester in its colour, or pick any colour.

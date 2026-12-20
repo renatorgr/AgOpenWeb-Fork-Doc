@@ -42,7 +42,7 @@ version too. These pages only say what is added or done differently.
 
 ![The fork's app icon: the AgOpenWeb logo, a round picture of green fields and a sun, inside a red map pin](./img/fork-app-icon.png)
 
-![The top of About: AgOpenWeb, Version 26.7.8 and the commit, then Fork: renatorgr/AgOpenWeb (implements-extras) as a blue link, and With changes not in the official version](./img/about-fork.png)
+![The top of About: AgOpenWeb, Version 26.8.1 and the commit, then Fork: renatorgr/AgOpenWeb (implements-extras) as a blue link, and With changes not in the official version](./img/about-fork.png)
 
 ## Each extra can be switched off
 
