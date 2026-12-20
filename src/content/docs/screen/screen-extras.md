@@ -1,6 +1,6 @@
 ---
 title: The screen
-description: Hide the bar buttons you never use, fold the camera buttons away, the field card beside the buttons, a Rate and a ground left that count what is really worked, km/h, a calmer light bar number on a background of its own, Android's full screen button, and the web cards.
+description: Hide the bar buttons you never use, fold the camera buttons away, the field card beside the buttons, a Rate and a ground left that count what is really worked, km/h, a calmer light bar number, and the web cards.
 sidebar:
   order: 2
 ---
@@ -188,41 +188,18 @@ left of it, and the light bar still shows 0._
 
 Fork Extras: **XTE display filter**.
 
-## A background behind the light bar's number
+:::note[Next beta]
+<!-- next-beta #714 -->
 
-In the heading-up and 3D views the guidance line runs up the middle of the
-screen, through the light bar's distance from the line, and in day mode the
-dark digits were lost on it. With this extra the arrow and the distance sit on
-a small background in the panel's colour. The yellow average beside it is as
-before.
-
-- **On at first.** Off: the digits sit straight on the map, as in the official
-  app.
-- An installer's idea.
-
-| Off                                                                                                                                                   | On                                                                                                                                 |
-| ----------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------- |
-| ![The light bar's arrow and 125 cm straight on the grey map, the pink and black guidance line running beside the arrow](./img/xte-background-off.png) | ![The same arrow and 125 cm on a small light rounded background, the guidance line passing behind it](./img/xte-background-on.png) |
-
-_In the simulator, 125 cm from the line._
-
-Fork Extras: **A background behind the light bar's number**.
-
-## Android's full screen button
-
-In the Android app the full screen button at the top right shows and hides
-Android's status and navigation bars. The app still opens full screen. Its
-icon shows four corners pointing in while the app is full screen, and pointing
-out while Android's bars show.
-
-- **On at first.** Off: in the Android app the button does nothing, and
-  Android's bars show only while swiped in from the edge, as in the official
-  app.
-- From Android 11. The browser and the desktop window keep their own button.
-- The newest change (the drawn icon, and no strip of map left above the top
-  bar while the bars show) has not been tried on a tablet yet.
-
-Fork Extras: **The full screen button shows and hides Android's bars**.
+Not in the beta of 19 December 2026: that beta has two more extras here, both
+on at first. **A background behind the light bar's number**: the arrow and the
+distance sit on a small background, so the guidance line in the heading-up and
+3D views never runs through the digits. **The full screen button shows and
+hides Android's bars**: in the Android app the button at the top right shows
+and hides Android's status and navigation bars. From the next beta the
+official app does both, always, so they leave this page and the Fork Extras
+page.
+:::
 
 ## The diagnostics line
 

@@ -83,15 +83,24 @@ switched off.
 
 ### Map and screen
 
-| Extra                                                 | Off                                                                                                                                                                                                                                                                                                                                                                                                      |
-| ----------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Map drawings                                          | Section bars instead of implement pictures, the plain coverage colour, the vehicle pictures as they are, no GPS antennas, the green path of a U-turn and of the way onto a pass drawn for the tractor, a reversible plough's or a mower conditioner's strip painted where the tool settings put it, not where it works, and the app's own pictures in place of imported drawings, whose rows are hidden. |
-| Tilt and view buttons folded away                     | The tilt, zoom and view mode buttons always show.                                                                                                                                                                                                                                                                                                                                                        |
-| Buttons hidden on the Bar Buttons page                | Every button shows on the bars.                                                                                                                                                                                                                                                                                                                                                                          |
-| Speeds in km/h                                        | Speeds read "kph".                                                                                                                                                                                                                                                                                                                                                                                       |
-| XTE display filter                                    | Off at first: the light bar shows the real distance from the line.                                                                                                                                                                                                                                                                                                                                       |
-| A background behind the light bar's number            | The digits sit straight on the map.                                                                                                                                                                                                                                                                                                                                                                      |
-| The full screen button shows and hides Android's bars | In the Android app the button does nothing, and Android's bars show only while swiped in from the edge.                                                                                                                                                                                                                                                                                                  |
+| Extra                                  | Off                                                                                                                                                                                                                                                                                                                                                                                                      |
+| -------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Map drawings                           | Section bars instead of implement pictures, the plain coverage colour, the vehicle pictures as they are, no GPS antennas, the green path of a U-turn and of the way onto a pass drawn for the tractor, a reversible plough's or a mower conditioner's strip painted where the tool settings put it, not where it works, and the app's own pictures in place of imported drawings, whose rows are hidden. |
+| Tilt and view buttons folded away      | The tilt, zoom and view mode buttons always show.                                                                                                                                                                                                                                                                                                                                                        |
+| Buttons hidden on the Bar Buttons page | Every button shows on the bars.                                                                                                                                                                                                                                                                                                                                                                          |
+| Speeds in km/h                         | Speeds read "kph".                                                                                                                                                                                                                                                                                                                                                                                       |
+| XTE display filter                     | Off at first: the light bar shows the real distance from the line.                                                                                                                                                                                                                                                                                                                                       |
+
+:::note[Next beta]
+<!-- next-beta #714 -->
+
+Not in the beta of 19 December 2026: that beta has two more switches in this
+group, **A background behind the light bar's number** and **The full screen
+button shows and hides Android's bars**, both on at first. Off, the digits sit
+straight on the map, and in the Android app the full screen button does
+nothing. From the next beta the official app does both, always, so their
+switches go.
+:::
 
 ### Simulator
 
@@ -122,9 +131,7 @@ off there until its version 1.0. This fork runs them.
 ## Where each extra is explained
 
 - [Field card, see-through card, rate, ground left and work time, km/h, bar
-  buttons, camera pad, SIM button, diagnostics line, XTE display filter,
-  background behind the light bar's number, Android's full screen
-  button](/screen/screen-extras/)
+  buttons, camera pad, SIM button, diagnostics line, XTE display filter](/screen/screen-extras/)
 - [Front implement round bends, S beside a fence, U-turns planned for an
   implement](/implements/front-and-trailed/)
 - [Go around, low obstacles and the obstacle tools](/field/obstacles/)
