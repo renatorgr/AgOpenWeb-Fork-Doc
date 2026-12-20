@@ -13,11 +13,47 @@ can be switched off there for the official screen.
 **File / Application Menu › Bar Buttons** lists the buttons of the map's bars.
 Hide the ones you never use (tram lines, say).
 
-![The whole Bar Buttons page, scrolled to the end: each button of the bottom, right and left bars with its icon and a Shown button to hide it](./img/bar-buttons-page.png)
+![The whole Bar Buttons page, scrolled to the end: first the quick buttons, then each button of the bottom, right and left bars with its icon and a Shown button to hide it](./img/bar-buttons-page.png)
 
 - AutoSteer, the section buttons, the U-turn button and the File / Application
   Menu always show.
 - The choice is kept on this computer, for every screen.
+
+Fork Extras: **Buttons hidden on the Bar Buttons page**.
+
+## Quick buttons on the bottom bar
+
+:::note[Next beta]
+<!-- next-beta #720 -->
+
+Not in the beta of 19 December 2026.
+:::
+
+The Bar Buttons page starts with **Quick buttons on the bottom bar**: up to
+five of the Quick AB dialog's buttons, put on the bottom bar so a new line is
+one tap away instead of three.
+
+![The top of the Bar Buttons page: Quick buttons on the bottom bar (5 of 5), what they do, then Drive AB, Record a curve, Curve along the boundary, AB line on the longest edge and Draw a straight line on the map On the bar, and Draw a curve on the map and Tracks Off](./img/bar-buttons-quick.png)
+
+- Choose from **Drive AB**, **Record a curve**, **Curve along the boundary**,
+  **AB line on the longest edge**, **Draw a straight line on the map**, **Draw
+  a curve on the map** and **Tracks**, each **On the bar** or **Off**. At most
+  five: a sixth is refused. None at first.
+- They stand on the bottom bar after the AB line button, past a thin divider.
+  A tap starts what the button of the same name in Quick AB starts, with the
+  first pass on the right. **Tracks** opens the Tracks manager.
+- Not while a line is being made: finish or cancel it first. Only the screen in
+  control can use them.
+- **No A+** among them: a line made in one press takes the heading of that
+  moment, and it made crooked lines. The straight one is **Drive AB**, where
+  you press A and then B.
+- Kept on this computer, for every screen. With the Fork Extra below off they
+  are hidden too.
+- **Curve along the boundary**, **AB line on the longest edge** and **Draw a
+  straight line on the map** have pictures of their own, here and in Quick AB.
+- An installer's idea.
+
+![The bottom bar: its usual buttons, a thin divider after the AB line button, then the five quick buttons: Drive AB, Record a curve, Curve along the boundary, AB line on the longest edge and Draw a straight line on the map](./img/quick-buttons-bar.png)
 
 Fork Extras: **Buttons hidden on the Bar Buttons page**.
 
