@@ -173,7 +173,10 @@ distance back for a moment; it does not average.
 - With it on, **tap the light bar's number** to set it, or go to **Screen &
   Alerts › Guidance Bar › XTE Display Filter…**.
 - **Minimum deviation**: 0 to 5 cm, 1.5 cm at first. **Deviation duration**:
-  0 to 5 s, 2 s at first. 0 in either box: no filtering.
+  0 to 5 s, 2 s at first. 0 in either one: no filtering.
+- Each is a slider with **−** and **+**, like AutoSteer's Steer Response, so
+  no keyboard comes up on a tablet. The value box beside it can still be
+  tapped to type a value. (_Next beta._)<!-- next-beta #715 -->
 - The line at the bottom shows the real distance and the one shown, as you
   drive.
 - Kept with the vehicle, with its AutoSteer settings, and saved at once.
@@ -181,9 +184,9 @@ distance back for a moment; it does not average.
   steering, the logs, the XTE chart and a bug report keep the real distance.
 - An idea from another version of AgOpenWeb.
 
-![The XTE Display Filter panel: what it does, Minimum deviation 1.5 cm, Deviation duration 2 s, 0 in either box: no filtering, the most is 5 cm and 5 s, and the live line Real 0.7 cm L · shown 0.0 cm](./img/xte-display-filter.png)
+![The XTE Display Filter panel: what it does, Minimum deviation 1.5 cm and Deviation duration 2.0 s, each a value box, − and + buttons and a slider, 0 on either one: no filtering, and the live line Real 0.8 cm L · shown 0.0 cm](./img/xte-display-filter.png)
 
-_In the simulator, just after the line was moved 1 cm: the tractor is 0.7 cm
+_In the simulator, just after the line was moved 1 cm: the tractor is 0.8 cm
 left of it, and the light bar still shows 0._
 
 Fork Extras: **XTE display filter**.
