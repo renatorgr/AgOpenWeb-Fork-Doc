@@ -15,13 +15,20 @@ Neither is on the Fork Extras page, and the official app has neither.
 **File / Application Menu › Installer Lock**. Nothing is locked until a PIN is
 set.
 
-![The Installer Lock page, open: what it does, the line Open: it locks again 30 min after the last use, at the next start, or with Lock Now, then each part with Locked or Free: Steer Wizard, AutoSteer Configuration, Smart WAS and Tune on Line, Roll Correction and Vehicle › Roll, and Reset All Settings, Reset of a profile and putting back a restore point are Locked; Vehicle Configuration, Tool Configuration, New, Rename and Delete of profiles, and the Fork Extras and Bar Buttons pages are Free; then Lock Now, Change the PIN and Remove PIN](./img/installer-lock.png)
+![The Installer Lock page, open: what it does, the line Open: it locks again 30 min after the last use, at the next start, or with Lock Now, then each part with Locked or Not locked: Steer Wizard, AutoSteer Configuration, Smart WAS and Tune on Line, Roll Correction and Vehicle › Roll, and Reset All Settings, Reset of a profile and putting back a restore point are Locked; Vehicle Configuration, Tool Configuration, New, Rename and Delete of profiles, and the Fork Extras and Bar Buttons pages are Not locked; then Lock Now, Change the PIN and Remove PIN](./img/installer-lock.png)
 
-- **Choose what it locks** with each part's **Locked** or **Free** (changed
-  only while the lock is open). At first: the **Steer Wizard**; **AutoSteer
-  Configuration, Smart WAS and Tune on Line**; **Roll Correction and Vehicle ›
-  Roll**; and **Reset All Settings, a profile's Reset and putting back a
-  restore point**. It can also lock **Vehicle Configuration**, **Tool
+:::note[Next beta]
+<!-- next-beta #716 -->
+
+Not in the beta of 19 December 2026: there a part that is not locked has a
+**Free** button.
+:::
+
+- **Choose what it locks** with each part's **Locked** or **Not locked**
+  (changed only while the lock is open). At first: the **Steer Wizard**;
+  **AutoSteer Configuration, Smart WAS and Tune on Line**; **Roll Correction
+  and Vehicle › Roll**; and **Reset All Settings, a profile's Reset and putting
+  back a restore point**. It can also lock **Vehicle Configuration**, **Tool
   Configuration** (implement, U-turn, machine), **New, Rename and Delete of
   profiles**, and the **Fork Extras and Bar Buttons pages**.
 - **Set PIN**: 4 to 8 digits, typed twice.
