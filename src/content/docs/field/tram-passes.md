@@ -5,12 +5,6 @@ sidebar:
   order: 6
 ---
 
-:::note[Next beta]
-<!-- next-beta #719 -->
-
-Not in the beta of 19 December 2026.
-:::
-
 The official app's tram lines come from AgOpenGPS and take some setting up.
 Most machine makers do it a simpler way: they mark every Nth pass, the one the
 sprayer's tyres will follow later. A 3 m drill and a

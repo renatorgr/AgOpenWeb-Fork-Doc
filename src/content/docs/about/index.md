@@ -38,7 +38,7 @@ version too. These pages only say what is added or done differently.
 - On Android it is an app of its own, installed beside the official app, with
   its own folder: see [On Android](/about/download/#on-android).
 - Its icon is the AgOpenWeb logo with its pin in red, so it stands apart from
-  the official app's beside it, on every system. (_Next beta._)<!-- next-beta #713 -->
+  the official app's beside it, on every system.
 
 ![The fork's app icon: the AgOpenWeb logo, a round picture of green fields and a sun, inside a red map pin](./img/fork-app-icon.png)
 

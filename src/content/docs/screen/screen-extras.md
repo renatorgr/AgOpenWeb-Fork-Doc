@@ -23,12 +23,6 @@ Fork Extras: **Buttons hidden on the Bar Buttons page**.
 
 ## Quick buttons on the bottom bar
 
-:::note[Next beta]
-<!-- next-beta #720 -->
-
-Not in the beta of 19 December 2026.
-:::
-
 The Bar Buttons page starts with **Quick buttons on the bottom bar**: up to
 five of the Quick AB dialog's buttons, put on the bottom bar so a new line is
 one tap away instead of three.
@@ -212,7 +206,7 @@ distance back for a moment; it does not average.
   0 to 5 s, 2 s at first. 0 in either one: no filtering.
 - Each is a slider with **−** and **+**, like AutoSteer's Steer Response, so
   no keyboard comes up on a tablet. The value box beside it can still be
-  tapped to type a value. (_Next beta._)<!-- next-beta #715 -->
+  tapped to type a value.
 - The line at the bottom shows the real distance and the one shown, as you
   drive.
 - Kept with the vehicle, with its AutoSteer settings, and saved at once.
@@ -226,19 +220,6 @@ _In the simulator, just after the line was moved 1 cm: the tractor is 0.8 cm
 left of it, and the light bar still shows 0._
 
 Fork Extras: **XTE display filter**.
-
-:::note[Next beta]
-<!-- next-beta #714 -->
-
-Not in the beta of 19 December 2026: that beta has two more extras here, both
-on at first. **A background behind the light bar's number**: the arrow and the
-distance sit on a small background, so the guidance line in the heading-up and
-3D views never runs through the digits. **The full screen button shows and
-hides Android's bars**: in the Android app the button at the top right shows
-and hides Android's status and navigation bars. From the next beta the
-official app does both, always, so they leave this page and the Fork Extras
-page.
-:::
 
 ## The diagnostics line
 
