@@ -27,20 +27,20 @@ list shows the pictures that fit the tool type (front, rear, trailing, TBT):
 
 ![Tool Configuration, Type tab, all of it: Trailing chosen, Picture on the map set to the seed drill, Imported drawing set to the app's own picture, and Painted area set to Texture of the work](./img/tool-type-picture.png)
 
-- Seed drill, semi-mounted (3 m, 19 rows); power harrow + seed drill (_Next beta._)<!-- next-beta #722 -->
+- Seed drill, semi-mounted (3 m, 19 rows); power harrow + seed drill
 - Front sprayer boom (8 m) + rear tank (600 L); sprayer on the rear 3-point
-  hitch (_Next beta._)<!-- next-beta #722 -->
+  hitch
 - Grain header (reel), and a maize header (a row unit every 75 cm)
 - Manure spreader, one axle; fertiliser spreader, two discs
 - Mower conditioner, centre pivot; disc mower, rear side-mounted; disc mower,
-  front, and a triple mower (front + two rear) (_Next beta._)<!-- next-beta #722 -->
+  front, and a triple mower (front + two rear)
 - Quick disc harrow with roller; disc harrow, 3-point or trailed; power
-  harrow with packer roller (_Next beta._)<!-- next-beta #722 -->
-- Roller, semi-mounted; subsoiler with packer roller (_Next beta._)<!-- next-beta #722 -->
+  harrow with packer roller
+- Roller, semi-mounted; subsoiler with packer roller
 - Reversible plough, mounted (2 to 7 bodies) or semi-mounted (5 to 12
   bodies); reversible disc plough (2 to 6 discs)
 - Rotary rakes: one rotor, two rotors with centre or side delivery, four
-  rotors; a finger-wheel rake (V); a tedder (_Next beta._)<!-- next-beta #722 -->
+  rotors; a finger-wheel rake (V); a tedder
 - Air seeders with the cart between or behind; precision planters, mounted with
   a front hopper or trailed
 
@@ -77,7 +77,7 @@ picture:
 
 - **Texture of the work**: the worked ground itself (sprayed, seeded, planted,
   ploughed, harrowed, rolled, mown, raked, fertiliser or manure spread; tedded
-  and subsoiled (_Next beta._)<!-- next-beta #722 -->).
+  and subsoiled).
 - **Coverage colour with the work's pattern**: the pattern of the work over the
   section colour.
 - **Plain coverage colour**: the official look.

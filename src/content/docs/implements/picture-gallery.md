@@ -22,21 +22,12 @@ each group, the name in the app's list and the tool settings used for the
 picture. The implement's colour is **Colour on the map**: these pictures use
 red, blue, green, orange and yellow from its list.
 
-:::note[Next beta]
-<!-- next-beta #722 -->
-
-Seven of these pictures are not in the beta of 20 December 2026: the power
-harrow + seed drill, the sprayer on the rear 3-point hitch, the power harrow,
-the subsoiler, the front disc mower, the triple mower and the tedder. Nor are
-the tedded and subsoiled textures.
-:::
-
 ### Sowing and planting
 
 ![Six rigs on the map, each with its sown strip behind it: a red tractor pulling the semi-mounted seed drill, a red power harrow with a seed drill on top on the rear links, an articulated tractor with an air seeder cart between it and the tine bar, an articulated tractor with the tine bar and the cart behind it, a tractor with a front hopper and a rear planter, and a tractor pulling a trailed 12-row planter](./img/gallery/implements-sowing.jpg)
 
 - **Seed drill, semi-mounted (3 m, 19 rows)**: Trailing, 3 m.
-- **Power harrow + seed drill**: Rear Fixed, 3 m (_Next beta._)<!-- next-beta #722 -->.
+- **Power harrow + seed drill**: Rear Fixed, 3 m.
 - **Air seeder, cart between**: TBT, 9 m, on an articulated tractor whose
   drawbar pin is 3.3 m behind its hinge; cart 4 m behind the pin, the bar
   2.5 m behind the cart.
@@ -51,7 +42,7 @@ the tedded and subsoiled textures.
 
 - **Front sprayer boom (8 m) + rear tank (600 L)**: Front Fixed, 8 m. The
   sprayed strip shows the tractor's wheel tracks, at its track width.
-- **Sprayer, rear 3-point hitch**: Rear Fixed, 12 m (_Next beta._)<!-- next-beta #722 -->. Its strip shows
+- **Sprayer, rear 3-point hitch**: Rear Fixed, 12 m. Its strip shows
   the wheel tracks too.
 - **Fertiliser spreader, two discs**: Rear Fixed, 12 m.
 - **Manure spreader, one axle**: Trailing, 10 m.
@@ -64,11 +55,11 @@ the tedded and subsoiled textures.
 - **Reversible plough, semi-mounted (5 to 12 bodies)**: Trailing, 3.2 m (8
   bodies).
 - **Reversible disc plough (2 to 6 discs)**: Rear Fixed, 1.5 m (5 discs).
-- **Subsoiler with packer roller**: Rear Fixed, 3 m (5 legs) (_Next beta._)<!-- next-beta #722 -->.
+- **Subsoiler with packer roller**: Rear Fixed, 3 m (5 legs).
 - **Disc harrow, 3-point**: Rear Fixed, 3 m.
 - **Disc harrow, trailed**: Trailing, 5 m.
 - **Quick disc harrow with roller**: Rear Fixed, 4 m.
-- **Power harrow with packer roller**: Rear Fixed, 3 m (_Next beta._)<!-- next-beta #722 -->.
+- **Power harrow with packer roller**: Rear Fixed, 3 m.
 - **Roller, semi-mounted**: Trailing, 6 m.
 
 The ploughs turn over at each U-turn by themselves, so the bodies throw the
@@ -91,10 +82,10 @@ back, as rolled ground looks from the air.
   the other side.
 - **Disc mower, rear side-mounted**: Rear Fixed, 3 m, offset 2.4 m to the
   right.
-- **Disc mower, front**: Front Fixed, 3 m (_Next beta._)<!-- next-beta #722 -->.
-- **Triple mower (front + two rear)**: Rear Fixed, 9 m (_Next beta._)<!-- next-beta #722 -->. The tool
+- **Disc mower, front**: Front Fixed, 3 m.
+- **Triple mower (front + two rear)**: Rear Fixed, 9 m. The tool
   width is the two rear mowers together; the front one cuts the middle.
-- **Tedder**: Rear Fixed, 8 m (_Next beta._)<!-- next-beta #722 -->.
+- **Tedder**: Rear Fixed, 8 m.
 - **Rotary rake, one rotor**: Rear Fixed, 4 m.
 - **Rotary rake, two rotors, centre delivery**: Trailing, 7 m.
 - **Rotary rake, two rotors, side delivery**: Trailing, 7 m.
@@ -102,7 +93,7 @@ back, as rolled ground looks from the air.
 - **Finger-wheel rake (V)**: Trailing, 6 m.
 
 A mower lays one swath down the middle of its strip. The triple mower lays
-three, one behind each mower (_Next beta._)<!-- next-beta #722 -->. The tedder spreads the hay evenly:
+three, one behind each mower. The tedder spreads the hay evenly:
 no swath.
 
 The windrow is drawn where each rake lays it:
