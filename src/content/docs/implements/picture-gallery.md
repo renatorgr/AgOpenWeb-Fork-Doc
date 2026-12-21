@@ -22,11 +22,21 @@ each group, the name in the app's list and the tool settings used for the
 picture. The implement's colour is **Colour on the map**: these pictures use
 red, blue, green, orange and yellow from its list.
 
+:::note[Next beta]
+<!-- next-beta #722 -->
+
+Seven of these pictures are not in the beta of 20 December 2026: the power
+harrow + seed drill, the sprayer on the rear 3-point hitch, the power harrow,
+the subsoiler, the front disc mower, the triple mower and the tedder. Nor are
+the tedded and subsoiled textures.
+:::
+
 ### Sowing and planting
 
-![Five rigs on the map, each with its sown strip behind it: a red tractor pulling the semi-mounted seed drill, an articulated tractor with an air seeder cart between it and the tine bar, an articulated tractor with the tine bar and the cart behind it, a tractor with a front hopper and a rear planter, and a tractor pulling a trailed 12-row planter](./img/gallery/implements-sowing.jpg)
+![Six rigs on the map, each with its sown strip behind it: a red tractor pulling the semi-mounted seed drill, a red power harrow with a seed drill on top on the rear links, an articulated tractor with an air seeder cart between it and the tine bar, an articulated tractor with the tine bar and the cart behind it, a tractor with a front hopper and a rear planter, and a tractor pulling a trailed 12-row planter](./img/gallery/implements-sowing.jpg)
 
 - **Seed drill, semi-mounted (3 m, 19 rows)**: Trailing, 3 m.
+- **Power harrow + seed drill**: Rear Fixed, 3 m (_Next beta._)<!-- next-beta #722 -->.
 - **Air seeder, cart between**: TBT, 9 m, on an articulated tractor whose
   drawbar pin is 3.3 m behind its hinge; cart 4 m behind the pin, the bar
   2.5 m behind the cart.
@@ -37,24 +47,28 @@ red, blue, green, orange and yellow from its list.
 
 ### Spraying and spreading
 
-![Three rigs: a tractor with an 8 m front sprayer boom and a yellow tank on its rear links over a sprayed strip, a tractor with a twin-disc fertiliser spreader and a 12 m strip with fertiliser grains, and a tractor pulling a one-axle manure spreader over a strip with manure on it](./img/gallery/implements-spraying.jpg)
+![Four rigs: a tractor with an 8 m front sprayer boom and a yellow tank on its rear links over a sprayed strip, a tractor with a tank on its rear links and a 12 m boom behind it over a sprayed strip, a tractor with a twin-disc fertiliser spreader and a 12 m strip with fertiliser grains, and a tractor pulling a one-axle manure spreader over a strip with manure on it](./img/gallery/implements-spraying.jpg)
 
 - **Front sprayer boom (8 m) + rear tank (600 L)**: Front Fixed, 8 m. The
   sprayed strip shows the tractor's wheel tracks, at its track width.
+- **Sprayer, rear 3-point hitch**: Rear Fixed, 12 m (_Next beta._)<!-- next-beta #722 -->. Its strip shows
+  the wheel tracks too.
 - **Fertiliser spreader, two discs**: Rear Fixed, 12 m.
 - **Manure spreader, one axle**: Trailing, 10 m.
 
 ### Soil
 
-![Seven rigs over ploughed, harrowed or rolled strips: a mounted reversible plough, a semi-mounted reversible plough and a reversible disc plough, each over a strip beside the tractor's middle on the side of its bodies, a 3-point disc harrow, a trailed disc harrow, a quick disc harrow with its roller, and a semi-mounted roller beside the pass it rolled the other way, a shade lighter](./img/gallery/implements-soil.jpg)
+![Nine rigs over ploughed, subsoiled, harrowed or rolled strips: a mounted reversible plough, a semi-mounted reversible plough and a reversible disc plough, each over a strip beside the tractor's middle on the side of its bodies, a subsoiler with its legs and packer roller, a 3-point disc harrow, a trailed disc harrow, a quick disc harrow with its roller, a power harrow with its packer roller, and a semi-mounted roller beside the pass it rolled the other way, a shade lighter](./img/gallery/implements-soil.jpg)
 
 - **Reversible plough, mounted (2 to 7 bodies)**: Rear Fixed, 2 m (5 bodies).
 - **Reversible plough, semi-mounted (5 to 12 bodies)**: Trailing, 3.2 m (8
   bodies).
 - **Reversible disc plough (2 to 6 discs)**: Rear Fixed, 1.5 m (5 discs).
+- **Subsoiler with packer roller**: Rear Fixed, 3 m (5 legs) (_Next beta._)<!-- next-beta #722 -->.
 - **Disc harrow, 3-point**: Rear Fixed, 3 m.
 - **Disc harrow, trailed**: Trailing, 5 m.
 - **Quick disc harrow with roller**: Rear Fixed, 4 m.
+- **Power harrow with packer roller**: Rear Fixed, 3 m (_Next beta._)<!-- next-beta #722 -->.
 - **Roller, semi-mounted**: Trailing, 6 m.
 
 The ploughs turn over at each U-turn by themselves, so the bodies throw the
@@ -69,7 +83,7 @@ back, as rolled ground looks from the air.
 
 ### Grass
 
-![Seven rigs over mown or raked strips with a green swath: a centre-pivot mower conditioner swung to the left over the strip it cuts, a rear side-mounted disc mower, a one-rotor rake, a two-rotor centre delivery rake, a two-rotor side delivery rake, a four-rotor rake and a finger-wheel V rake](./img/gallery/implements-grass.jpg)
+![Ten rigs over mown, tedded or raked strips: a centre-pivot mower conditioner swung to the right over the strip it cuts, a rear side-mounted disc mower, a front disc mower, a triple mower with three swaths behind it, a tedder with the hay spread evenly behind it, a one-rotor rake, a two-rotor centre delivery rake, a two-rotor side delivery rake, a four-rotor rake and a finger-wheel V rake](./img/gallery/implements-grass.jpg)
 
 - **Mower conditioner, centre pivot**: Trailing, 3 m, hitch 3.5 m. It swings
   out on its drawbar towards the grass not cut yet, and paints the strip it
@@ -77,11 +91,19 @@ back, as rolled ground looks from the air.
   the other side.
 - **Disc mower, rear side-mounted**: Rear Fixed, 3 m, offset 2.4 m to the
   right.
+- **Disc mower, front**: Front Fixed, 3 m (_Next beta._)<!-- next-beta #722 -->.
+- **Triple mower (front + two rear)**: Rear Fixed, 9 m (_Next beta._)<!-- next-beta #722 -->. The tool
+  width is the two rear mowers together; the front one cuts the middle.
+- **Tedder**: Rear Fixed, 8 m (_Next beta._)<!-- next-beta #722 -->.
 - **Rotary rake, one rotor**: Rear Fixed, 4 m.
 - **Rotary rake, two rotors, centre delivery**: Trailing, 7 m.
 - **Rotary rake, two rotors, side delivery**: Trailing, 7 m.
 - **Rotary rake, four rotors**: Trailing, 12 m.
 - **Finger-wheel rake (V)**: Trailing, 6 m.
+
+A mower lays one swath down the middle of its strip. The triple mower lays
+three, one behind each mower (_Next beta._)<!-- next-beta #722 -->. The tedder spreads the hay evenly:
+no swath.
 
 The windrow is drawn where each rake lays it:
 
@@ -160,6 +182,6 @@ implement chosen. Each picture: two passes done, the third being worked, and
 ground not worked yet beside it. The scale bar is 5 m, or 10 m for the wide
 implements.
 
-![Twelve pictures, each with two passes done, the third being worked and ground not worked yet beside it, and a scale bar: ploughed by a mounted reversible plough, harrowed, rolled in two shades, seeded by a trailed drill, planted by a planter with a front hopper, sprayed with wheel tracks under a front boom, fertiliser spread, manure spread, mown by a mower conditioner swung towards the grass not cut yet, raked by a centre delivery rake with a windrow in each pass, raked by a side delivery rake with one windrow for two passes, and the plough's furrows over a light green colour](./img/gallery/painted-textures.jpg)
+![Fifteen pictures, each with two passes done, the third being worked and ground not worked yet beside it, and a scale bar: ploughed by a mounted reversible plough, subsoiled with a crack under each leg, harrowed, rolled in two shades, seeded by a trailed drill, planted by a planter with a front hopper, sprayed with wheel tracks under a front boom, fertiliser spread, manure spread, mown by a mower conditioner swung towards the grass not cut yet, mown by a triple mower with three swaths in each pass, tedded with the hay spread evenly, raked by a centre delivery rake with a windrow in each pass, raked by a side delivery rake with one windrow for two passes, and the plough's furrows over a light green colour](./img/gallery/painted-textures.jpg)
 
 A screen with no graphics card keeps the plain colour.

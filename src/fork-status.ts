@@ -12,8 +12,8 @@ export const latestBeta = {
 // every fork PR merged up to it is in the pages, or was judged not worth a
 // line. The next check starts from here.
 export const forkChecked = {
-  commit: '87a9f8f7',
-  date: new Date('2026-12-20T23:39:23Z'),
+  commit: '46e656d8',
+  date: new Date('2026-12-21T05:06:23Z'),
 };
 
 /** A date as "3 December 2026". */
