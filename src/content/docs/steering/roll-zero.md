@@ -12,8 +12,9 @@ ground's roll reads the other way, while the receiver's own mounting error
 reads the same: the mean of the two ways is the zero, and the ground's roll
 cancels.
 
-It needs a dual receiver sending `$PAOGI`, RTK fixed. The roll measured is the
-one the app uses, the receiver's or the steer module's IMU. Under the button
+It needs the tractor's GPS RTK fixed, with a heading: a dual receiver sending
+`$PAOGI`, or one antenna with an IMU's heading (a `$PANDA` sentence's or the
+steer module's) (_Next beta._)<!-- next-beta #727 -->. The roll measured is the one the app uses, the receiver's or the steer module's IMU. Under the button
 the step shows three checks, green or red: **RTK fixed**, **The antennas'
 heading ($PAOGI, a dual receiver)** and **Standing still** (or **The tractor's
 GPS is not heard**).
@@ -26,6 +27,11 @@ GPS is not heard**).
    axle is from its first spot, green within 50 cm across and 1 m along.
 3. With all of it green, stand still and press **Turned round: measure the
    second way**: 10 s more.
+
+With one antenna, the second check reads **One antenna: the last 3 m driven
+straight onto the spot, with the IMU's heading** (_Next beta._)<!-- next-beta #727 -->. Drive the last
+3 m straight forwards onto the marks each way, then stand still and press:
+that drive gives the heading, and the IMU shows the tractor did not turn.
 
 The zero goes in **Roll Zero Offset**, and the step says it with how much the
 ground tilts there. It is saved when the wizard ends, as Zero Roll is.
@@ -44,6 +50,9 @@ _In the app, with a test sender playing the tractor's receiver: turned round
   2 s, when the roll wanders (more than 0.3°) or there are fewer than 50 fixes.
   The second way is also refused when the turn or the spot is outside its
   limits; the first way is then kept, so there is no need to start again.
+- With one antenna, a way is also refused when the last 3 m were not driven
+  forwards onto the marks in the 2 minutes before the press, or were not
+  straight, or the tractor turned after them (the IMU turned more than 2°) (_Next beta._)<!-- next-beta #727 -->.
 - The second way must be measured within 30 minutes. A zero of more than 20°
   is not taken.
 - **Cancel** stops it. Leaving the step stops it too, and so does another

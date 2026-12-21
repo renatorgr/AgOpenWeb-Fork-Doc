@@ -25,4 +25,8 @@ the front wheels, keep your hands near the steering wheel, and know how to stop
 the steering before you start.
 :::
 
+In the steer wizard's **Antenna Position** step, a box **Distance from
+centerline** (+ = right, - = left), in metres, under **Left**, **Center** and
+**Right**, sets how far the antenna is from the tractor's centre line (_Next beta._)<!-- next-beta #725 -->.
+
 ### Pages in this section

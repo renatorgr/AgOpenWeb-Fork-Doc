@@ -79,6 +79,12 @@ background: the map shows while the implement is turned round.
 3. With all of it green, stand still and press **Turned round: measure the
    second way**: 10 s more.
 
+A board with one antenna and an IMU (`$PANDA`) can do it too (_Next beta._)<!-- next-beta #727 -->. The
+second check then reads **One antenna: the last 3 m driven straight onto the
+spot, with the IMU's heading**. Drive the last 3 m straight forwards onto the
+same spot each way, then stand still and press: that drive gives the heading,
+and the IMU shows the implement did not turn.
+
 The zero is put in **Zero roll** and saved, and a message says it with how
 much the ground tilts there.
 
@@ -93,6 +99,9 @@ then turned round 2.3° past and 12 cm from the first spot._
   fixes. The second way is also refused when the turn or the spot is outside
   its limits; the first way is then kept, so there is no need to drive round
   again.
+- With one antenna, a way is also refused when the last 3 m were not driven
+  forwards onto the spot in the 2 minutes before the press, or were not
+  straight, or the implement turned after them (the IMU turned more than 2°) (_Next beta._)<!-- next-beta #727 -->.
 - The second way must be measured within 30 minutes. **Cancel** stops it. A
   zero of more than 20° is not taken.
 - Every run, refused ones too, goes in the

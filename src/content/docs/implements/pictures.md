@@ -59,6 +59,9 @@ lengths and the width first.
   official app.
 - With no picture for the tool and vehicle type, the map shows the section
   bars, as in the official app.
+- A tool profile made with **New** in the Vehicle & Tool profile list starts
+  with **Sections only** and no imported drawing, so pick its picture. Its
+  other measures are copied from the tool in use (_Next beta._)<!-- next-beta #724 -->.
 - **Imported drawing**, under the list: a picture you drew yourself, shown in
   place of the app's. See [Your own machine pictures](/implements/own-pictures/).
 
