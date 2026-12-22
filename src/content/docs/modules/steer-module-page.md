@@ -124,7 +124,7 @@ reports, as the steer module hears it. Only to look at.
 Shows what the module hears on its CAN bus (250 kbit/s, AmpSeal 16 CAN H and
 17 CAN L), once it hears something or a tractor's own steering or the wheel
 IMU is chosen in Settings. The module sends only to a Keya, or to the tractor whose brand is
-chosen in Settings.
+chosen in Settings, and to the tractor only once it hears something on the bus.
 
 - **Tractor's own steering**: with no brand chosen, it names the steering
   controller of a tractor sold ready for autosteer when it hears one, and the
@@ -132,7 +132,10 @@ chosen in Settings.
   and why, the wheel angle measured and commanded, the tractor's steer button
   and the commands sent. See
   [A tractor sold ready for autosteer](/modules/wheel-angle/#a-tractor-sold-ready-for-autosteer):
-  not tried on a real tractor yet.
+  not tried on a real tractor yet. **Nothing heard on the CAN bus** in this
+  card: not one frame since start-up, and what to try: the ignition, CAN H and
+  CAN L swapped, the next plug
+  ([Find the plug](/modules/wheel-angle/#find-the-plug)).
 - **CAN bus**: frames a second, how many identifiers, the Keya, the wheel IMU
   node.
 - **CAN monitor**: every identifier heard (up to 64), how often and its last

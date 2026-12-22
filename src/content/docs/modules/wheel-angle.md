@@ -18,6 +18,13 @@ that angle from four places:
 Until the angle is known AutoSteer stays off, and the app's screen says what
 is missing. The steering wheel works as usual.
 
+**With one antenna, start off forwards if you can.** The module takes the
+first movement for forward. If the tractor backs out of the shed first, a Keya
+without a WAS or a wheel IMU has to be driven about 50 m forward above 5 km/h
+first (the way to the field), and then as in the table. The module page's
+**Messages** then say _Forward and reverse turned round_. With two antennas it
+knows from the start.
+
 ## A Keya without a WAS
 
 The motor counts its own turns, but starts from wherever it was when it got its
@@ -125,7 +132,7 @@ CAN port:
 
 Newer tractors let another make's guidance steer them only after their
 maker's unlock, and each model has its own plug. Ask the dealer about the
-tractor's exact model and year. What is published:
+tractor's exact model and year. What is known:
 
 | Tractor                                                                                           | Unlock                                                                                                                                            | Steering CAN bus (V-Bus)                                                                                                                 |
 | ------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------- |
@@ -133,6 +140,10 @@ tractor's exact model and year. What is published:
 | Claas Arion / Axion, MR models (Axion A44, A50, A51, A60, A61, A64; Arion A74 to A77, A94 to A97) | parameter 64007 of its steering controller (a Danfoss PVED-CL) changed from 27 to 30, saved, its power off and on; only tried on an Axion A60 (1) | not known here                                                                                                                           |
 | Claas, before those (Arion A34 to A37, Axion A23, A40, A41)                                       | not known here                                                                                                                                    | at the ATP module, and the steer rocker switch has to power the controller (1)                                                           |
 | Case IH                                                                                           | not known here                                                                                                                                    | diagnostic plug behind the seat: pin H CAN H, pin J CAN L; or the guidance controller's 40-pin plug X-716: pin 3 CAN H, pin 13 CAN L (2) |
+| Massey Ferguson 6718S, Valtra S4                                                                  | none was needed on the forum's Massey 6718S (4)                                                                                                   | the diagnostic plug labelled X184: pin C CAN H, pin D CAN L (4)                                                                          |
+| JCB Fastrac 4220                                                                                  | not known here                                                                                                                                    | the Deutsch diagnostic plug labelled DS3 (4)                                                                                             |
+| New Holland, the newest generation                                                                | a code that seems to be for that tractor on that day only; no way round it known (3)                                                              | not known here                                                                                                                           |
+| Deutz-Fahr (not in the list of brands)                                                            | not known here                                                                                                                                    | another plug in another place on nearly every model: three kinds on three tractors of 2022 to 2025 (3)                                   |
 | The other brands                                                                                  | not known here                                                                                                                                    | not known here                                                                                                                           |
 
 (1) The notes in the AgOpenGPS CANBUS firmware. For the Claas parameter they
@@ -140,10 +151,40 @@ warn: it changes the tractor's own safety checks, the driver has to keep the
 steering switched off when it is not in use, and the variable-ratio steering
 most likely stops working. The module's firmware does not change it.
 (2) [MechanicTony/AOG_CAN_Teensy4.1](https://github.com/MechanicTony/AOG_CAN_Teensy4.1).
+(3) An installer's experience. A tractor that stays locked can still have a
+Keya motor or a valve of its own.
+(4) The AgOpenGPS forum:
+[Massey 6718S](https://discourse.agopengps.com/t/steering-a-22-mf-6718s-over-canbus/11955),
+[Valtra S4](https://discourse.agopengps.com/t/canbus-for-beginners-super-simple/3814?page=59),
+[Fastrac](https://discourse.agopengps.com/t/canbus-for-beginners-super-simple/3814?page=41).
 
 **None of it has been checked on a tractor with this board: measure the pins
 before connecting.** The CAN tab says so too while the brand chosen is not
 heard or not ready.
+
+### Find the plug
+
+On most tractors the steering bus is on pins **C** (CAN H) and **D** (CAN L) of
+a round 9-pin diagnostic plug (3). Two things go wrong, also on tractors
+straight from the factory (3):
+
+- **The plugs are in each other's place.** Often two or three look the same, so
+  where a plug sits does not prove which one it is.
+- **Pins C and D are swapped inside the plug.** The board then hears nothing at
+  all, as if it were not connected.
+
+To check a plug, leave the brand on **none**, so that nothing is sent. Connect
+the board with the ignition on and open the module page's
+[CAN tab](/modules/steer-module-page/#can):
+
+| The CAN tab                      | What it means                                          |
+| -------------------------------- | ------------------------------------------------------ |
+| names the steering controller    | the right plug                                         |
+| frames, but no controller        | another bus: try the next plug                         |
+| **Nothing heard on the CAN bus** | swap CAN H and CAN L; still nothing: try the next plug |
+
+Only on a bus of 250 kbit/s, the speed the board uses: on another speed it
+disturbs what is there (Fendt One's K-Bus has 500).
 
 ### Set it up
 
@@ -152,14 +193,18 @@ heard or not ready.
    another speed than 250 kbit/s. Take any other guidance system off that bus.
 2. Turn the ignition and the tractor's own autosteer switch on. The module
    page's [CAN tab](/modules/steer-module-page/#can) names the brand it hears.
-3. **Settings › Steering › Tractor's own steering**: choose the brand, then
-   **Save**. It is taken at once and kept through restarts; it is refused while
+3. Once the CAN tab has heard the bus, **Settings › Steering › Tractor's own
+   steering**: choose the brand, then **Save**. It is taken at once and kept through restarts; it is refused while
    AutoSteer is on. The CAN tab then says _ready_, and its angle follows the
    wheels.
 4. In the app: Steer Switch on **Button**, Proportional Gain 15, Max Limit 254,
    Min To Move 5 (that firmware's own advice), and **Zero WAS** with the wheels
    straight. Set the Counts per Degree until the angle on the screen is the
    wheels' own, as with a WAS.
+
+Even with a brand chosen, the module sends nothing until it hears something on
+the bus, and stops again after 2 s without a frame. On swapped wires it would
+only disturb the tractor's own controllers.
 
 The app's motor settings and Invert WAS are not used. With a Keya on the bus
 the Keya steers, and nothing is sent to the tractor. With the Steer Switch on
