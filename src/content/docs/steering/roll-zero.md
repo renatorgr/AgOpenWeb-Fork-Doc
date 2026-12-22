@@ -24,7 +24,8 @@ GPS is not heard**).
 2. Turn round and put the rear wheels on the marks, swapped: each wheel on the
    other's mark. The step shows how far the tractor is turned, on a bar from
    20° left to 20° right of turned round, green within 5°, and how far the rear
-   axle is from its first spot, green within 50 cm across and 1 m along.
+   axle is from its first spot, green within 15 cm across and 25 cm along. A
+   [top view](#the-spot-in-a-top-view) shows the marks and the wheels. (_Next beta._)<!-- next-beta #736 -->
 3. With all of it green, stand still and press **Turned round: measure the
    second way**: 10 s more.
 
@@ -36,12 +37,13 @@ that drive gives the heading, and the IMU shows the tractor did not turn.
 The zero goes in **Roll Zero Offset**, and the step says it with how much the
 ground tilts there. It is saved when the wizard ends, as Zero Roll is.
 
-![The Roll Calibration step after the first way, with the tractor turned round: Invert roll Off, Zero Roll, Roll Zero Offset 0.00, then No level ground with the buttons Turned round: measure the second way and Cancel, First way measured: turn round, three green checks (RTK fixed, The antennas' heading ($PAOGI, a dual receiver), Standing still), Turned 177.9° in green, a bar from 20° left to 20° right with the green part 5° either side of 180° and the pin just right of the middle, Pointing 2.1° right of turned round (5° at most), Rear axle from the first spot: 12 cm across (50 at most), 0.3 m along (1 at most), and the first way's roll, 1.20° as sent](./img/tractor-roll-zero-turned.png)
+![The Roll Calibration step after the first way, with the tractor turned round: Invert roll Off, Zero Roll, Roll Zero Offset 0.00, then No level ground with the buttons Turned round: measure the second way and Cancel, First way measured: turn round, three green checks (RTK fixed, The antennas' heading ($PAOGI, a dual receiver), Standing still), Turned 177.9° in green, a bar from 20° left to 20° right with the green part 5° either side of 180° and the pin just right of the middle, Pointing 2.1° right of turned round (5° at most), Rear axle from the first spot: 8 cm across (15 at most), 15 cm along (25 at most), the top view with the rear wheels almost on the first way's marks, drawn green, The marks: 14 cm ahead, 8 cm left, and the first way's roll, 1.20° as sent](./img/tractor-roll-zero-turned.png)
 
 ![The same step after the second way: Roll Zero Offset 0.40, the button Zero by turning round again with Not started and the three green checks, and the result: Roll zero 0.40° kept (was 0.00°). The ground there tilts 0.8°. It is saved when the wizard ends.](./img/tractor-roll-zero-kept.png)
 
-_In the app, with a test sender playing the tractor's receiver: turned round
-2.1° past and 12 cm from the first spot, then the zero kept._
+_In the app, with a test sender playing the tractor's receiver: turned round,
+pointing 2.1° right, 8 cm to the side and 15 cm along from the first spot, then
+the zero kept._
 
 - The **rear** wheels go back on the marks: the front axle swings on its
   pivot, the rear one does not.
@@ -61,6 +63,44 @@ _In the app, with a test sender playing the tractor's receiver: turned round
 - Every run with something measured goes in the
   [calibration history](/steering/calibration-history/).
 
+## The spot in a top view
+
+:::note[Next beta]
+<!-- next-beta #736 -->
+
+Not in the beta of 22 December 2026: it comes with the next one. That beta has
+no top view, and takes the second way within 50 cm across and 1 m along: put
+the wheels on the marks as well as you can.
+:::
+
+After the first way, a drawing under the spot's line shows where to stop. It is
+the driver's own view: the tractor always points up, and the marks lie where
+they are on the ground from there.
+
+![The Tractor Roll Zero card twice, turned round after the first way. Left, off the spot: Turned 177.0° in green, a red cross at Rear axle from the first spot: 35 cm across (15 at most), 90 cm along (25 at most), and the top view with the tractor's four wheels and body in grey, the first way's rear wheel marks as orange dashed rectangles ahead and to the left, a small green zone with a ring in it, a red dot at the rear axle, Grid 1 m, and The marks: 88 cm ahead, 40 cm left. Right, on the spot: Turned 177.9°, a green tick at 6 cm across and 11 cm along, the dashed marks now green and under the rear wheels, the dot green inside the zone, and The marks: 12 cm behind, 5 cm right](./img/tractor-roll-zero-spot.png)
+
+_In the app, with a test sender playing the tractor's receiver: left, still to
+drive forwards and to the left; right, on the marks._
+
+- **Grey:** the tractor, with its rear and front wheels and its body. The
+  track, the wheelbase and the tyres are those in **Vehicle Configuration**.
+- **Dashed rectangles:** where the rear wheels stood the first way. Orange
+  while off the spot, green on it.
+- **Dot:** the middle of the rear axle now, red off the spot and green on it.
+  The **ring** is its first spot, and the **green zone** the room it has.
+- **The marks: 88 cm ahead, 40 cm left:** the same in words, as seen from the
+  seat.
+- **Grid 1 m:** the size of the squares. Far from the spot the view zooms out,
+  and the squares are 5 or 10 m.
+
+The same view is on the wizard's step, on the **Tractor Roll Zero** card below
+and, for an implement, on
+[its own card](/implements/implement-gps/#zero-the-roll-without-level-ground).
+
+**Why so close:** the ground's roll only cancels when the rear wheels stand on
+the same ground, swapped. With 1.8 m between the rear wheels, 1 cm more height
+under one of them puts 0.16° in the zero.
+
 ## From Roll Correction or Vehicle › Roll
 
 The same zero by turning round also opens outside the steer wizard, on a
@@ -77,8 +117,8 @@ The same zero by turning round also opens outside the steer wizard, on a
 
 _In the app, with a test sender playing the tractor's receiver._
 
-- The card has the same checks, turn bar and rear axle spot as the wizard's
-  step, and the same steps and limits. It has no dark screen behind it, so the
+- The card has the same checks, turn bar, rear axle spot and top view as the
+  wizard's step, and the same steps and limits. It has no dark screen behind it, so the
   map stays in sight while the tractor is turned round.
 - A zero found on the card is **saved with the vehicle profile at once**; a
   message says if it could not be. The wizard's is still saved when the wizard

@@ -74,8 +74,8 @@ background: the map shows while the implement is turned round.
    10 s.
 2. Turn round on the same spot. The card shows how far it is turned, on a bar
    from 20° left to 20° right of turned round, green within 5°, and how far the
-   implement is from its first spot, green within 50 cm across and 5 m along.
-   No marks on the ground are needed.
+   implement is from its first spot, green within 15 cm across and 5 m along.
+   No marks on the ground are needed: a top view shows the first spot. (_Next beta._)<!-- next-beta #736 -->
 3. With all of it green, stand still and press **Turned round: measure the
    second way**: 10 s more.
 
@@ -88,10 +88,25 @@ and the IMU shows the implement did not turn.
 The zero is put in **Zero roll** and saved, and a message says it with how
 much the ground tilts there.
 
-![The Implement Roll Zero card twice. Left, before it starts: Not started, three green checks (RTK fixed, The antennas' heading ($PAOGI, a dual receiver), Standing still), the Zero by turning round button, the steps and Roll zero in use 0.00°. Right, after the first way with the implement turned round: Turned 177.7° in green, a bar from 20° left to 20° right with the green part 5° either side of 180° and the pin just left of the middle, Pointing 2.3° left of turned round (5° at most), From the first spot 9 cm across (50 at most) and 0.8 m along (5 at most), the buttons Turned round: measure the second way and Cancel, and First way: roll 1.60° as sent](./img/implement-roll-zero-card.png)
+![The Implement Roll Zero card twice. Left, before it starts: Not started, three green checks (RTK fixed, The antennas' heading ($PAOGI, a dual receiver), Standing still), the Zero by turning round button, the steps and Roll zero in use 0.00°. Right, after the first way with the implement turned round: Turned 177.6° in green, a bar from 20° left to 20° right with the green part 5° either side of 180° and the pin just left of the middle, Pointing 2.4° left of turned round (5° at most), From the first spot 9 cm across (15 at most) and 0.8 m along (5 at most), the top view with a green dot for the implement, a ring for the first spot just behind it and a long narrow green zone, Grid 5 m, The first spot: 80 cm behind, 12 cm left, the buttons Turned round: measure the second way and Cancel, and First way: roll 1.60° as sent](./img/implement-roll-zero-card.png)
 
 _In the app, with a test sender playing the implement's board: ready to start,
-then turned round 2.3° past and 12 cm from the first spot._
+then turned round, pointing 2.4° left, 9 cm to the side and 80 cm along from the
+first spot._
+
+The top view is the implement's own: up is where it points now. The **dot** is
+the implement, red off the spot and green on it, the **ring** is the first
+spot, and the **green zone** is the room it has, long and narrow. The line
+under it says the same in words. The
+[tractor's roll zero](/steering/roll-zero/#the-spot-in-a-top-view) has the same
+view, with the wheels drawn.
+
+:::note[Next beta]
+<!-- next-beta #736 -->
+
+Not in the beta of 22 December 2026: it comes with the next one. That beta has
+no top view, and takes the second way within 50 cm across and 5 m along.
+:::
 
 - A way is refused, with a message saying why, when the implement's GPS is not
   RTK fixed or sends no roll, has no dual heading, moves or turns, goes silent
