@@ -16,7 +16,8 @@ chooses the receiver, the IMU and the motor; the real page has no such bar.
 :::tip[The ? button]
 On the Status, IMU, Machine, CAN and Firmware tabs, a **?** in a green ring
 opens the card's long note. Tap it again to close it. Settings and GPS have
-their short texts always in view.
+their short texts always in view. The **Guide** button in the top bar, beside
+the moon, opens this page at the section of the tab in view.
 :::
 
 ## What it finds by itself
