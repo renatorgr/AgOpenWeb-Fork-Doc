@@ -15,7 +15,7 @@ switches the simulator, and never changes a steering setting.
 
 ## Doing a test
 
-![The Hand Tests window over the map, showing step 1 of 3 of an example test: what to do, what should happen, and the As Expected, Not as Expected, Back, Note and Stop Test buttons](./img/hand-tests-screen.jpg)
+![The Hand Tests window over the map, showing step 1 of 3 of an example test: what to do, what should happen, what the app saw so far (AutoSteer on), and the As Expected, Not as Expected, Back, Note and Stop Test buttons](./img/hand-tests-screen.jpg)
 
 1. **File / Application Menu › Simulator › Hand Tests** opens the window, at the
    top right of the map.
@@ -43,8 +43,8 @@ _An example pack, made for these pages._
 - **Done today** is one line to copy into a chat, such as
   `Hand tests 30 Nov: 73 ✅, 60 ❌`.
 - While a test runs, what the app tells you (messages, alarms, AutoSteer on
-  and off) is noted with it, so a result says what the app did as well as what
-  you saw.
+  and off) is noted with it and shown under **Seen by the app**, so a result
+  says what the app did as well as what you saw.
 
 ## See the map through the window
 
