@@ -42,8 +42,8 @@ the wheel angle. No sensor arm to bend, no zero to set.
 
 - **On the wheel**: a small
   [board in a box](https://github.com/renatorgr/Boards/tree/main/WheelImu_Board)
-  with its own IMU chip, or a TM171 wired to it, on the CAN bus. It lies flat;
-  upside down is fine.
+  with its own IMU chip, or a TM171 or a BNO085 wired to it, on the CAN bus. It
+  lies flat; upside down is fine.
 - **On the tractor**: a TM171, BNO085 or LSM6DSK320X, as for the heading.
 
 ### Compare it with the WAS
