@@ -104,11 +104,27 @@ Only to look at.
 
 ## CAN
 
-![The CAN tab with a pretend Claas: CAN bus traffic, 120 frames a second, a Keya motor heard; Steer-ready tractors, Heard: Claas steering controller; and the CAN monitor's table with each identifier, its name, rate and last bytes](./img/fw-tab-can.png)
+![The CAN tab with a pretend Claas: CAN bus traffic, 120 frames a second, a Keya motor heard; Steer-ready tractors, Heard: Claas steering controller; Record the bus, with a box for the tractor and a Record button; and the CAN monitor's table with each identifier, its name, rate and last bytes](./img/fw-tab-can.png)
 
 Listens to the CAN bus: a Keya motor, a wheel IMU node, and the steering
 controller of a tractor sold ready for autosteer. Such a tractor is only named:
 the firmware does not steer it yet.
+
+**Record the bus** saves everything the module hears on the bus in one file:
+the file it takes to add a tractor the firmware does not steer yet.
+
+1. Write the tractor in the box: make, model, year and what steers it now.
+2. Press **Record**. The page says what to do, in 6 timed steps (100 s in
+   all): wheels straight, full left, full right, back to straight, the
+   tractor's own autosteer button 3 times, and, if another guidance system is
+   on the tractor, a slow drive with it engaged.
+3. **Next step** goes on before the time is up. **Stop and save** ends it.
+
+The file is a CSV that opens in SavvyCAN; from its version 243 on, the steps
+show there as markers and the tractor's description in the notes. The module
+only listens: it sends nothing on the bus. Keep people away from the wheels.
+
+![Record the bus while recording: the tractor's description greyed out, "Turn the steering wheel slowly to full left and hold it there.", the Next step and Stop and save buttons, and "step 2 of 6, 14 s left, 1354 frames of 4 identifiers"](./img/fw-can-record.png)
 
 ## Firmware
 
