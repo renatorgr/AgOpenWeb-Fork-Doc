@@ -2,7 +2,7 @@
 title: Seed drill module
 description: Seeder_ESP32 runs a 19-section no-till seed drill, one linear actuator per section, over the tractor's network cable, on the Relay24_ESP32 board or a KC868-A32.
 sidebar:
-  order: 4
+  order: 6
 ---
 
 **Seeder_ESP32** runs the sections of a no-till seed drill, one 12 V linear

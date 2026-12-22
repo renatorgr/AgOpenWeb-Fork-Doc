@@ -13,7 +13,8 @@ additions. Full details:
 ## What it adds
 
 - **A web page on the module** (`http://192.168.5.126/` or
-  `http://aio.local/`): status, messages, settings, GPS, IMU and firmware.
+  `http://aio.local/`): status, messages, settings, GPS, IMU, CAN and
+  firmware. [The page, tab by tab, with pictures](/modules/steer-module-page/).
 - **Firmware updates from the page**: a `.hex` file, or straight from GitHub.
   The running firmware stays if anything fails.
 - **The GPS receiver set up by itself**: it finds the baud rate, identifies the
@@ -24,9 +25,8 @@ additions. Full details:
 - **TM171, BNO085 or LSM6DSK320X IMU**, found at start-up, with the TM171's
   calibration and settings on the page. The LSM6DSK320X (since 18 December 2026) is a small board in the AiO v4.5 Micro's BNO085 slot, read on I2C like
   a BNO085; not tried with a real chip yet.
-- **A second wheel angle from an IMU on the wheel**, for testing only: shown
-  on the page beside the WAS, never used to steer
-  ([below](#wheel-imu-test)).
+- **The wheel angle from an IMU on the wheel, or from a Keya**, for a tractor
+  without a WAS ([more](/modules/wheel-angle/)).
 - **Safety**: a WAS voltage check (a broken wire blocks AutoSteer), outputs off
   at once on a crash, and the reason AutoSteer went off sent to the app's
   screen.
@@ -50,10 +50,10 @@ implement's own GPS:
    **Settings** tab.
 2. In **Module role**, choose **Implement**.
 3. Press **Save** at the bottom of the tab, and **OK** to the question.
-4. The card now says **Implement saved: it takes effect when the module
-   restarts.** Press **Restart now**, and **OK**.
+4. The card **This module** now says **Implement saved: it takes effect when
+   the module restarts.** Press **Restart now**, and **OK**.
 
-![The Module role card on the Settings tab: This module is on Implement, and under it Implement saved: it takes effect when the module restarts, with a Restart now button](./img/fw-role-saved.png)
+![The card This module on the Settings tab: Module role Implement, and under it Implement saved: it takes effect when the module restarts, with a Restart now button](./img/fw-role-saved.png)
 
 ![The two questions, side by side. Left, after Save: Make this module an implement's GPS? After the restart it never steers, and its positions go to UDP 9990 (Network IO > Implement GPS in renatorgr/AgOpenWeb), never to the program as the tractor's GPS. Never on the tractor's own module. Right, after Restart now: Restart the Teensy now? GPS stops for a few seconds. Each with Cancel and OK](./img/fw-role-ok.png)
 
@@ -182,60 +182,10 @@ light theme._
   the AgOpenGPS settings into it by itself (10 Hz). The card and the `.bat`
   file have said so since that day.
 
-## Wheel IMU (test)
+## The wheel angle without a WAS
 
-A second wheel angle, from an IMU fitted on the steered wheel's knuckle, beside
-the WAS. **Test only**: the module shows it on its page and keeps the last 5
-minutes, but never steers with it. If the tests show it right (within about
-0.5° driving straight and 1° in turns), a later version may steer with it, or
-use it to check the WAS.
-
-- **The node**: a small board in a box on the knuckle, with an ESP32-C3 and
-  its own IMU (an ST LSM6DSK320X), on the CAN bus with the Keya (CAN3,
-  250 kbit/s, AmpSeal pins 16 CAN H and 17 CAN L). A TM171 wired to the board
-  is used in place of its chip when it sends at power-up. The board is drawn
-  but not yet made:
-  [WheelImu_Board](https://github.com/renatorgr/Boards/tree/main/WheelImu_Board),
-  and its program
-  [WheelImu_Node](https://github.com/renatorgr/Boards/tree/main/Firmware/WheelImu_Node).
-  There is nothing to set: the module finds the node by its first frame and
-  says so in its messages.
-- **How the angle is found**: the wheel's IMU turns with the tractor and with
-  the wheels, the tractor's own IMU (TM171, BNO085 or LSM6DSK320X) only with the tractor.
-  The difference is the wheel angle.
-- **What it learns after every start**, from the GPS while you drive: which
-  way the node turns (in the first turn), the zero (driving straight above
-  2 km/h, from the tractor's turn rate, its speed and the wheelbase the app
-  sends), each side's scale (in gentle curves of 4° to 15°: U-turns are too
-  sharp) and the drift after each U-turn.
-- It needs the tractor's IMU and its direction, which the IMU card learns in
-  the first turn (or set it on the **Settings** tab). Set the tractor's TM171
-  to 100 Hz on the **IMU** tab for the best result.
-- A frame lost for 0.2 s, the node's IMU silent or a jump in its angle: the
-  wheels may have turned meanwhile, so the zero is learned again before the
-  angle counts.
-
-The card **Wheel IMU (test)** on the **Status** tab shows only when a node is
-heard:
-
-![The card Wheel IMU (test): the angle -0.9° in large figures, then WAS now -1.1°, Difference 0.1°, State ready (test only) in green, Angle from the GPS -1.1°, Zero 1.36° learned 53 s, Scale left / right not learned yet, Drift per turn (left / right) not measured yet, Node (CAN) 100 frames/s with 2 missed, node v2, Its IMU the board's chip (LSM6DSK320X) at 100 Hz, the note Test only: this angle is never used to steer, and the button Save the last 5 minutes (CSV)](./img/fw-wheel-imu-card.png)
-
-_In the [module page simulator](https://renatorgr.github.io/Boards/teensy/)
-with **Wheel IMU (test)** ticked, about two minutes after the start, before the
-scale is learned._
-
-- **Its IMU**, the card's last line, says which IMU the node uses: the
-  board's chip (LSM6DSK320X) with its rate, or a TM171 with its rate and its
-  QoS out of 5.
-- If the node starts again with the other IMU, the module says so in its
-  messages and learns everything again, which way it turns too: the other IMU
-  may be fitted another way up, and its scale and drift are its own.
-
-- **Save the last 5 minutes (CSV)** downloads 10 rows a second: time, WAS,
-  IMU, angle from the GPS, the angle asked for, speed, zero and flags. Drive a
-  few passes and U-turns, save it and send it: that is the test.
-- A module in the implement role notes the node and does nothing with it.
-- In the Boards firmware since 18 December 2026.
+A Keya motor or an IMU on the wheel can take the WAS's place, or be compared
+with it: [Where the wheel angle comes from](/modules/wheel-angle/).
 
 ## The XIAO on the GPS2 port
 

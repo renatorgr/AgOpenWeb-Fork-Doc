@@ -2,7 +2,7 @@
 title: Sprayer module
 description: Sprayer_ESP32 runs the sprayer's section valves over Wi-Fi and measures boom pressure and flow; this fork shows them, with alarms, in a strip above the section buttons.
 sidebar:
-  order: 3
+  order: 5
 ---
 
 ## The module
