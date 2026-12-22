@@ -119,7 +119,7 @@ reports, as the steer module hears it. Only to look at.
 
 ## CAN
 
-![The CAN tab with a pretend Claas chosen in Settings: Tractor's own steering, Claas: steering, with the steering controller heard and ready, the wheel angle measured and commanded, the tractor's steer button and the commands sent; CAN bus traffic, 70 frames a second; the CAN monitor's table with each identifier, its name, rate and last bytes; and, folded at the end, Tractor not on the list?](./img/fw-tab-can.png)
+![The CAN tab with a pretend Claas chosen in Settings: Tractor's own steering, Claas: steering, with the steering controller heard and ready, the wheel angle measured and commanded, the tractor's steer button and the commands sent; CAN bus traffic, frames at 70 Hz; the CAN monitor's table with each identifier, its name, rate and last bytes; and, folded at the end, Tractor not on the list?](./img/fw-tab-can.png)
 
 Shows what the module hears on its CAN bus (250 kbit/s, AmpSeal 16 CAN H and
 17 CAN L), once it hears something or a tractor's own steering or the wheel

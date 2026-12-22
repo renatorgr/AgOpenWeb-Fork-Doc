@@ -62,7 +62,7 @@ Its title reads **Teensy · Implement** (**Teensy · Tractor** on the tractor's
 module), with an orange band along the top, and the Status tab opens with
 **Implement mode**:
 
-![The top of the page after the restart: an orange band along the top, then Teensy · Implement, v4.5_AiO_WEB, 192.168.5.130; under the tabs, the green note Implement mode: this module is a GPS on an implement. Its positions go to UDP 9990, 10 a second, where renatorgr/AgOpenWeb reads them (Network IO > Implement GPS), never as the tractor's GPS (9999); it answers no hello and never steers. WORK input closed to ground, sent as W1 at the end of each position](./img/fw-role-status.png)
+![The top of the page after the restart: an orange band along the top, then Teensy · Implement, v4.5_AiO_WEB, 192.168.5.130; under the tabs, the green note Implement mode: this module is a GPS on an implement. Its positions go to UDP 9990 at 10 Hz, where renatorgr/AgOpenWeb reads them (Network IO > Implement GPS), never as the tractor's GPS (9999); it answers no hello and never steers. WORK input closed to ground, sent as W1 at the end of each position](./img/fw-role-status.png)
 
 _In the [module page simulator](https://renatorgr.github.io/Boards/teensy/),
 with a dual F9P and a TM171, in its light theme._
