@@ -39,6 +39,21 @@ What it cannot know is set in the app, not here: the motor's driver and
 direction, the WAS's zero and counts per degree, the switch, the wheelbase
 and the antennas' position. AgOpenWeb's steer wizard goes through them.
 
+### Tabs and cards that wait
+
+A tab or a card shows once it has something to show or to set, and then it
+stays until the next start: a part that goes silent is a fault to look at,
+never hidden.
+
+| Tab or card                                                  | Shows                                                                                                                                                                                                                                |
+| ------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| **CAN** tab                                                  | with the first frame heard on the CAN bus, or with a tractor's own steering or the wheel IMU chosen in Settings. Never on an implement's GPS. While wiring: the **CAN tab** link in **Settings › Steering › Tractor's own steering** |
+| **IMU** tab                                                  | with a TM171, the only IMU with something to set there. Status shows any IMU                                                                                                                                                         |
+| **Machine** tab                                              | with a machine module heard on the network                                                                                                                                                                                           |
+| XIAO card (Status)                                           | from the XIAO's first hello. **Settings › GPS2 port** says what to check when a XIAO is fitted and nothing is found                                                                                                                  |
+| Dual-antenna heading (Status and Settings)                   | with two antennas                                                                                                                                                                                                                    |
+| The radio's rows, the Keya's **Angle from the GPS** (Status) | once the radio has received something; with a Keya                                                                                                                                                                                   |
+
 ## Status
 
 ![The Status tab in its light theme: cards for GNSS, Steering, Dual-antenna heading, IMU, Connections, RTCM corrections and the XIAO, each with its values, green where all is well](./img/fw-tab-status.png)
@@ -61,9 +76,9 @@ kept.
 | Card                 | What it is for                                                                                                                                                                                                                                                                                                                                                                                                              |
 | -------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Operating mode       | Which program the module talks to. **Automatic** finds it from its hello. **Simulator** is only for tests: no GPS goes to the program.                                                                                                                                                                                                                                                                                      |
-| Dual-antenna heading | Take a float heading or only a fixed one, and how long a position waits for its heading.                                                                                                                                                                                                                                                                                                                                    |
+| Dual-antenna heading | Only with two antennas. Take a float heading or only a fixed one, and how long a position waits for its heading.                                                                                                                                                                                                                                                                                                            |
 | IMU                  | An IMU turned 90° on the board, and the way it turns. **Automatic** learns it in the first turns.                                                                                                                                                                                                                                                                                                                           |
-| GPS2 port            | What was found there: a XIAO or a second F9P.                                                                                                                                                                                                                                                                                                                                                                               |
+| GPS2 port            | What was found there: a XIAO or a second F9P, and what to check when a XIAO is fitted and nothing is found.                                                                                                                                                                                                                                                                                                                 |
 | Autosteer safety     | **Check the WAS sensor**: a voltage outside 0.2–4.8 V switches AutoSteer off; the wheel always steers by hand. Off only on a bench without a WAS. **Watchdog**: restarts the module if its program stops for 2 s, with the steering output off.                                                                                                                                                                             |
 | Steering             | Where the [wheel angle comes from](/modules/wheel-angle/); **Tractor's own steering**, for a [tractor sold ready for autosteer](/modules/wheel-angle/#a-tractor-sold-ready-for-autosteer) (none by default); the speeds AutoSteer works between; a **soft start**; the **kickout delay**, so a short peak of pressure or current does not stop AutoSteer; and the **steering loop**, 40 Hz or, once it steers well, 100 Hz. |
 | Module role          | On the tractor, or on an [implement](/modules/steer-module/#implement-role-a-gps-on-an-implement).                                                                                                                                                                                                                                                                                                                          |
@@ -92,22 +107,23 @@ choices.
 
 ![The IMU tab with a TM171: its type and status, the calibration card with quality 4 of 5, Calibrate gyro and New install calibration, and its setup](./img/fw-tab-imu.png)
 
-The TM171's calibration and settings. Park the tractor and switch AutoSteer
+Only with a TM171: its calibration and settings. Park the tractor and switch AutoSteer
 off first: the buttons are greyed out otherwise.
 
 ## Machine
 
 ![The Machine tab: the module at 192.168.5.123 sending, and its 19 sections as green squares, all open](./img/fw-tab-machine.png)
 
-What the sprayer or seed drill module reports, as the steer module hears it.
-Only to look at.
+Once a machine module is heard: what the sprayer or seed drill module
+reports, as the steer module hears it. Only to look at.
 
 ## CAN
 
 ![The CAN tab with a pretend Claas chosen in Settings: Tractor's own steering, Claas: steering, with the steering controller heard and ready, the wheel angle measured and commanded, the tractor's steer button and the commands sent; CAN bus traffic, 70 frames a second; the CAN monitor's table with each identifier, its name, rate and last bytes; and, folded at the end, Tractor not on the list?](./img/fw-tab-can.png)
 
 Shows what the module hears on its CAN bus (250 kbit/s, AmpSeal 16 CAN H and
-17 CAN L). The module sends only to a Keya, or to the tractor whose brand is
+17 CAN L), once it hears something or a tractor's own steering or the wheel
+IMU is chosen in Settings. The module sends only to a Keya, or to the tractor whose brand is
 chosen in Settings.
 
 - **Tractor's own steering**: with no brand chosen, it names the steering

@@ -110,20 +110,44 @@ tractor measures the wheel angle itself. The messages are those of the
 AgOpenGPS CANBUS firmware, for the brands the AiO v4.5 can steer with its one
 CAN port:
 
-| Brand                                | Engaged by                                                                                                             |
-| ------------------------------------ | ---------------------------------------------------------------------------------------------------------------------- |
-| Claas                                | the tractor's button, or the app's screen                                                                              |
-| Valtra / Massey Ferguson / McCormick | the tractor's button, or the screen                                                                                    |
-| Case IH / New Holland                | the tractor's button, or the screen                                                                                    |
-| Fendt (SCR, S4, Gen6), Fendt One     | the screen only: its button is on another CAN bus. That firmware says these need Fendt's unlock for steering by others |
-| JCB, Lindner                         | the tractor's button, or the screen                                                                                    |
-| Cat MT, late and early               | the tractor's button, or the screen                                                                                    |
+| Brand                                | Engaged by                                                    |
+| ------------------------------------ | ------------------------------------------------------------- |
+| Claas                                | the tractor's button, or the app's screen                     |
+| Valtra / Massey Ferguson / McCormick | the tractor's button, or the screen                           |
+| Case IH / New Holland                | the tractor's button, or the screen                           |
+| Fendt (SCR, S4, Gen6), Fendt One     | the screen only: its button is on another CAN bus (the K-Bus) |
+| JCB, Lindner                         | the tractor's button, or the screen                           |
+| Cat MT, late and early               | the tractor's button, or the screen                           |
 
 **Off by default**: with no brand chosen nothing is sent on that bus.
 
+### Before buying or wiring anything: the unlock and the plug
+
+Newer tractors let another make's guidance steer them only after their
+maker's unlock, and each model has its own plug. Ask the dealer about the
+tractor's exact model and year. What is published:
+
+| Tractor                                                                                           | Unlock                                                                                                                                            | Steering CAN bus (V-Bus)                                                                                                                 |
+| ------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------- |
+| Fendt (SCR, S4, Gen6, One)                                                                        | Fendt's part ACP0595080, steering by others (1)                                                                                                   | not known here                                                                                                                           |
+| Claas Arion / Axion, MR models (Axion A44, A50, A51, A60, A61, A64; Arion A74 to A77, A94 to A97) | parameter 64007 of its steering controller (a Danfoss PVED-CL) changed from 27 to 30, saved, its power off and on; only tried on an Axion A60 (1) | not known here                                                                                                                           |
+| Claas, before those (Arion A34 to A37, Axion A23, A40, A41)                                       | not known here                                                                                                                                    | at the ATP module, and the steer rocker switch has to power the controller (1)                                                           |
+| Case IH                                                                                           | not known here                                                                                                                                    | diagnostic plug behind the seat: pin H CAN H, pin J CAN L; or the guidance controller's 40-pin plug X-716: pin 3 CAN H, pin 13 CAN L (2) |
+| The other brands                                                                                  | not known here                                                                                                                                    | not known here                                                                                                                           |
+
+(1) The notes in the AgOpenGPS CANBUS firmware. For the Claas parameter they
+warn: it changes the tractor's own safety checks, the driver has to keep the
+steering switched off when it is not in use, and the variable-ratio steering
+most likely stops working. The module's firmware does not change it.
+(2) [MechanicTony/AOG_CAN_Teensy4.1](https://github.com/MechanicTony/AOG_CAN_Teensy4.1).
+
+**None of it has been checked on a tractor with this board: measure the pins
+before connecting.** The CAN tab says so too while the brand chosen is not
+heard or not ready.
+
 ### Set it up
 
-1. Wire the tractor's steering CAN bus to the AiO: AmpSeal 16 CAN H, 17 CAN L,
+1. Wire the tractor's steering CAN bus (the V-Bus above) to the AiO: AmpSeal 16 CAN H, 17 CAN L,
    and ground. The board needs its CAN chip (U17, with D5). Never a bus of
    another speed than 250 kbit/s. Take any other guidance system off that bus.
 2. Turn the ignition and the tractor's own autosteer switch on. The module
@@ -145,16 +169,16 @@ None or Switch, the tractor's button only turns AutoSteer off.
 
 AutoSteer goes off, and the app's screen and the CAN tab say why:
 
-| On the screen, after **Autosteer off:**     | What to look at                                                                     |
-| ------------------------------------------- | ----------------------------------------------------------------------------------- |
-| tractor's steering not heard on the CAN bus | nothing from it for 1 s: the ignition, CAN H and L not swapped, the plug, the brand |
-| another brand's steering is on the CAN bus  | the brand chosen; the CAN tab names the one heard                                   |
-| tractor's steering not ready: switched on?  | the tractor's own autosteer switch, its seat and road-mode locks                    |
-| the tractor switched its steering off       | the same, while it steered: the driver turned the wheel, or a fault of the tractor  |
-| the tractor's steer button                  | pressed                                                                             |
-| the tractor's wheels did not follow         | 5° or more from the command for 3 s: the tractor's steering valve, oil, its fuse    |
-| another guidance system steers on the bus   | another display or steer module still connected                                     |
-| a Keya answered: it steers, not the tractor | set the brand to none, or take the Keya off the bus                                 |
+| On the screen, after **Autosteer off:**     | What to look at                                                                                                       |
+| ------------------------------------------- | --------------------------------------------------------------------------------------------------------------------- |
+| tractor's steering not heard on the CAN bus | nothing from it for 1 s: the ignition, CAN H and L not swapped, the plug, the brand, the maker's unlock (table above) |
+| another brand's steering is on the CAN bus  | the brand chosen; the CAN tab names the one heard                                                                     |
+| tractor's steering not ready: switched on?  | the tractor's own autosteer switch, its seat and road-mode locks, the maker's unlock                                  |
+| the tractor switched its steering off       | the same, while it steered: the driver turned the wheel, or a fault of the tractor                                    |
+| the tractor's steer button                  | pressed                                                                                                               |
+| the tractor's wheels did not follow         | 5° or more from the command for 3 s: the tractor's steering valve, oil, its fuse                                      |
+| another guidance system steers on the bus   | another display or steer module still connected                                                                       |
+| a Keya answered: it steers, not the tractor | set the brand to none, or take the Keya off the bus                                                                   |
 
 Try it without a tractor: the
 [simulator](https://renatorgr.github.io/Boards/teensy/) has **the tractor's
