@@ -14,8 +14,9 @@ a pretend module behind it. The pictures here come from it. Its bar at the top
 chooses the receiver, the IMU and the motor; the real page has no such bar.
 
 :::tip[The ? button]
-A **?** in a green ring opens the explanation of what is beside it. Tap it
-again to close it.
+On the Status, IMU, Machine, CAN and Firmware tabs, a **?** in a green ring
+opens the card's long note. Tap it again to close it. Settings and GPS have
+their short texts always in view.
 :::
 
 ## What it finds by itself
@@ -54,20 +55,21 @@ kept.
 
 ## Settings
 
-![The Settings tab: the Steering card with Wheel angle from, Check the WAS sensor, Minimum and Maximum speed, Soft start, Kickout delay and Steering loop; This module with Module role, Board LEDs and Watchdog; a closed line Found by itself: AgOpenWeb, UM982, TM171, XIAO; Save and Restore defaults; and the notes about this installation](./img/fw-tab-settings.png)
+![The Settings tab: the cards Operating mode, Dual-antenna heading, IMU, GPS2 port, Autosteer safety, Steering, Module role and Board LEDs, each choice with a short text under its name; Save and Restore defaults; and the notes about this installation](./img/fw-tab-settings.png)
 
-- **Steering**: where the [wheel angle comes from](/modules/wheel-angle/), the
-  WAS check, the speed limits, a soft start, the kickout delay, and the
-  steering loop (40 or 100 Hz).
-- **This module**: on the tractor or on an
-  [implement](/modules/steer-module/#implement-role-a-gps-on-an-implement),
-  what the three LEDs mean, and the watchdog.
-- **Found by itself**: one line with what the module found. Open it only to
-  correct something it got wrong.
-- **Notes about this installation**: your own words, kept in the module
-  through firmware updates.
+| Card                 | What it is for                                                                                                                                                                                                                                                            |
+| -------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Operating mode       | Which program the module talks to. **Automatic** finds it from its hello. **Simulator** is only for tests: no GPS goes to the program.                                                                                                                                    |
+| Dual-antenna heading | Take a float heading or only a fixed one, and how long a position waits for its heading.                                                                                                                                                                                  |
+| IMU                  | An IMU turned 90° on the board, and the way it turns. **Automatic** learns it in the first turns.                                                                                                                                                                         |
+| GPS2 port            | What was found there: a XIAO or a second F9P.                                                                                                                                                                                                                             |
+| Autosteer safety     | **Check the WAS sensor**: a voltage outside 0.2–4.8 V switches AutoSteer off; the wheel always steers by hand. Off only on a bench without a WAS. **Watchdog**: restarts the module if its program stops for 2 s, with the steering output off.                           |
+| Steering             | Where the [wheel angle comes from](/modules/wheel-angle/); the speeds AutoSteer works between; a **soft start**; the **kickout delay**, so a short peak of pressure or current does not stop AutoSteer; and the **steering loop**, 40 Hz or, once it steers well, 100 Hz. |
+| Module role          | On the tractor, or on an [implement](/modules/steer-module/#implement-role-a-gps-on-an-implement).                                                                                                                                                                        |
+| Board LEDs           | What the three LEDs mean: as the AiO 26, or as the AiO v4.                                                                                                                                                                                                                |
 
-![The same tab with two things open: the explanation of Wheel angle from, under its green question mark, and Found by itself, with the operating mode, the dual-antenna heading, the IMU and the GPS2 port](./img/fw-settings-open.png)
+**Notes about this installation**, at the bottom, are your own words, kept in
+the module through firmware updates.
 
 **Save** applies everything at once, without a restart (the module role and
 the watchdog wait for one). **Restore defaults** goes back to the factory

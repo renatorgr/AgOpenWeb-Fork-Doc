@@ -81,14 +81,14 @@ fails, and the card and the app's screen say why:
 
 ![The card Wheel IMU with no IMU on the tractor: a cross at tractor's own IMU, and State: the wheel IMU needs the tractor's own IMU: none found](./img/fw-wheel-imu-fault.png)
 
-| On the screen                                   | What to look at                                           |
-| ----------------------------------------------- | --------------------------------------------------------- |
-| wheel IMU not on the CAN bus                    | its power, CAN H and L not swapped                        |
-| does not see the turns: fit it lying flat       | the box stands on its side                                |
-| does not turn with the wheels: on the knuckle?  | the box is on the axle or the frame                       |
-| the wheel IMU and the tractor's IMU are swapped | each one in the other's place                             |
-| wrong yaw direction set                         | **Settings › Found by itself › Yaw direction**: automatic |
-| antennas swapped?                               | the two antenna cables                                    |
+| On the screen                                   | What to look at                               |
+| ----------------------------------------------- | --------------------------------------------- |
+| wheel IMU not on the CAN bus                    | its power, CAN H and L not swapped            |
+| does not see the turns: fit it lying flat       | the box stands on its side                    |
+| does not turn with the wheels: on the knuckle?  | the box is on the axle or the frame           |
+| the wheel IMU and the tractor's IMU are swapped | each one in the other's place                 |
+| wrong yaw direction set                         | **Settings › IMU › Yaw direction**: automatic |
+| antennas swapped?                               | the two antenna cables                        |
 
 Try it without a board: the
 [simulator](https://renatorgr.github.io/Boards/teensy/) has **Wheel IMU:
