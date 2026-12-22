@@ -50,10 +50,10 @@ implement's own GPS:
    **Settings** tab.
 2. In **Module role**, choose **Implement**.
 3. Press **Save** at the bottom of the tab, and **OK** to the question.
-4. The card **This module** now says **Implement saved: it takes effect when
+4. The card now says **Implement saved: it takes effect when
    the module restarts.** Press **Restart now**, and **OK**.
 
-![The card This module on the Settings tab: Module role Implement, and under it Implement saved: it takes effect when the module restarts, with a Restart now button](./img/fw-role-saved.png)
+![The Module role card on the Settings tab: This module is on Implement, and under it Implement saved: it takes effect when the module restarts, with a Restart now button](./img/fw-role-saved.png)
 
 ![The two questions, side by side. Left, after Save: Make this module an implement's GPS? After the restart it never steers, and its positions go to UDP 9990 (Network IO > Implement GPS in renatorgr/AgOpenWeb), never to the program as the tractor's GPS. Never on the tractor's own module. Right, after Restart now: Restart the Teensy now? GPS stops for a few seconds. Each with Cancel and OK](./img/fw-role-ok.png)
 
