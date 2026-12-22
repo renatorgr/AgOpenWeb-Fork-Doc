@@ -1,18 +1,19 @@
 ---
 title: Where the wheel angle comes from
-description: The steer module can take the wheel angle from a WAS, from a Keya motor without a WAS, or from an IMU on the wheel; what each one needs and how to change it.
+description: The steer module can take the wheel angle from a WAS, from a Keya motor without a WAS, from an IMU on the wheel, or from a tractor sold ready for autosteer; what each one needs and how to change it.
 sidebar:
   order: 4
 ---
 
 AutoSteer has to know where the front wheels point. The steer module can take
-that angle from three places:
+that angle from four places:
 
-|                        | What it needs                                           | After every start                      |
-| ---------------------- | ------------------------------------------------------- | -------------------------------------- |
-| **WAS** (as always)    | a wheel angle sensor on the axle                        | nothing: it knows at once              |
-| **Keya motor, no WAS** | a Keya, and the app's A/D converter on **Differential** | 5 m straight, or a button              |
-| **Wheel IMU**          | an IMU on the knuckle and one on the tractor            | a turn of about 90°, then 5 m straight |
+|                            | What it needs                                                 | After every start                      |
+| -------------------------- | ------------------------------------------------------------- | -------------------------------------- |
+| **WAS** (as always)        | a wheel angle sensor on the axle                              | nothing: it knows at once              |
+| **Keya motor, no WAS**     | a Keya, and the app's A/D converter on **Differential**       | 5 m straight, or a button              |
+| **Wheel IMU**              | an IMU on the knuckle and one on the tractor                  | a turn of about 90°, then 5 m straight |
+| **Tractor's own steering** | a tractor sold ready for autosteer, its brand in **Settings** | nothing: the tractor sends its angle   |
 
 Until the angle is known AutoSteer stays off, and the app's screen says what
 is missing. The steering wheel works as usual.
@@ -94,3 +95,70 @@ Try it without a board: the
 [simulator](https://renatorgr.github.io/Boards/teensy/) has **Wheel IMU:
 steers instead of the WAS** in its bar. All the details are in the
 [firmware's README](https://github.com/renatorgr/Boards/blob/main/Firmware/v4.5_AiO_WEB/README.md#wheel-imu).
+
+## A tractor sold ready for autosteer
+
+:::caution[New: not tried on a tractor yet]
+The module can steer such a tractor through its CAN bus, but it has not been
+tried on a real tractor yet. Try it standing first, with nobody near the
+wheels, then slowly in an open field, a hand near the wheel.
+:::
+
+A tractor sold ready for autosteer has its own steering controller on its CAN
+bus. The module steers it through that bus: no WAS, no valve, no Keya. The
+tractor measures the wheel angle itself. The messages are those of the
+AgOpenGPS CANBUS firmware, for the brands the AiO v4.5 can steer with its one
+CAN port:
+
+| Brand                                | Engaged by                                                                                                             |
+| ------------------------------------ | ---------------------------------------------------------------------------------------------------------------------- |
+| Claas                                | the tractor's button, or the app's screen                                                                              |
+| Valtra / Massey Ferguson / McCormick | the tractor's button, or the screen                                                                                    |
+| Case IH / New Holland                | the tractor's button, or the screen                                                                                    |
+| Fendt (SCR, S4, Gen6), Fendt One     | the screen only: its button is on another CAN bus. That firmware says these need Fendt's unlock for steering by others |
+| JCB, Lindner                         | the tractor's button, or the screen                                                                                    |
+| Cat MT, late and early               | the tractor's button, or the screen                                                                                    |
+
+**Off by default**: with no brand chosen nothing is sent on that bus.
+
+### Set it up
+
+1. Wire the tractor's steering CAN bus to the AiO: AmpSeal 16 CAN H, 17 CAN L,
+   and ground. The board needs its CAN chip (U17, with D5). Never a bus of
+   another speed than 250 kbit/s. Take any other guidance system off that bus.
+2. Turn the ignition and the tractor's own autosteer switch on. The module
+   page's [CAN tab](/modules/steer-module-page/#can) names the brand it hears.
+3. **Settings › Steering › Tractor's own steering**: choose the brand, then
+   **Save**. It is taken at once and kept through restarts; it is refused while
+   AutoSteer is on. The CAN tab then says _ready_, and its angle follows the
+   wheels.
+4. In the app: Steer Switch on **Button**, Proportional Gain 15, Max Limit 254,
+   Min To Move 5 (that firmware's own advice), and **Zero WAS** with the wheels
+   straight. Set the Counts per Degree until the angle on the screen is the
+   wheels' own, as with a WAS.
+
+The app's motor settings and Invert WAS are not used. With a Keya on the bus
+the Keya steers, and nothing is sent to the tractor. With the Steer Switch on
+None or Switch, the tractor's button only turns AutoSteer off.
+
+### When it stops
+
+AutoSteer goes off, and the app's screen and the CAN tab say why:
+
+| On the screen, after **Autosteer off:**     | What to look at                                                                     |
+| ------------------------------------------- | ----------------------------------------------------------------------------------- |
+| tractor's steering not heard on the CAN bus | nothing from it for 1 s: the ignition, CAN H and L not swapped, the plug, the brand |
+| another brand's steering is on the CAN bus  | the brand chosen; the CAN tab names the one heard                                   |
+| tractor's steering not ready: switched on?  | the tractor's own autosteer switch, its seat and road-mode locks                    |
+| the tractor switched its steering off       | the same, while it steered: the driver turned the wheel, or a fault of the tractor  |
+| the tractor's steer button                  | pressed                                                                             |
+| the tractor's wheels did not follow         | 5° or more from the command for 3 s: the tractor's steering valve, oil, its fuse    |
+| another guidance system steers on the bus   | another display or steer module still connected                                     |
+| a Keya answered: it steers, not the tractor | set the brand to none, or take the Keya off the bus                                 |
+
+Try it without a tractor: the
+[simulator](https://renatorgr.github.io/Boards/teensy/) has **the tractor's
+own (CAN bus)** under Steering in its bar. All the details are in the
+[firmware's README](https://github.com/renatorgr/Boards/blob/main/Firmware/v4.5_AiO_WEB/README.md#a-tractors-own-steering).
+A tractor that is not in the list: record its bus on the
+[CAN tab](/modules/steer-module-page/#record-its-can-bus).

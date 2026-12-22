@@ -58,16 +58,16 @@ kept.
 
 ![The Settings tab: the cards Operating mode, Dual-antenna heading, IMU, GPS2 port, Autosteer safety, Steering, Module role and Board LEDs, each choice with a short text under its name; Save and Restore defaults; and the notes about this installation](./img/fw-tab-settings.png)
 
-| Card                 | What it is for                                                                                                                                                                                                                                                            |
-| -------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Operating mode       | Which program the module talks to. **Automatic** finds it from its hello. **Simulator** is only for tests: no GPS goes to the program.                                                                                                                                    |
-| Dual-antenna heading | Take a float heading or only a fixed one, and how long a position waits for its heading.                                                                                                                                                                                  |
-| IMU                  | An IMU turned 90° on the board, and the way it turns. **Automatic** learns it in the first turns.                                                                                                                                                                         |
-| GPS2 port            | What was found there: a XIAO or a second F9P.                                                                                                                                                                                                                             |
-| Autosteer safety     | **Check the WAS sensor**: a voltage outside 0.2–4.8 V switches AutoSteer off; the wheel always steers by hand. Off only on a bench without a WAS. **Watchdog**: restarts the module if its program stops for 2 s, with the steering output off.                           |
-| Steering             | Where the [wheel angle comes from](/modules/wheel-angle/); the speeds AutoSteer works between; a **soft start**; the **kickout delay**, so a short peak of pressure or current does not stop AutoSteer; and the **steering loop**, 40 Hz or, once it steers well, 100 Hz. |
-| Module role          | On the tractor, or on an [implement](/modules/steer-module/#implement-role-a-gps-on-an-implement).                                                                                                                                                                        |
-| Board LEDs           | What the three LEDs mean: as the AiO 26, or as the AiO v4.                                                                                                                                                                                                                |
+| Card                 | What it is for                                                                                                                                                                                                                                                                                                                                                                                                              |
+| -------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Operating mode       | Which program the module talks to. **Automatic** finds it from its hello. **Simulator** is only for tests: no GPS goes to the program.                                                                                                                                                                                                                                                                                      |
+| Dual-antenna heading | Take a float heading or only a fixed one, and how long a position waits for its heading.                                                                                                                                                                                                                                                                                                                                    |
+| IMU                  | An IMU turned 90° on the board, and the way it turns. **Automatic** learns it in the first turns.                                                                                                                                                                                                                                                                                                                           |
+| GPS2 port            | What was found there: a XIAO or a second F9P.                                                                                                                                                                                                                                                                                                                                                                               |
+| Autosteer safety     | **Check the WAS sensor**: a voltage outside 0.2–4.8 V switches AutoSteer off; the wheel always steers by hand. Off only on a bench without a WAS. **Watchdog**: restarts the module if its program stops for 2 s, with the steering output off.                                                                                                                                                                             |
+| Steering             | Where the [wheel angle comes from](/modules/wheel-angle/); **Tractor's own steering**, for a [tractor sold ready for autosteer](/modules/wheel-angle/#a-tractor-sold-ready-for-autosteer) (none by default); the speeds AutoSteer works between; a **soft start**; the **kickout delay**, so a short peak of pressure or current does not stop AutoSteer; and the **steering loop**, 40 Hz or, once it steers well, 100 Hz. |
+| Module role          | On the tractor, or on an [implement](/modules/steer-module/#implement-role-a-gps-on-an-implement).                                                                                                                                                                                                                                                                                                                          |
+| Board LEDs           | What the three LEDs mean: as the AiO 26, or as the AiO v4.                                                                                                                                                                                                                                                                                                                                                                  |
 
 **Notes about this installation**, at the bottom, are your own words, kept in
 the module through firmware updates.
@@ -104,27 +104,46 @@ Only to look at.
 
 ## CAN
 
-![The CAN tab with a pretend Claas: CAN bus traffic, 120 frames a second, a Keya motor heard; Steer-ready tractors, Heard: Claas steering controller; Record the bus, with a box for the tractor and a Record button; and the CAN monitor's table with each identifier, its name, rate and last bytes](./img/fw-tab-can.png)
+![The CAN tab with a pretend Claas chosen in Settings: Tractor's own steering, Claas: steering, with the steering controller heard and ready, the wheel angle measured and commanded, the tractor's steer button and the commands sent; CAN bus traffic, 70 frames a second; the CAN monitor's table with each identifier, its name, rate and last bytes; and, folded at the end, Tractor not on the list?](./img/fw-tab-can.png)
 
-Listens to the CAN bus: a Keya motor, a wheel IMU node, and the steering
-controller of a tractor sold ready for autosteer. Such a tractor is only named:
-the firmware does not steer it yet.
+Shows what the module hears on its CAN bus (250 kbit/s, AmpSeal 16 CAN H and
+17 CAN L). The module sends only to a Keya, or to the tractor whose brand is
+chosen in Settings.
 
-**Record the bus** saves everything the module hears on the bus in one file:
-the file it takes to add a tractor the firmware does not steer yet.
+- **Tractor's own steering**: with no brand chosen, it names the steering
+  controller of a tractor sold ready for autosteer when it hears one, and the
+  brand to choose in Settings. With a brand chosen: ready, steering or blocked
+  and why, the wheel angle measured and commanded, the tractor's steer button
+  and the commands sent. See
+  [A tractor sold ready for autosteer](/modules/wheel-angle/#a-tractor-sold-ready-for-autosteer):
+  not tried on a real tractor yet.
+- **CAN bus**: frames a second, how many identifiers, the Keya, the wheel IMU
+  node.
+- **CAN monitor**: every identifier heard (up to 64), how often and its last
+  bytes. **Pause**, a filter, and **Save the table (CSV)**.
+- **Tractor not on the list?**, folded at the end: a recording of the bus.
 
-1. Write the tractor in the box: make, model, year and what steers it now.
-2. Press **Record**. The page says what to do, in 6 timed steps (100 s in
+### Record its CAN bus
+
+Only for a tractor sold ready for autosteer that is not in the list of brands,
+or whose steer button does nothing here. The file it saves is what it takes to
+add that tractor.
+
+1. Set the tractor's brand to **none** in Settings: then the module only
+   listens and sends nothing on the bus.
+2. Open **Record its CAN bus** and write the tractor in the box: make, model,
+   year and what steers it now.
+3. Press **Record**. The page says what to do, in 6 timed steps (100 s in
    all): wheels straight, full left, full right, back to straight, the
    tractor's own autosteer button 3 times, and, if another guidance system is
    on the tractor, a slow drive with it engaged.
-3. **Next step** goes on before the time is up. **Stop and save** ends it.
+4. **Next step** goes on before the time is up. **Stop and save** ends it.
 
 The file is a CSV that opens in SavvyCAN; from its version 243 on, the steps
-show there as markers and the tractor's description in the notes. The module
-only listens: it sends nothing on the bus. Keep people away from the wheels.
+show there as markers and the tractor's description in the notes. Keep people
+away from the wheels.
 
-![Record the bus while recording: the tractor's description greyed out, "Turn the steering wheel slowly to full left and hold it there.", the Next step and Stop and save buttons, and "step 2 of 6, 14 s left, 1354 frames of 4 identifiers"](./img/fw-can-record.png)
+![Record its CAN bus while recording: the tractor's description greyed out, "Turn the steering wheel slowly to full left and hold it there.", the Next step and Stop and save buttons, and "step 2 of 6, 14 s left, 1366 frames of 4 identifiers"](./img/fw-can-record.png)
 
 ## Firmware
 
