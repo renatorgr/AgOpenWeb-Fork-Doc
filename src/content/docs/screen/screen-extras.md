@@ -1,6 +1,6 @@
 ---
 title: The screen
-description: Hide the bar buttons you never use, fold the camera buttons away, the field card beside the buttons, a Rate and a ground left that count what is really worked, km/h, a calmer light bar number, and the web cards.
+description: Hide the bar buttons you never use, fold the camera buttons away, the field card beside the buttons, a Rate and a ground left that count what is really worked, km/h, a calmer light bar number, how far the RTK base is, and the web cards.
 sidebar:
   order: 2
 ---
@@ -230,6 +230,36 @@ only with a `.show_dev_overlay` file in the AgOpenWeb folder (that still
 works).
 
 Fork Extras: **Diagnostics line (FPS, LINK, CTRL)**.
+
+## Distance to the RTK base
+
+:::note[Next beta]
+<!-- next-beta #737 -->
+
+Not in the beta of 22 December 2026: it comes with the next one.
+:::
+
+The app says how far away the RTK base is, in two places:
+
+- **Tap the fix** on the status bar: the **Base** line of the GPS card.
+- **Network IO**, the arrow on the GPS line: **Distance to base** in **System
+  Data**, by the correction age.
+
+| The GPS card                                                                                                      | System Data                                                                                              |
+| ----------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------- |
+| ![The lower part of the GPS card: Fix RTK Fixed, Age 0.0, and the new line Base 13.1 km](./img/gps-card-base.png) | ![The Quality part of System Data, with Distance to base 13.1 km under HDOP](./img/system-data-base.png) |
+
+_In the simulator, with a pretend base._
+
+- There is nothing to set: the base sends its own position in its NTRIP
+  corrections (RTCM message 1005 or 1006).
+- **(virtual)** after the distance: the network works out a station near the
+  tractor, so the distance says little.
+- A dash (—): NTRIP is not running, or the base does not send its position.
+  Corrections that reach the receiver by radio show a dash too, because the app
+  never sees them.
+- Not tried with a real base yet.
+- An installer's idea. This has no switch.
 
 ## Web cards
 
