@@ -14,7 +14,7 @@ cancels.
 
 It needs the tractor's GPS RTK fixed, with a heading: a dual receiver sending
 `$PAOGI`, or one antenna with an IMU's heading (a `$PANDA` sentence's or the
-steer module's) (_Next beta._)<!-- next-beta #727 -->. The roll measured is the one the app uses, the receiver's or the steer module's IMU. Under the button
+steer module's). The roll measured is the one the app uses, the receiver's or the steer module's IMU. Under the button
 the step shows three checks, green or red: **RTK fixed**, **The antennas'
 heading ($PAOGI, a dual receiver)** and **Standing still** (or **The tractor's
 GPS is not heard**).
@@ -29,7 +29,7 @@ GPS is not heard**).
    second way**: 10 s more.
 
 With one antenna, the second check reads **One antenna: the last 3 m driven
-straight onto the spot, with the IMU's heading** (_Next beta._)<!-- next-beta #727 -->. Drive the last
+straight onto the spot, with the IMU's heading**. Drive the last
 3 m straight forwards onto the marks each way, then stand still and press:
 that drive gives the heading, and the IMU shows the tractor did not turn.
 
@@ -52,7 +52,7 @@ _In the app, with a test sender playing the tractor's receiver: turned round
   limits; the first way is then kept, so there is no need to start again.
 - With one antenna, a way is also refused when the last 3 m were not driven
   forwards onto the marks in the 2 minutes before the press, or were not
-  straight, or the tractor turned after them (the IMU turned more than 2°) (_Next beta._)<!-- next-beta #727 -->.
+  straight, or the tractor turned after them (the IMU turned more than 2°).
 - The second way must be measured within 30 minutes. A zero of more than 20°
   is not taken.
 - **Cancel** stops it. Leaving the step stops it too, and so does another

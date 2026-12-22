@@ -35,6 +35,12 @@ goes off with the alarm.
 
 - It looks along the curve the tractor is steering, so on a boundary curve it
   does not go off at a bend with the tractor on the line.
+- The look starts from the angle the wheels are really at, measured from the
+  tractor's own positions, and turns them towards the angle the line asks for
+  at the [wheel speed](/steering/tuning/#wheel-speed) (15°/s when it is not
+  measured). Before, it took the wheels as already there: joining a line with
+  the wheels still turned the other way, an 8 m front boom went 1.4 m over the
+  fence in the simulator with AutoSteer on.
 - The same is done for a hard obstacle ahead of the implement, and for an
   implement already inside one while off the line.
 - In a U-turn too, an implement already inside a hard obstacle takes AutoSteer

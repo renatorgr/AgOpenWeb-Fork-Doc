@@ -4,16 +4,16 @@
 // When a new beta is built, change it here and take the "Next beta" marks off
 // what that beta now has: scripts/next_beta.py (see UPDATING.md).
 export const latestBeta = {
-  date: new Date('2026-12-21T12:23:00Z'),
-  commit: '3d8324ea',
+  date: new Date('2026-12-22T17:30:00Z'),
+  commit: '2f478557',
 };
 
 // The fork commit (implements-extras) these pages were last checked against:
 // every fork PR merged up to it is in the pages, or was judged not worth a
 // line. The next check starts from here.
 export const forkChecked = {
-  commit: '8882df73',
-  date: new Date('2026-12-22T06:35:24Z'),
+  commit: '2f478557',
+  date: new Date('2026-12-22T15:39:29Z'),
 };
 
 /** A date as "3 December 2026". */

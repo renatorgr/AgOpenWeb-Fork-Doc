@@ -87,8 +87,9 @@ on its own, and the result says which:
 ### Wheel speed
 
 **AutoSteer page › Speed › Wheel speed (°/s)** is how fast the steering turns
-the wheels. Tune the Wheel Response measures it, and the
-[warning to slow down before a U-turn](/field/u-turns/#slow-down-before-a-u-turn)
+the wheels. Tune the Wheel Response measures it. The
+[warning to slow down before a U-turn](/field/u-turns/#slow-down-before-a-u-turn),
+the [stops at hard boundaries](/field/hard-boundaries/#the-implement-heading-across-a-hard-boundary)
 and the [simulator](/screen/simulator/#the-tractor-of-the-vehicle-profile) use it. 0 means not measured: a slow
 15°/s is taken.
 

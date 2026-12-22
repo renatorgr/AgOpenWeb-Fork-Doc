@@ -79,7 +79,7 @@ background: the map shows while the implement is turned round.
 3. With all of it green, stand still and press **Turned round: measure the
    second way**: 10 s more.
 
-A board with one antenna and an IMU (`$PANDA`) can do it too (_Next beta._)<!-- next-beta #727 -->. The
+A board with one antenna and an IMU (`$PANDA`) can do it too. The
 second check then reads **One antenna: the last 3 m driven straight onto the
 spot, with the IMU's heading**. Drive the last 3 m straight forwards onto the
 same spot each way, then stand still and press: that drive gives the heading,
@@ -101,7 +101,7 @@ then turned round 2.3° past and 12 cm from the first spot._
   again.
 - With one antenna, a way is also refused when the last 3 m were not driven
   forwards onto the spot in the 2 minutes before the press, or were not
-  straight, or the implement turned after them (the IMU turned more than 2°) (_Next beta._)<!-- next-beta #727 -->.
+  straight, or the implement turned after them (the IMU turned more than 2°).
 - The second way must be measured within 30 minutes. **Cancel** stops it. A
   zero of more than 20° is not taken.
 - Every run, refused ones too, goes in the
@@ -122,9 +122,12 @@ then turned round 2.3° past and 12 cm from the first spot._
   as used, after its **Zero roll**, and + is right side down. It goes away when
   the implement's GPS stops for 2 s or Implement GPS is off.
 - One row per position in `ImplementGps/ImplementGps_<date>.csv` in the data
-  folder, about 10 MB an hour. The app never deletes these files. Its last
-  column, `tractor_checks`, says if the tractor's fix was good (`ok`) or its
-  RTK corrections too old (`old_corrections`); only good fixes move the line.
+  folder, about 10 MB an hour. The app never deletes these files. Its column
+  `tractor_checks` says if the tractor's fix was good (`ok`) or its RTK
+  corrections too old (`old_corrections`); only good fixes move the line. The
+  last column, `line_steer`, says if
+  [the line was being moved](#move-the-line-so-the-implement-stays-on-it): 1
+  with the option on, 0 with it off.
   A row with nothing worked out says why in its `no_pose` column, such as
   `not_rtk` for the implement's receiver without RTK.
 - A bug report holds the last 5 minutes of that day's file.
@@ -196,6 +199,9 @@ implement works on the pass.
   pass at each U-turn.
 - The card shows how far the line is moved. With the option off, it shows how
   far it would move.
+- To compare the two on a slope, drive with it off and then on: the day's file
+  says which rows had it on (`line_steer`), and the app's log says each time
+  it is switched.
 
 ![Drawing, top view of a tractor and a trailed drill on a slope. Left, option off: the tractor is on its line, the drill slides downhill, and a strip is left unsown beside the last pass. Right, option on: the tractor's line is moved up the slope by the drill's slip, and the drill works on its pass.](./img/extra-line-shift.svg)
 
