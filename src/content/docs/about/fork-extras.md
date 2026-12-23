@@ -12,7 +12,7 @@ build.
 
 ## How the switches behave
 
-![The Fork Extras page as it opens: eight folded groups, Steering, U-turns, Field, headland and obstacles, Field card, Map and screen, Simulator, Bug reports, logs and diagnostics, and Cards and AgShare, each saying how many of its extras are on: Steering 4 of 5, Map and screen 4 of 5, Bug reports, logs and diagnostics 1 of 3, the others all on](./img/fork-extras-groups.png)
+![The Fork Extras page as it opens: eight folded groups, Steering, U-turns, Field, headland and obstacles, Field card, Map and screen, Simulator, Bug reports, logs and diagnostics, and Cards and AgShare, each saying how many of its extras are on: Steering 5 of 6, Map and screen 4 of 5, Bug reports, logs and diagnostics 1 of 3, the others all on](./img/fork-extras-groups.png)
 
 - The extras are in 8 groups that fold: tap a group to open it. Each group
   says how many of its extras are on.
@@ -46,13 +46,14 @@ switched off.
 
 ### Steering
 
-| Extra                                    | Off                                                                                                                                                                   |
-| ---------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| A front implement round bends            | The tractor steers the pass itself, and a front implement runs outside it round a bend. Only with AutoSteer off.                                                      |
-| An S onto a line beside a hard fence     | The line is joined as anywhere else: a front implement can swing over the fence. Only with AutoSteer off.                                                             |
-| Steering tests                           | No Tune the Wheel Response step in the wizard, no Tune on Line, no Bench. Only with AutoSteer off.                                                                    |
-| Each implement's own steer angle in work | One WAS zero for every implement, nothing added in work, and Smart WAS takes every reading for the WAS zero. The setting is hidden and kept. Only with AutoSteer off. |
-| Colours on the Steer Response slider     | Off at first: the slider and its number only, as official.                                                                                                            |
+| Extra                                                                                      | Off                                                                                                                                                                                  |
+| ------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| A front implement round bends                                                              | The tractor steers the pass itself, and a front implement runs outside it round a bend. Only with AutoSteer off.                                                                     |
+| An S onto a line beside a hard fence                                                       | The line is joined as anywhere else: a front implement can swing over the fence. Only with AutoSteer off.                                                                            |
+| Steering tests                                                                             | No Tune the Wheel Response step in the wizard, no Tune on Line, no Bench. Only with AutoSteer off.                                                                                   |
+| Each implement's own steer angle in work                                                   | One WAS zero for every implement, nothing added in work, and Smart WAS takes every reading for the WAS zero. The setting is hidden and kept. Only with AutoSteer off.                |
+| Forwards or reverse known at the start (one antenna) (_Next beta._)<!-- next-beta #738 --> | With one antenna, the first movement after a start is taken as forwards: backed out first, the tractor is drawn the wrong way round until it is tapped on the map (Reset Direction). |
+| Colours on the Steer Response slider                                                       | Off at first: the slider and its number only, as official.                                                                                                                           |
 
 ### U-turns
 
@@ -128,6 +129,7 @@ off there until its version 1.0. This fork runs them.
   U-turn](/field/u-turns/)
 - [Field tools](/field/field-tools/)
 - [Steering tests](/steering/)
+- [Forwards or reverse known at the start](/steering/start-direction/)
 - [Colours on the Steer Response slider](/steering/tuning/#colours-on-the-steer-response-slider)
 - [Map drawings](/implements/pictures/)
 - [Bug report, whole day's logs](/screen/bug-reports/)

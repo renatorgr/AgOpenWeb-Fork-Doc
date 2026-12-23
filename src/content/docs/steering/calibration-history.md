@@ -2,7 +2,7 @@
 title: Calibration history
 description: Every value a calibration measures is kept, for each vehicle, and goes into a bug report.
 sidebar:
-  order: 5
+  order: 6
 ---
 
 A calibration that is run again overwrites the setting. To compare runs, or to

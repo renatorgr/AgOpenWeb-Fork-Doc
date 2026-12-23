@@ -48,7 +48,7 @@ never hidden.
 | Tab or card                                                  | Shows                                                                                                                                                                                                                                |
 | ------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
 | **CAN** tab                                                  | with the first frame heard on the CAN bus, or with a tractor's own steering or the wheel IMU chosen in Settings. Never on an implement's GPS. While wiring: the **CAN tab** link in **Settings › Steering › Tractor's own steering** |
-| **IMU** tab                                                  | with a TM171, the only IMU with something to set there. Status shows any IMU                                                                                                                                                         |
+| **IMU** tab                                                  | with a TM171 or an LSM6DSK320X, the IMUs with something to set there. Status shows any IMU                                                                                                                                           |
 | **Machine** tab                                              | with a machine module heard on the network                                                                                                                                                                                           |
 | XIAO card (Status)                                           | from the XIAO's first hello. **Settings › GPS2 port** says what to check when a XIAO is fitted and nothing is found                                                                                                                  |
 | Dual-antenna heading (Status and Settings)                   | with two antennas                                                                                                                                                                                                                    |
@@ -105,10 +105,35 @@ choices.
 
 ## IMU
 
-![The IMU tab with a TM171: its type and status, the calibration card with quality 4 of 5, Calibrate gyro and New install calibration, and its setup](./img/fw-tab-imu.png)
+![The IMU tab with a TM171: its type and status, the calibration card with quality 4 of 5, Calibrate gyro and New install calibration, its setup, and the Start direction test, off, with a Switch on button](./img/fw-tab-imu.png)
 
-Only with a TM171: its calibration and settings. Park the tractor and switch AutoSteer
-off first: the buttons are greyed out otherwise.
+With a TM171: its calibration and settings. Park the tractor and switch AutoSteer
+off first: the buttons are greyed out otherwise. With an LSM6DSK320X the tab has
+only the test below.
+
+### Start direction test
+
+A test, off until you press **Switch on**. It looks at whether the IMU's
+accelerometer can tell if the tractor drove off **forwards or in reverse**. It
+only measures: it steers nothing and sends nothing to the app.
+
+![The Start direction test card switched on, after four pretend starts: Test on, ready: drive off; IMU data 25 a second; Starts measured 4, along the IMU's forward axis 3, against it 1, can't tell 0; Against the antennas all 4 the same way as the antennas; the last start's numbers; and the Switch off button](./img/fw-start-direction.png)
+
+_In the simulator, with pretend starts._
+
+- It needs a TM171 with its RX wired to the Teensy (pin 20), or an
+  LSM6DSK320X. A BNO085 does not send what it needs, so the card does not show.
+- Stand still for 3 s, then drive off, forwards or in reverse. Each start is
+  counted, and written in **Messages**.
+- With **two antennas** the card compares each start with their answer. **All
+  the same way**, or all the other way round (the IMU sits the other way): it
+  works on that tractor. A mix: it does not.
+- On a TM171 it switches on the raw data for this session only. Nothing is
+  saved in the TM171.
+
+It has not been tried on a real tractor yet. What the app does today with one
+antenna is on
+[Forwards or reverse at the start](/steering/start-direction/).
 
 ## Machine
 

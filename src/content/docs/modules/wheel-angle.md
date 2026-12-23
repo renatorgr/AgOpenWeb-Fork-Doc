@@ -23,7 +23,8 @@ first movement for forward. If the tractor backs out of the shed first, a Keya
 without a WAS or a wheel IMU has to be driven about 50 m forward above 5 km/h
 first (the way to the field), and then as in the table. The module page's
 **Messages** then say _Forward and reverse turned round_. With two antennas it
-knows from the start.
+knows from the start. The app has its own way to know:
+[Forwards or reverse at the start](/steering/start-direction/).
 
 ## A Keya without a WAS
 
