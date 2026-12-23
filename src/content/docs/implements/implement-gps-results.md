@@ -5,11 +5,12 @@ sidebar:
   order: 8
 ---
 
-<!-- results-up-to: 2026-12-16 -->
+<!-- results-up-to: 2026-12-23 -->
 
 Results from a 3 m trailed no-till seed drill with its own GPS, set up as on
 [A GPS on a trailed implement](/implements/implement-gps/). Eight days of
-sowing on sloping fields, from 3 to 16 December 2026.
+sowing on sloping fields, from 3 to 16 December 2026, and a short slope test on
+23 December.
 
 - **Without**: what was measured, the drill's real place against where
   AgOpenWeb's trailer model puts it.
@@ -238,6 +239,50 @@ trees.
 
 ![Bar chart: the share of each straight run on AutoSteer that the drill's work input read working, by the drill's roll in degrees, plus meaning right side down. 0.91 from −9 to −4 (8 runs), 0.88 from −4 to −2 (34 runs), 0.74 from −2 to 0 (26 runs), 0.71 from 0 to +2 (15 runs), then 0.18 from +2 to +4 (3 runs) and 0.11 from +4 to +9 (4 runs), those two in purple](./img/drill-gps/work-vs-roll-16-dec.png)
 
+## 23 December: a slope test with RTK on both
+
+A short test, not a day of sowing: a line of about 90 m, up and down the
+slope, driven five times on AutoSteer at about 7 km/h. Both receivers were RTK
+fixed on every pass, on the beta of 22 December.
+
+| Pass and way driven       | Line shift | Drill from its line | More than 5 cm off |
+| ------------------------- | ---------- | ------------------- | ------------------ |
+| 1L, D to C (driven twice) | off        | 1.6 and 1.9 cm left | 15 and 17 %        |
+| 1L, D to C                | on         | 1.8 cm left         | 4 %                |
+| 1R, C to D (driven twice) | off        | 5.4 and 6.2 cm left | 68 and 76 %        |
+
+- **The same slide as before**: 0.95 cm downhill for each degree of the
+  tractor's roll (75 pieces of 5 m), about 1 cm on 8 Dec. With no roll the
+  drill ran 2.6 cm left of the model.
+- The ground was not level sideways either: the tractor's roll went from 4°
+  left side down to 3° right side down. So the drill slid on a line that runs
+  straight up and down the slope too.
+- The same pass driven twice gave the same result within about 1 cm.
+- The tractor was 0.4 to 2.0 cm left of its line.
+- **The line shift, on for one pass**: over the first 15 m the tractor moved
+  4.5 to 6.4 cm to the right, but the drill followed only 0.8 to 2.4 cm, about
+  a third. It was the third time over that pass, so this does not show yet
+  what the line shift does on fresh ground.
+
+![Two charts. Left, how far the drill ran from its line along the way, in cm, plus to the right and minus to the left of travel. Pass 1L with the option off, driven twice: the two lines lie almost on each other, from about 6 cm left near C to 2 cm right at 30 and 55 m. With the option on, about 2 cm nearer the line over the first 15 m, then the same. Pass 1R, option off, driven twice: 3 to 9 cm left. Right, the drill's slip against the tractor's roll in 5 m pieces, with the line slip = -2.6 cm + 1.0 cm per degree of roll](./img/drill-gps/slope-test-23-dec.png)
+
+_The option is **Move the line so the implement stays on it**. C and D are the
+two ends of the line. Pass 1R is measured on the first 50 m from C._
+
+### Corrections from the farm's own base, by radio
+
+No internet was needed for the RTK: the corrections came from the farm's own
+base station (a u-blox X20P) by radio. The tractor's board shares them with the
+drill's.
+
+- With all the satellite systems on, about half of the messages arrived
+  broken, 10 m from the base: too much data for the radio as it was set.
+- With only three RTCM messages left (1005, 1074 and 1094: the base's place,
+  GPS and Galileo, 389 bytes a second in all) the errors stopped: 0 or 1.
+- The drill's F9P receiver still had no RTK then, with whole messages
+  arriving. It got it after the same messages were also switched off on the
+  base's USB port. The tractor's UM982 did not mind.
+
 ## Other things the logs showed
 
 ### In the U-turns
@@ -338,11 +383,15 @@ cross-track columns were empty.
 - **Internet in the tractor**: the line shift waits for fresh RTK
   corrections, and they were too old for most of the time on 8 and 11 Dec.
   On 14, 15 and 16 Dec none came at all: on 14 and 15 Dec the position was
-  about 1.4 m off and the tractor swung about twice as much on its line.
+  about 1.4 m off and the tractor swung about twice as much on its line. On 23
+  Dec the farm's own base with a radio gave both receivers RTK with no
+  internet.
+- **The line shift on a side slope**: still to be driven on fresh ground, each
+  way once with it off and once with it on.
 - **The last 8 cm**: the drill is now about 4 cm off the model and the
   tractor about 2 cm left of its line both ways. Next: Smart WAS while
   sowing, on a long straight pass with good signal.
 - The small fixed offset on level ground (3.5 cm on 3 Dec, 1 to 2 cm on 5
-  and 8 Dec) is not explained yet. To check: the drill's roll zero, the disc
+  and 8 Dec, 2.6 cm on 23 Dec) is not explained yet. To check: the drill's roll zero, the disc
   rows' centre against the drill's antenna 1 and the pin to the antennas with
   a tape.

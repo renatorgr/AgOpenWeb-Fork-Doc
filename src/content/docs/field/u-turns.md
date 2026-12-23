@@ -188,6 +188,24 @@ until AgOpenWeb closes, and the next field opened gets the last one used. With
 - The side picked with the U-turn arrow is kept when AutoSteer goes off (a
   pressure kickout as you press the arrow, say), for a turn not started yet.
 
+## U-turns switched off in the middle of a turn
+
+:::note[Next beta]
+<!-- next-beta #742 -->
+
+Not in the beta of 22 December 2026: it comes with the next one. Until then,
+do not press the U-turn button in the middle of a turn: AutoSteer steers back
+to the pass the turn left. In the simulator that was 83 and 125 m across the
+headland, after two wide turns.
+:::
+
+The U-turn button switches off the automatic U-turns only. AutoSteer stays on.
+
+- **In a U-turn being driven**, that turn is finished onto the next pass, and no
+  other is made. The screen says "Automatic U-turns off: this U-turn is
+  finished, and no other is made". A manual U-turn is finished too.
+- **A U-turn only planned**, not started yet, is dropped, as before.
+
 ## No U-turn tighter than the tractor steers
 
 AutoSteer never steers past **Max Steer Angle**, so the tightest turn the
