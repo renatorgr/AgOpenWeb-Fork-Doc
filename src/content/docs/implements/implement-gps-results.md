@@ -264,7 +264,7 @@ fixed on every pass, on the beta of 22 December.
   a third. It was the third time over that pass, so this does not show yet
   what the line shift does on fresh ground.
 
-![Two charts. Left, how far the drill ran from its line along the way, in cm, plus to the right and minus to the left of travel. Pass 1L with the option off, driven twice: the two lines lie almost on each other, from about 6 cm left near C to 2 cm right at 30 and 55 m. With the option on, about 2 cm nearer the line over the first 15 m, then the same. Pass 1R, option off, driven twice: 3 to 9 cm left. Right, the drill's slip against the tractor's roll in 5 m pieces, with the line slip = -2.6 cm + 1.0 cm per degree of roll](./img/drill-gps/slope-test-23-dec.png)
+![Two charts. Left, how far the drill ran from its line along the way, in cm, plus to the right and minus to the left of travel. Pass 1L with the option off, driven twice: the two lines lie almost on each other, from about 6 cm left near C to 2 cm right at 30 and 55 m. With the option on, about 2 cm nearer the line over the first 15 m, the same up to about 57 m, then 1 to 2 cm further left. Pass 1R, option off, driven twice: 3 to 9 cm left. Right, the drill's slip against the tractor's roll in 5 m pieces, with the line slip = -2.6 cm + 1.0 cm per degree of roll](./img/drill-gps/slope-test-23-dec.png)
 
 _The option is **Move the line so the implement stays on it**. C and D are the
 two ends of the line. Pass 1R is measured on the first 50 m from C._
