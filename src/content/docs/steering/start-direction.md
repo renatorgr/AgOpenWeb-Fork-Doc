@@ -1,6 +1,6 @@
 ---
 title: Forwards or reverse at the start
-description: With one antenna, the app knows whether the tractor drives off forwards or backs out, from where it was parked, from the first bend and from the way driven.
+description: With one antenna, the app knows whether the tractor drives off forwards or backs out, from where it was parked, from the first bend and from the way driven. With two, the same steps in while the heading between them is missing.
 sidebar:
   order: 5
 ---
@@ -13,7 +13,9 @@ tractor that backed out first is put right by a tap on it on the map (**Reset
 Direction**) while it drives forwards.
 :::
 
-This is for tractors with **one antenna**. One antenna only tells which way it
+This is mostly for tractors with **one antenna**. With two, it helps only while
+the heading between them is missing: see
+[With two antennas](#with-two-antennas). One antenna only tells which way it
 moves, not which way the tractor points. So the official app takes the first
 movement after a start as forwards. A tractor that backs out of the shed first
 is then drawn the wrong way round, with forwards and reverse swapped.
@@ -64,6 +66,32 @@ harm.
 
 The heading is **never turned round while AutoSteer steers**.
 
+## With two antennas
+
+(_Next beta._)<!-- next-beta #740 -->
+
+With **Dual GPS** on, the receiver gives the heading between its two antennas,
+and the app uses it at every position. Forwards or reverse is then known from
+the first 25 cm, and nothing on this page has to act.
+
+That heading can stop for a while: the receiver is still starting up, trees
+cover one antenna, or the second antenna's cable is loose or unplugged. The app
+then steers as with one antenna, and says so: _Dual GPS is on, but the receiver
+isn't sending a dual-antenna heading_. In that time:
+
+- **The last heading goes on.** If the heading stops while the tractor backs up,
+  the tractor stays the right way round on the map. Without this, the app starts
+  again from nothing and takes the next movement as forwards. It works when no
+  more than 2 s pass between the last position with that heading and the first
+  one without it. It is a bug fix, so it has no switch.
+- **The heading where the tractor was parked** is kept with two antennas too. So
+  the tractor can back out of the shed before the receiver gives its heading.
+- **The first bend and the 100 m** check the heading as with one antenna, also
+  with the second antenna unplugged and **Dual GPS** left on. They do not check
+  a last heading that went on from the antennas.
+
+When the heading between the antennas comes back, the app uses it at once.
+
 ## What it cannot know
 
 - **Moved with the app off, and parked on the same spot the other way round.**
@@ -71,12 +99,13 @@ The heading is **never turned round while AutoSteer steers**.
   tractor. Parked anywhere else, the kept heading is not used.
 - **No steer module.** There is no wheel angle, so no bend check: the parked
   place and the 100 m still work.
-- **Two antennas with one unplugged.** Switch **Dual GPS** off in the app, or
-  nothing here works.
+- **Two antennas, and the tractor turned round by hand while their heading is
+  missing**, with no IMU. The last heading that went on is then wrong, until the
+  antennas' heading is back or you tap the tractor.
 
 ## When it does nothing
 
-- With two antennas (Dual GPS on): the heading is known from the start.
+- With two antennas, while the receiver sends the heading between them.
 - With reverse detection off.
 - On the simulator.
 - With **Forwards or reverse known at the start (one antenna)** switched off on

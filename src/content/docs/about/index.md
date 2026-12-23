@@ -41,7 +41,8 @@ version too. These pages only say what is added or done differently.
   the official app's beside it, on every system.
 - While it starts, the desktop window, the Android app and the iPad app show
   the whole red pin above **Starting AgOpenWeb (fork)…**, where the official
-  app shows only a line of text.
+  app shows only a line of text (version 26.8.1) or its own logo (the version
+  after it).
 
 ![The fork's app icon: the AgOpenWeb logo, a round picture of green fields and a sun, inside a red map pin](./img/fork-app-icon.png)
 
