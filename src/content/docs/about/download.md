@@ -85,8 +85,12 @@ From Android 10 the tablet must also let the app open its window:
 Switching the tablet itself on when the charger gets power is up to the
 tablet: not every maker offers it.
 
-Seen working on a Samsung Galaxy Tab S7 FE on 24 December 2026. It opened, but
-took a while: give it time.
+Seen working on a Samsung Galaxy Tab S7 FE on 24 December 2026, with the beta
+of that day. It opened, but took a while: give it time.
+
+After that beta the app asks Android to be among the first to open, so its
+**Starting AgOpenWeb (fork)…** window should show sooner. How much sooner has
+not been measured yet. (_Next beta._)<!-- next-beta #754 -->
 
 ### On a Mac
 

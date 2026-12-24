@@ -27,15 +27,18 @@ The Bar Buttons page starts with **Quick buttons on the bottom bar**: up to
 five of the Quick AB dialog's buttons, put on the bottom bar so a new line is
 one tap away instead of three.
 
-![The top of the Bar Buttons page: Quick buttons on the bottom bar (5 of 5), what they do, then Drive AB, Record a curve, Curve along the boundary, AB line on the longest edge and Draw a straight line on the map On the bar, and Draw a curve on the map and Tracks Off](./img/bar-buttons-quick.png)
+![The top of the Bar Buttons page: Quick buttons on the bottom bar (5 of 5), what they do, then Drive AB, Record a curve, Curve along the boundary, AB line on the longest edge and Draw a straight line on the map On the bar, and Draw a curve on the map, Tracks and Tram pass here Off](./img/bar-buttons-quick.png)
 
 - Choose from **Drive AB**, **Record a curve**, **Curve along the boundary**,
   **AB line on the longest edge**, **Draw a straight line on the map**, **Draw
-  a curve on the map** and **Tracks**, each **On the bar** or **Off**. At most
+  a curve on the map**, **Tracks** and **Tram pass here**
+  (_Next beta._)<!-- next-beta #753 -->, each **On the bar** or **Off**. At most
   five: a sixth is refused. None at first.
 - They stand on the bottom bar after the AB line button, past a thin divider.
   A tap starts what the button of the same name in Quick AB starts, with the
-  first pass on the right. **Tracks** opens the Tracks manager.
+  first pass on the right. **Tracks** opens the Tracks manager, and **Tram pass
+  here** makes the pass you are on a
+  [highlighted tram pass](/field/tram-passes/#from-the-map-in-one-tap).
 - Not while a line is being made: finish or cancel it first. Only the screen in
   control can use them.
 - **No A+** among them: a line made in one press takes the heading of that

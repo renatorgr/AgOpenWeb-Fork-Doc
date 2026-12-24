@@ -40,3 +40,26 @@ _In the simulator: tram width 30 m and a 7.5 m drill, so one pass in 4._
   steering work as before.
 - The official app has nothing like it.
 - An installer's idea.
+
+## From the map, in one tap
+
+:::note[Next beta]
+<!-- next-beta #753 -->
+
+Not in the beta of 24 December 2026: it comes with the next one.
+:::
+
+The quick button **Tram pass here** does what **Use the pass shown** does,
+without leaving the map. Put it on the bottom bar in **File / Application Menu ›
+Bar Buttons › Quick buttons on the bottom bar**: it is off at first (see
+[Quick buttons](/screen/screen-extras/#quick-buttons-on-the-bottom-bar)).
+
+![The lower part of the map after a tap on Tram pass here, the last button of the bottom bar, a green arrow on an orange line: the tractor stands on a pass with an orange glow, the other highlighted passes are orange lines left and right, and the message says Tram pass: 19R, one pass in 4](./img/tram-pass-here.png)
+
+- One tap makes the pass you are on a highlighted pass, and the others move
+  with it. A message says which pass it was, such as **Tram pass: 19R, one pass
+  in 4**.
+- If the highlighting was off, it goes on.
+- It is saved in the tool profile at once.
+- With no line chosen, or a tram width of less than two passes, nothing
+  changes and the message says why.
