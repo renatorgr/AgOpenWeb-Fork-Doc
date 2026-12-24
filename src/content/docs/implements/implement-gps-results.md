@@ -325,9 +325,8 @@ of each pass, a move round an obstacle and a bump._
 
 ### The first 25 m after a U-turn
 
-There the option can do harm. The drill is still swinging in behind the
-tractor, the option takes that swing for a slide, and moves the line the wrong
-way.
+There the option did harm. The drill was still swinging in behind the tractor,
+the option took that swing for a slide, and moved the line the wrong way.
 
 ![Three charts. Left, the drill's slip against the tractor's roll in 5 m pieces, with the line slip = -3.2 cm + 0.7 cm per degree of roll. Middle and right, the drill's distance from its line over the first 60 m of the two worst starts. Middle, a straight line: with the option off it settles about 4 cm left after 8 m; with it on it goes to 20 cm left between 8 and 15 m and joins the other after 23 m. Right, a curved line: with the option off 5 cm right, then 13 cm left at 12 m; with it on 23 cm right at 2 m, then 18 cm left at 14 m, together again from 22 m](./img/drill-gps/slope-pass-start-24-dec.png)
 
@@ -337,9 +336,23 @@ way.
 - In 7 of the 18 passes the drill was then further off than with the option
   off, by more than 1 cm. The worst one: 20 cm left instead of 4 cm, for about
   15 m.
-- An idea, only replayed on a computer and **not in the app**: take the slide
-  from the roll until 15 m into the pass. On the straight lines the drill's
-  typical distance from its line over the first 30 m went from 6.3 to 4.6 cm.
+
+**What changed after the test** (_Next beta._)<!-- next-beta #756 -->: in the
+first 15 m of a pass the slide is no longer measured. It comes from the
+tractor's roll, learned from the slides measured before (see
+[Move the line](/implements/implement-gps/#move-the-line-so-the-implement-stays-on-it)).
+Replayed on a computer on the logs of three days, how far the shift in the first
+25 m was from what the next 35 m needed:
+
+| Day    | Starts | Before, average (worst) | Now, average (worst) |
+| ------ | ------ | ----------------------- | -------------------- |
+| 8 Dec  | 11     | 4.6 cm (18.5 cm)        | 2.1 cm (5.9 cm)      |
+| 11 Dec | 8      | 3.4 cm (14.7 cm)        | 2.3 cm (6.6 cm)      |
+| 24 Dec | 36     | 4.4 cm (16.6 cm)        | 2.3 cm (9.9 cm)      |
+
+It has **not been driven yet**, and the 15 m were chosen on these same days, so
+this is not a test of its own. A replay does not show how the drill follows the
+line either.
 
 ## Other things the logs showed
 
@@ -449,8 +462,8 @@ cross-track columns were empty.
   about 1.4 m off and the tractor swung about twice as much on its line. On 23
   and 24 Dec the farm's own base with a radio gave both receivers RTK with no
   internet.
-- **The line shift just after a U-turn**: for about 25 m it can move the line
-  the wrong way (24 Dec).
+- **The line shift just after a U-turn**: for about 25 m it could move the line
+  the wrong way (24 Dec). Changed since, still to be driven.
 - **The line shift in mud**: not tried yet.
 - **The last 8 cm**: the drill is now about 4 cm off the model and the
   tractor about 2 cm left of its line both ways. Next: Smart WAS while

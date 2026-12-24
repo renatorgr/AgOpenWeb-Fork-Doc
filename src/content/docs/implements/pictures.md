@@ -60,10 +60,40 @@ lengths and the width first.
 - With no picture for the tool and vehicle type, the map shows the section
   bars, as in the official app.
 - A tool profile made with **New** in the Vehicle & Tool profile list starts
-  with **Sections only** and no imported drawing, so pick its picture. Its
-  other measures are copied from the tool in use.
+  with **Sections only** and no imported drawing, so pick its picture, or
+  [choose the implement first](#a-new-tool-by-its-implement). Its other
+  measures are copied from the tool in use.
 - **Imported drawing**, under the list: a picture you drew yourself, shown in
   place of the app's. See [Your own machine pictures](/implements/own-pictures/).
+
+### A new tool by its implement
+
+:::note[Next beta]
+<!-- next-beta #755 -->
+
+Not in the beta of 24 December 2026: it comes with the next one.
+:::
+
+On the tool side of **Vehicle & Tool**, above the name box, the list **New
+tool: choose the implement…** names a new tool for you:
+
+![The Vehicle & Tool card. On the tool side, under Configure Tool…, the list is on Manure spreader, one axle, and the name box below it reads Manure spreader. At the bottom: Change the name if you like, then New](./img/new-tool-by-implement.png)
+
+1. Choose the implement. Its name goes in the name box: change it if you like.
+   A name a tool has already gets a number (**Manure spreader 2**), and a name
+   you typed before choosing is kept.
+2. Press **New**. The profile is made with that implement's picture on the map
+   and its tool type (Front Fixed, Rear Fixed, TBT or Trailing).
+3. Set its width and hitch in **Configure Tool…**: they, and the sections, are
+   copied from the tool in use, as for any new tool.
+
+- The list has only what fits the vehicle in use: a combine gets its two
+  headers.
+- With nothing chosen, **New** works as before.
+- It is not there with **Map drawings** off, or with New, Rename and Delete of
+  profiles locked by the [installer lock](/about/installer-lock/).
+- An installer's idea. The official app has no implement pictures to choose
+  from.
 
 ### Its colour
 

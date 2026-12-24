@@ -133,9 +133,11 @@ view, with the wheels drawn.
   folder, about 10 MB an hour. The app never deletes these files. Its column
   `tractor_checks` says if the tractor's fix was good (`ok`) or its RTK
   corrections too old (`old_corrections`); only good fixes move the line. The
-  last column, `line_steer`, says if
+  column `line_steer` says if
   [the line was being moved](#move-the-line-so-the-implement-stays-on-it): 1
-  with the option on, 0 with it off.
+  with the option on, 0 with it off. A last column, `slip_by_roll_cm`, is the
+  slip the tractor's roll tells, + right, empty until enough is learned
+  (_Next beta._)<!-- next-beta #756 -->.
   A row with nothing worked out says why in its `no_pose` column, such as
   `not_rtk` for the implement's receiver without RTK.
 - A bug report holds the last 5 minutes of that day's file.
@@ -203,13 +205,20 @@ implement works on the pass.
 
 - The slip is averaged over the last 10 m driven, only in work (its WORK
   input), with both receivers RTK fixed, on a pass.
+- **In the first 15 m of a pass** the implement is still swinging in behind the
+  tractor, so no slip is measured, nor in the 15 m after a tight bend. The slip
+  comes from the tractor's roll instead: from the slips measured before, the
+  app learns how far the implement slides for each degree the tractor leans. It
+  needs 50 m measured first, so on the first passes of the day the line stays
+  on its pass there. What it learned is not saved, and is forgotten with
+  another tool or when the antenna's place, a roll zero or the drawbar is
+  changed. (_Next beta._)<!-- next-beta #756 -->
 - The line moves at most 20 cm, by at most 2 cm a metre, and goes back to its
   pass at each U-turn.
 - The card shows how far the line is moved. With the option off, it shows how
   far it would move.
 - Tried on a side slope on 24 December 2026: more than 5 cm off the line for
-  10 % of the way instead of 39 %. But in the first 25 m after a U-turn the
-  drill is still swinging in, and the line can move the wrong way: see
+  10 % of the way instead of 39 %, after the first 25 m of each pass: see
   [the test](/implements/implement-gps-results/#24-december-the-line-shift-off-and-on-on-a-side-slope).
 - To compare the two on a slope, drive with it off and then on: the day's file
   says which rows had it on (`line_steer`), and the app's log says each time
@@ -218,6 +227,14 @@ implement works on the pass.
 ![Drawing, top view of a tractor and a trailed drill on a slope. Left, option off: the tractor is on its line, the drill slides downhill, and a strip is left unsown beside the last pass. Right, option on: the tractor's line is moved up the slope by the drill's slip, and the drill works on its pass.](./img/extra-line-shift.svg)
 
 _Drawing, not to scale: a drill sliding downhill, without and with the line moved._
+
+:::note[Next beta]
+<!-- next-beta #756 -->
+
+The beta of 24 December 2026 measures the slip from the start of the pass: it
+takes the swing out of a U-turn for a slip, and in the first 25 m or so it can
+move the line the wrong way.
+:::
 
 :::caution[Check the measures first]
 Measure the antenna's place and zero the roll before you turn this on, then
