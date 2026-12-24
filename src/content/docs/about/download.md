@@ -131,6 +131,10 @@ you press it, and it installs nothing by itself.
 | The latest beta is from (date). This build could not be compared with it. | Look at the date. This is what a build of your own can say, or GitHub answered only half of the question. |
 | GitHub did not answer                                                     | Check that this device has internet, then press again.                                                    |
 
+![The Help panel after Check for Updates was pressed on an Android tablet: the buttons Documentation, GitHub Repository, Discussions / Forum and Check for Updates, and under them a box with There is a newer beta: 22 Dec 2026, 17:30. Open the downloaded file and tap Update. Your fields and settings stay. In the box the buttons Download and Beta Page. Last, YouTube Tutorials](./img/check-for-updates.png)
+
+_An example: the answer in this picture was made up for it._
+
 How to update:
 
 - **Android**: press **Download**, open the downloaded file and tap **Update**.
