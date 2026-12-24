@@ -282,6 +282,9 @@ drill's.
 - The drill's F9P receiver still had no RTK then, with whole messages
   arriving. It got it after the same messages were also switched off on the
   base's USB port. The tractor's UM982 did not mind.
+- From then until the base was switched off, about half an hour later, both
+  receivers were RTK fixed all the time. The corrections were 0.7 s old
+  (median), 2.2 s at most, with the tractor up to 280 m from where it started.
 
 ## Other things the logs showed
 
@@ -348,8 +351,9 @@ logs. On 14 Dec it changed 11,408 times in the day, and the app painted only
 3.58 of the 5.34 ha sown; on 15 Dec, 12,794 times, about 7.5 short blips
 every 100 m with the drill down. On 16 Dec it read "working" on only 11 to
 18 % of each run once the drill's right side was 2° or more down, against 71
-to 91 % below that. The app does not filter it: the sensor is being
-moved so it sees the arm at its lowest working position.
+to 91 % below that. The app does not filter it, so on 23 Dec a second sensor
+was fitted beside the first, both on the same **WORK** input: either one that
+sees the arm says "working".
 
 ### The tractor's roll zero
 
@@ -376,10 +380,11 @@ cross-track columns were empty.
 
 ## Still open
 
-- **The work sensor**: fit it so it sees the metering wheel's arm at its
-  lowest working position (lower sensor, longer target plate or a second
-  sensor). On 16 Dec it lost the arm on most of each run once the drill's
-  right side was 2° down.
+- **The work sensor**: one sensor lost the metering wheel's arm on most of
+  each run once the drill's right side was 2° down (16 Dec). A second one is
+  fitted since 23 Dec, but there is no sowing with the two yet. The slope test
+  ran partly with the sensors unplugged and the app set to read that as
+  working.
 - **Internet in the tractor**: the line shift waits for fresh RTK
   corrections, and they were too old for most of the time on 8 and 11 Dec.
   On 14, 15 and 16 Dec none came at all: on 14 and 15 Dec the position was
