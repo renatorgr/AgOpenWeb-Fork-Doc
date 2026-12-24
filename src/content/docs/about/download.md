@@ -10,8 +10,8 @@ sidebar:
 Get the [beta build of this fork](https://github.com/renatorgr/AgOpenWeb/releases/tag/beta)
 from GitHub.
 
-- It has the official beta's files for Windows, Linux and Android, but no
-  macOS `.dmg` (see [Installing](#installing)).
+- It has files for Windows, Linux and Android, but none for a Mac (see
+  [On a Mac](#on-a-mac)).
 - Its title says when it was built and from which commit.
 - It is built by hand, not on a schedule, usually once the changes in it have
   had a clean night of simulated jobs.

@@ -206,6 +206,9 @@ The U-turn button switches off the automatic U-turns only. AutoSteer stays on.
   finished, and no other is made". A manual U-turn is finished too.
 - **A U-turn only planned**, not started yet, is dropped, as before.
 
+The official app does the same from the version after 26.8.1; only the message
+on the screen is this fork's.
+
 ## No U-turn tighter than the tractor steers
 
 AutoSteer never steers past **Max Steer Angle**, so the tightest turn the

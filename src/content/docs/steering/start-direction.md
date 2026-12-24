@@ -83,7 +83,8 @@ isn't sending a dual-antenna heading_. In that time:
   the tractor stays the right way round on the map. Without this, the app starts
   again from nothing and takes the next movement as forwards. It works when no
   more than 2 s pass between the last position with that heading and the first
-  one without it. It is a bug fix, so it has no switch.
+  one without it. It is a bug fix, so it has no switch. The official app has it
+  too, from the version after 26.8.1.
 - **The heading where the tractor was parked** is kept with two antennas too. So
   the tractor can back out of the shed before the receiver gives its heading.
 - **The first bend and the 100 m** check the heading as with one antenna, also
