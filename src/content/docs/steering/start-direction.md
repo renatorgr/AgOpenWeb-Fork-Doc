@@ -5,14 +5,6 @@ sidebar:
   order: 5
 ---
 
-:::note[Next beta]
-<!-- next-beta #738 -->
-
-Not in the beta of 22 December 2026: it comes with the next one. Until then, a
-tractor that backed out first is put right by a tap on it on the map (**Reset
-Direction**) while it drives forwards.
-:::
-
 This is mostly for tractors with **one antenna**. With two, it helps only while
 the heading between them is missing: see
 [With two antennas](#with-two-antennas). One antenna only tells which way it
@@ -67,8 +59,6 @@ harm.
 The heading is **never turned round while AutoSteer steers**.
 
 ## With two antennas
-
-(_Next beta._)<!-- next-beta #740 -->
 
 With **Dual GPS** on, the receiver gives the heading between its two antennas,
 and the app uses it at every position. Forwards or reverse is then known from

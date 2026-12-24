@@ -75,7 +75,7 @@ background: the map shows while the implement is turned round.
 2. Turn round on the same spot. The card shows how far it is turned, on a bar
    from 20° left to 20° right of turned round, green within 5°, and how far the
    implement is from its first spot, green within 15 cm across and 5 m along.
-   No marks on the ground are needed: a top view shows the first spot. (_Next beta._)<!-- next-beta #736 -->
+   No marks on the ground are needed: a top view shows the first spot.
 3. With all of it green, stand still and press **Turned round: measure the
    second way**: 10 s more.
 
@@ -100,13 +100,6 @@ spot, and the **green zone** is the room it has, long and narrow. The line
 under it says the same in words. The
 [tractor's roll zero](/steering/roll-zero/#the-spot-in-a-top-view) has the same
 view, with the wheels drawn.
-
-:::note[Next beta]
-<!-- next-beta #736 -->
-
-Not in the beta of 22 December 2026: it comes with the next one. That beta has
-no top view, and takes the second way within 50 cm across and 5 m along.
-:::
 
 - A way is refused, with a message saying why, when the implement's GPS is not
   RTK fixed or sends no roll, has no dual heading, moves or turns, goes silent

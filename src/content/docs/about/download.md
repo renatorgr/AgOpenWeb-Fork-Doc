@@ -16,7 +16,7 @@ from GitHub.
 - It is built by hand, not on a schedule, usually once the changes in it have
   had a clean night of simulated jobs.
 - Its page on GitHub lists the changes (pull requests) that came in since the
-  beta before it. (_Next beta._)<!-- next-beta #745 -->
+  beta before it.
 
 ## Do these pages match your beta?
 
@@ -59,12 +59,6 @@ the new app's folder as above.
 
 ### Opening by itself when the tablet is switched on
 
-:::note[Next beta]
-<!-- next-beta #748 -->
-
-Not in the beta of 22 December 2026: it comes with the next one.
-:::
-
 Only in the fork's Android app, and off at first: **File / Application Menu ›
 App Settings › Start with the Tablet**. AgOpenWeb then opens a little after
 Android's home screen does. If the tablet has a PIN or a pattern, it opens
@@ -91,10 +85,8 @@ From Android 10 the tablet must also let the app open its window:
 Switching the tablet itself on when the charger gets power is up to the
 tablet: not every maker offers it.
 
-:::caution[Not tried on a tablet yet]
-The button and its messages have been tested, but nobody has restarted a real
-tablet with it yet.
-:::
+Seen working on a Samsung Galaxy Tab S7 FE on 24 December 2026. It opened, but
+took a while: give it time.
 
 ### On a Mac
 
@@ -111,20 +103,17 @@ settings are kept apart from the program, so they stay.
 
 ### Check for Updates
 
-:::note[Next beta]
-<!-- next-beta #746 -->
-
-Not in the beta of 22 December 2026: it comes with the next one. In that beta
-**Check for Updates** opens the official app's releases. Do not update from
-there: you would get the official app.
-:::
-
 **File / Application Menu › Help › Check for Updates** asks GitHub about this
 fork's beta and answers under the button. It needs internet, and it installs
 nothing by itself.
 
+In the betas up to 22 December 2026 this button opens the official app's
+releases instead. Do not update one of those from there, you would get the
+official app: take the new one from
+[this fork's beta page](https://github.com/renatorgr/AgOpenWeb/releases/tag/beta).
+
 AgOpenWeb also asks by itself, 10 seconds after it starts and while it runs,
-once every 6 hours. (_Next beta._)<!-- next-beta #751 --> When there is a newer beta:
+once every 6 hours. When there is a newer beta:
 
 - a **green dot** shows on the File menu's button, on **Help** and on **Check
   for Updates**, until you have updated;

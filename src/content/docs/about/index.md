@@ -38,7 +38,6 @@ version too. These pages only say what is added or done differently.
 - On Android it is an app of its own, installed beside the official app, with
   its own folder: see [On Android](/about/download/#on-android). It can open
   [by itself when the tablet is switched on](/about/download/#opening-by-itself-when-the-tablet-is-switched-on).
-  (_Next beta._)<!-- next-beta #748 -->
 - Its icon is the AgOpenWeb logo with its pin in red, so it stands apart from
   the official app's beside it, on every system.
 - While it starts, the desktop window, the Android app and the iPad app show

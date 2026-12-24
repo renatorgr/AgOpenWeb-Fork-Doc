@@ -25,7 +25,7 @@ GPS is not heard**).
    other's mark. The step shows how far the tractor is turned, on a bar from
    20° left to 20° right of turned round, green within 5°, and how far the rear
    axle is from its first spot, green within 15 cm across and 25 cm along. A
-   [top view](#the-spot-in-a-top-view) shows the marks and the wheels. (_Next beta._)<!-- next-beta #736 -->
+   [top view](#the-spot-in-a-top-view) shows the marks and the wheels.
 3. With all of it green, stand still and press **Turned round: measure the
    second way**: 10 s more.
 
@@ -64,14 +64,6 @@ the zero kept._
   [calibration history](/steering/calibration-history/).
 
 ## The spot in a top view
-
-:::note[Next beta]
-<!-- next-beta #736 -->
-
-Not in the beta of 22 December 2026: it comes with the next one. That beta has
-no top view, and takes the second way within 50 cm across and 1 m along: put
-the wheels on the marks as well as you can.
-:::
 
 After the first way, a drawing under the spot's line shows where to stop. It is
 the driver's own view: the tractor always points up, and the marks lie where

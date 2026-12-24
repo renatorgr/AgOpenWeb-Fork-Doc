@@ -233,12 +233,6 @@ Fork Extras: **Diagnostics line (FPS, LINK, CTRL)**.
 
 ## Distance to the RTK base
 
-:::note[Next beta]
-<!-- next-beta #737 -->
-
-Not in the beta of 22 December 2026: it comes with the next one.
-:::
-
 The app says how far away the RTK base is, in two places:
 
 - **Tap the fix** on the status bar: the **Base** line of the GPS card.
