@@ -15,6 +15,8 @@ from GitHub.
 - Its title says when it was built and from which commit.
 - It is built by hand, not on a schedule, usually once the changes in it have
   had a clean night of simulated jobs.
+- Its page on GitHub lists the changes (pull requests) that came in since the
+  beta before it. (_Next beta._)<!-- next-beta #745 -->
 
 ## Do these pages match your beta?
 
@@ -54,6 +56,45 @@ A fork app from the beta of 15 December 2026 or earlier took the official
 app's place (`com.agopenweb.android`). Uninstalling it deletes its folder with
 your fields and profiles, so copy that folder to a computer first, then into
 the new app's folder as above.
+
+### Opening by itself when the tablet is switched on
+
+:::note[Next beta]
+<!-- next-beta #748 -->
+
+Not in the beta of 22 December 2026: it comes with the next one.
+:::
+
+Only in the fork's Android app, and off at first: **File / Application Menu ›
+App Settings › Start with the Tablet**. AgOpenWeb then opens a little after
+Android's home screen does. If the tablet has a PIN or a pattern, it opens
+once you unlock it.
+
+It opens as when you tap its icon: no field open and AutoSteer off.
+
+From Android 10 the tablet must also let the app open its window:
+
+1. Press **Start with the Tablet**. Android's page for this opens by itself.
+2. Find **AgOpenWeb (fork)** in the list (from Android 11 it shows every app)
+   and allow it to **Display over other apps**. On a Samsung that is called
+   **Appear on top**.
+3. If that switch is greyed out, open Android's **Settings › Apps ›
+   AgOpenWeb (fork) › ⋮ › Allow restricted settings**, then try again. This
+   happens from Android 15 when the app was installed from a browser or a file
+   manager.
+4. Go back to AgOpenWeb. As long as the line under the button says **Not
+   working yet**, Android has not allowed it: **Allow in Android…** opens that
+   page again.
+
+![App Settings on the Android app: Units, System, and under This Tablet the button Start with the Tablet, on, beside Allow in Android…. In orange below: Not working yet: in Android, allow AgOpenWeb (fork) to display over other apps. Greyed out there? Android Settings, Apps, AgOpenWeb (fork), the three dots, Allow restricted settings, then try again](./img/start-with-tablet.png)
+
+Switching the tablet itself on when the charger gets power is up to the
+tablet: not every maker offers it.
+
+:::caution[Not tried on a tablet yet]
+The button and its messages have been tested, but nobody has restarted a real
+tablet with it yet.
+:::
 
 ### On a Mac
 
