@@ -106,7 +106,47 @@ screen in its browser, from the computer that runs it: see
 ## Keeping it up to date
 
 When a new beta is out, download it and install it the same way. The beta
-release on GitHub always holds the newest one.
+release on GitHub always holds the newest one. Your fields, jobs, profiles and
+settings are kept apart from the program, so they stay.
+
+### Check for Updates
+
+:::note[Next beta]
+<!-- next-beta #746 -->
+
+Not in the beta of 22 December 2026: it comes with the next one. In that beta
+**Check for Updates** opens the official app's releases. Do not update from
+there: you would get the official app.
+:::
+
+**File / Application Menu › Help › Check for Updates** asks GitHub about this
+fork's beta and answers under the button. It needs internet, it asks only when
+you press it, and it installs nothing by itself.
+
+| It says                                                                   | What to do                                                                                                |
+| ------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------- |
+| You have the latest beta                                                  | Nothing.                                                                                                  |
+| There is a newer beta                                                     | Update, as below.                                                                                         |
+| This build is newer than the beta                                         | Nothing: you run a build made after it.                                                                   |
+| The latest beta is from (date). This build could not be compared with it. | Look at the date. This is what a build of your own can say, or GitHub answered only half of the question. |
+| GitHub did not answer                                                     | Check that this device has internet, then press again.                                                    |
+
+How to update:
+
+- **Android**: press **Download**, open the downloaded file and tap **Update**.
+- **Windows**: press **Download**, close AgOpenWeb, extract the zip over the
+  folder it runs from and start it again. If it runs as a service, stop the
+  service first and start it after: in that folder, from an administrator
+  command prompt, `install-service.cmd -Action stop`, then
+  `install-service.cmd -Action start`.
+- **Linux**: press **Beta Page** and take the file for your computer.
+
+**Download** shows only on the device AgOpenWeb runs on. On a phone or tablet
+that only shows its screen there is nothing to install: update the device it
+runs on, then reload the page.
+
+**Help › GitHub Repository** opens this fork's repository too, not the
+official one.
 
 ## The branches
 
