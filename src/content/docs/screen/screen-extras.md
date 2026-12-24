@@ -236,22 +236,35 @@ Fork Extras: **Diagnostics line (FPS, LINK, CTRL)**.
 The app says how far away the RTK base is, in two places:
 
 - **Tap the fix** on the status bar: the **Base** line of the GPS card.
-- **Network IO**, the arrow on the GPS line: **Distance to base** in **System
-  Data**, by the correction age.
+- **Network IO**, the arrow on the GPS line: **RTK base** in **System Data**,
+  by the correction age.
 
-| The GPS card                                                                                                      | System Data                                                                                              |
-| ----------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------- |
-| ![The lower part of the GPS card: Fix RTK Fixed, Age 0.0, and the new line Base 13.1 km](./img/gps-card-base.png) | ![The Quality part of System Data, with Distance to base 13.1 km under HDOP](./img/system-data-base.png) |
+| The GPS card, corrections by NTRIP                                                                            | System Data, corrections by radio                                                                       |
+| ------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------- |
+| ![The lower part of the GPS card: Fix RTK Fixed, Age 0.0, and the line Base 13.1 km](./img/gps-card-base.png) | ![The Quality part of System Data, with RTK base 1.2 km (radio) under HDOP](./img/system-data-base.png) |
 
-_In the simulator, with a pretend base._
+_In the simulator, with pretend bases._
 
-- There is nothing to set: the base sends its own position in its NTRIP
-  corrections (RTCM message 1005 or 1006).
+:::note[Next beta]
+<!-- next-beta #752 -->
+
+The beta of 24 December 2026 shows the distance with NTRIP only: with
+corrections by radio it shows a dash. In System Data it calls the line
+**Distance to base**.
+:::
+
+- There is nothing to set: the base sends its own position in its corrections
+  (RTCM message 1005 or 1006).
 - **(virtual)** after the distance: the network works out a station near the
   tractor, so the distance says little.
-- A dash (—): NTRIP is not running, or the base does not send its position.
-  Corrections that reach the receiver by radio show a dash too, because the app
-  never sees them.
+- **(radio)** after the distance: the corrections come from a base of your own
+  by radio, on the steer module. The module shares them on the tractor's
+  network, and the app reads the base's position there. It needs this fork's
+  firmware of 12 December 2026 or newer on the steer module.
+- While NTRIP delivers, the distance is to NTRIP's base.
+- A dash (—): no corrections are heard, or the base does not send its position.
+  With a radio also when the firmware is older or the board is of another make,
+  and 15 seconds after the radio goes silent.
 - Not tried with a real base yet.
 - An installer's idea. This has no switch.
 
