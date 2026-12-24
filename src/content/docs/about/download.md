@@ -92,6 +92,49 @@ After that beta the app asks Android to be among the first to open, so its
 **Starting AgOpenWeb (fork)…** window should show sooner. How much sooner has
 not been measured yet. (_Next beta._)<!-- next-beta #754 -->
 
+### Closing it, and switching the computer off (Windows)
+
+:::note[Next beta]
+<!-- next-beta #757 -->
+
+Not in the beta of 24 December 2026: it comes with the next one. That beta
+asks Yes or No, as the official app does, and switches nothing off.
+:::
+
+Only in the app's own window on Windows, not in a browser.
+
+**Closing the window** asks what to do:
+
+- **Exit** saves and closes AgOpenWeb. The computer stays on.
+- **Switch Off the Computer** asks once more, then saves, closes and switches
+  the computer off. Not with AutoSteer on or the tractor moving: the button
+  says what to do first.
+- **Cancel** goes back.
+
+If the field or the settings could not be saved, the computer stays on and a
+box says to open AgOpenWeb again and check the field.
+
+![Three boxes. First, Exit AgOpenWeb?: Guidance stops, and other devices lose the web view, with the buttons Exit (The computer stays on), Switch Off the Computer (AgOpenWeb saves and closes first) and Cancel. Second, Switch off the computer?, with Back and a red Switch Off. Third, The power is gone: 47 s, When the count ends, AgOpenWeb saves the field, closes and switches this computer off, with one large button, Keep It On](./img/closing-box.png)
+
+**When the tractor's power goes**: on a tablet or laptop whose charger goes off
+with the ignition, the computer can switch itself off. It is off at first, and
+shown only on a computer with a battery: **File / Application Menu › App
+Settings › Switch Off When the Power Goes**.
+
+![App Settings, This Computer: the button Switch Off When the Power Goes, on, and under it: When the charger loses its power, AgOpenWeb counts down 60 s on the screen, saves, closes and switches this computer off. Keep It On stops the count. It never starts with AutoSteer on or the tractor moving](./img/switch-off-power-goes.png)
+
+- After 10 s without power, a 60 s count shows on the screen. Then it saves,
+  closes and switches off.
+- **Keep It On** leaves the computer on until the power has been back once. The
+  power coming back, AutoSteer on or the tractor moving stop the count too.
+
+:::caution[Not tried on Windows yet]
+Tried only in a test build on Linux, with a pretend power cut. The first times,
+stay by the computer and check that the field was saved.
+:::
+
+An installer's idea. On Android no app can switch the tablet off.
+
 ### On a Mac
 
 There is no fork build to download for a Mac: build it yourself (see

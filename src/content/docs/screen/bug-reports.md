@@ -64,6 +64,11 @@ GitHub login instead._
   dropped.
 - With [Implement GPS](/implements/implement-gps/) on, the last 5 minutes of
   its file.
+- **What an ISOBUS implement and the terminal said** to each other, in
+  `isobus/terminal.log`, up to about 10 MB, the newest kept. None of the
+  tractor's other messages. The log also says which part of an implement's
+  screens the terminal refused. Not tried with a real implement yet.
+  (_Next beta._)<!-- next-beta #758 -->
 
 Fork Extras: **Bug report: screenshot and field image**. Switched off: no Take
 Screenshot and the background image always in, as in the official app. Send
