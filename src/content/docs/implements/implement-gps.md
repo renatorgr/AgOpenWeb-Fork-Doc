@@ -207,6 +207,10 @@ implement works on the pass.
   pass at each U-turn.
 - The card shows how far the line is moved. With the option off, it shows how
   far it would move.
+- Tried on a side slope on 24 December 2026: more than 5 cm off the line for
+  10 % of the way instead of 39 %. But in the first 25 m after a U-turn the
+  drill is still swinging in, and the line can move the wrong way: see
+  [the test](/implements/implement-gps-results/#24-december-the-line-shift-off-and-on-on-a-side-slope).
 - To compare the two on a slope, drive with it off and then on: the day's file
   says which rows had it on (`line_steer`), and the app's log says each time
   it is switched.
