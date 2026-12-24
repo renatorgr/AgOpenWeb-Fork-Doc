@@ -120,8 +120,20 @@ there: you would get the official app.
 :::
 
 **File / Application Menu › Help › Check for Updates** asks GitHub about this
-fork's beta and answers under the button. It needs internet, it asks only when
-you press it, and it installs nothing by itself.
+fork's beta and answers under the button. It needs internet, and it installs
+nothing by itself.
+
+AgOpenWeb also asks by itself, 10 seconds after it starts and while it runs,
+once every 6 hours. (_Next beta._)<!-- next-beta #751 --> When there is a newer beta:
+
+- a **green dot** shows on the File menu's button, on **Help** and on **Check
+  for Updates**, until you have updated;
+- **Help** opens with the newer beta already there, with its **Download**.
+
+There is no sound and no message over the map, and with no internet it says
+nothing. A build you made yourself with changes of your own does not ask.
+
+![The left bar with a green dot on its first button, the File menu's, and beside it the File / Application Menu open, with a green dot on Help too](./img/newer-beta-dot.png)
 
 | It says                                                                   | What to do                                                                                                |
 | ------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------- |
@@ -131,9 +143,9 @@ you press it, and it installs nothing by itself.
 | The latest beta is from (date). This build could not be compared with it. | Look at the date. This is what a build of your own can say, or GitHub answered only half of the question. |
 | GitHub did not answer                                                     | Check that this device has internet, then press again.                                                    |
 
-![The Help panel after Check for Updates was pressed on an Android tablet: the buttons Documentation, GitHub Repository, Discussions / Forum and Check for Updates, and under them a box with There is a newer beta: 22 Dec 2026, 17:30. Open the downloaded file and tap Update. Your fields and settings stay. In the box the buttons Download and Beta Page. Last, YouTube Tutorials](./img/check-for-updates.png)
+![The Help panel on an Android tablet when there is a newer beta: the buttons Documentation, GitHub Repository, Discussions / Forum and Check for Updates, the last with a green dot, and under them a box with There is a newer beta: 22 Dec 2026, 17:30. Open the downloaded file and tap Update. Your fields and settings stay. In the box the buttons Download and Beta Page. Last, YouTube Tutorials](./img/check-for-updates.png)
 
-_An example: the answer in this picture was made up for it._
+_An example: GitHub's answer in these two pictures was made up for them._
 
 How to update:
 
