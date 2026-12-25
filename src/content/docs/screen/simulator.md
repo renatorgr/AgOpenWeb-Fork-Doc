@@ -2,7 +2,7 @@
 title: The simulator
 description: The simulator's 10x runs time ten times faster, so a field is worked in a tenth of the time with the same U-turns and sections; a Bench button for bench tests.
 sidebar:
-  order: 6
+  order: 7
 ---
 
 The official [Simulator](https://docs.agopenweb.org/software/simulator/) page

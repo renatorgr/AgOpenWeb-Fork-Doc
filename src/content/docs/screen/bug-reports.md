@@ -2,7 +2,7 @@
 title: Bug reports
 description: A bug report about this fork goes to this fork, not to the official maintainers. Screenshots, smaller reports, and what the log adds.
 sidebar:
-  order: 4
+  order: 5
 ---
 
 The official app's **Send Report** goes to the **official** maintainers, as an
@@ -97,6 +97,9 @@ So this fork can keep the whole day, once its extra is switched on:
   is written with under 512 MB free on the disk.
 - A file attached that would make the report larger than the 50 MB the report
   service takes is refused.
+
+The days kept can be looked at again in the app: see
+[Replay a day](/screen/replay-a-day/) (_Next beta._)<!-- next-beta #767 -->.
 
 Fork Extras: **Whole day's logs kept, and sent with a report** (off at first
 since 19 December 2026: a whole day of your GPS positions kept on your

@@ -129,6 +129,8 @@ view, with the wheels drawn.
   bar over the tractor's green one, with its number under them. It is the roll
   as used, after its **Zero roll**, and + is right side down. It goes away when
   the implement's GPS stops for 2 s or Implement GPS is off.
+- The day can be looked at again in the app, pass by pass: see
+  [Replay a day](/screen/replay-a-day/) (_Next beta._)<!-- next-beta #767 -->.
 - One row per position in `ImplementGps/ImplementGps_<date>.csv` in the data
   folder, about 10 MB an hour. The app never deletes these files. Its column
   `tractor_checks` says if the tractor's fix was good (`ok`) or its RTK
