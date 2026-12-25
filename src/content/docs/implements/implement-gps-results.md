@@ -325,6 +325,10 @@ of each pass, a move round an obstacle and a bump._
 - The second drive over a pass ran on opened ground, and there the drill
   followed only 56 to 95 % of the tractor's move. On three of the five lines
   the option was on in that second drive.
+- On that opened ground the drill ran to the left nearly as much as on the
+  first drive: 0.5 cm less (± 0.2 cm), with the tractor in the same place (16
+  passes, without line C-D). The discs partly followed the slots of the first
+  drive, so this does not tell how the drill runs on worked ground.
 - On the first two passes (line C-D, option on) the tractor's roll read 0.3 to
   1.6° less than later on the same ground: its board was adjusted after them.
   Without that line the result holds: over 5 cm for 9 % of the way instead of
