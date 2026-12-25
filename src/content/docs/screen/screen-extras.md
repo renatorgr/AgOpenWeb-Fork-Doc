@@ -84,6 +84,12 @@ Remaining… Reset trip):
   sections on, so it reads 0 with every section off and half with half the
   boom on. The official Rate is the whole implement, even with nothing being
   worked.
+  - It no longer jumps with every bump: Rate is the ground those sections worked
+    over the last 30 s of work. Stops and turns are left out of it. After 5 s
+    with nothing worked it reads 0, and it is right again at once on the next
+    pass. A real change, such as another gear, takes 30 s to show whole. In a
+    job's first 2 minutes, Time left uses the speed of the last 30 s too.
+    (_Next beta._)<!-- next-beta #766 -->
 - **Ground left and time left**: Remaining is the ground inside the field still
   to paint, and Time left is that ground at the job's own pace, shown in a Pace
   row. The official Remaining is the boundary less the area worked, and its
@@ -168,6 +174,10 @@ open in the app can be changed too. The screen then says, for example,
 _2026-12-16: work type Seeding_, and the jobs list and **Resume Job** show the
 new type. A save that fails says _The work type of … could not be changed_ and
 why. The same box still gives a new job its work type at **Start New Job**.
+
+Two more buttons there open what was done in the job picked: the
+[job report and the treatment record](/screen/job-records/)
+(_Next beta._)<!-- next-beta #763 -->.
 
 ![Fields and Jobs on the Demo field: the job 2026-12-16, started without a work type, is picked in the Jobs list, Seeding is typed in the Work Type box, and the Set on Job button beside the box can be pressed](./img/fields-jobs-set-on-job.png)
 

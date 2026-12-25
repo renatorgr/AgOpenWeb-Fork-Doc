@@ -2,7 +2,7 @@
 title: Bug reports
 description: A bug report about this fork goes to this fork, not to the official maintainers. Screenshots, smaller reports, and what the log adds.
 sidebar:
-  order: 3
+  order: 4
 ---
 
 The official app's **Send Report** goes to the **official** maintainers, as an
@@ -69,6 +69,11 @@ GitHub login instead._
   tractor's other messages. The log also says which part of an implement's
   screens the terminal refused. Not tried with a real implement yet.
   (_Next beta._)<!-- next-beta #758 -->
+- **The boards' own lines**, as `[Board] …` in the log: what the steer module,
+  the sprayer or the seed drill module wrote in its own log, and when it started
+  again. A board keeps only its last lines, and loses them at a restart. It
+  needs the boards' firmware of 25 December 2026 or later, and has not been tried with real
+  boards yet. (_Next beta._)<!-- next-beta #765 -->
 
 Fork Extras: **Bug report: screenshot and field image**. Switched off: no Take
 Screenshot and the background image always in, as in the official app. Send

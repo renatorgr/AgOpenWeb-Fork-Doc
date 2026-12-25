@@ -2,7 +2,7 @@
 title: Guided hand tests
 description: Load a list of tests to do by hand, and the app shows each step, records how it went, and can set up the field, the profiles and the simulator for you.
 sidebar:
-  order: 4
+  order: 5
 ---
 
 Some changes can only be checked by hand: on the tractor, on the bench, in the

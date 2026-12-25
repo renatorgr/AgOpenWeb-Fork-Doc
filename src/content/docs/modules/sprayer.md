@@ -41,6 +41,47 @@ The official project would rather handle sprayer data the ISOBUS way, so the
 readout lives in this fork for now
 ([official issue #390](https://github.com/AgOpenGPS-Official/AgOpenWeb/issues/390)).
 
+## The tank: what is left and where it runs out
+
+:::note[Next beta]
+<!-- next-beta #764 -->
+
+Not in the beta of 24 December 2026: it comes with the next one.
+:::
+
+Give the tank its size and the app tells you how far it goes. It works with or
+without a sprayer module, and nothing of it shows until the size is given.
+
+1. **Once:** open Configure Tool… › Tool › Type › **Sprayer Tank…** and fill in
+   the tank's size, the litres the pump can't reach and the planned L/ha. They
+   are saved with the tool profile, so each sprayer has its own tank.
+2. **At each fill:** tap the tank's level, over the section buttons, then **Tank
+   Full**. When it is not filled to the top, type the litres in it and tap
+   **Set**.
+3. **While you spray:** the level says the litres left and the hectares they do.
+   When the tank runs out on this pass, it also says in how many metres, and a
+   red bar across the pass shows the place.
+
+![The Sprayer Tank panel: ≈ 10 L left of 600 L, enough for 0.05 ha at 200 L/ha, the button Tank Full (600 L), a box for the litres in the tank now with Set, Take the Ring Off, and the settings Tank size 600 L, Pump can't reach 10 L, Planned 200 L/ha](./img/sprayer-tank-panel.png)
+
+![The map with the tractor in the middle of a pass and a short red bar across the same pass further on, where the tank runs out](./img/sprayer-tank-runs-out.png)
+
+- **How it counts:** the litres the sprayer module's flow meter counts. With no
+  module, or one that does not count, it is the ground sprayed times the planned
+  L/ha, shown with ≈.
+- **It tells you once a tank:** at the start of a pass, that the tank does this
+  pass but not the next, or that it runs out on this one; when a tenth is left;
+  and when it is empty by the count.
+- **After a refill**, a blue ring on the map marks where you stopped spraying. It
+  goes when you spray on from there, or with **Take the Ring Off**.
+- The count is kept when AgOpenWeb closes.
+- It only tells you. The sections, the module and the steering are not touched.
+
+:::caution[Not tried in the field yet]
+It has been tried in the simulator and with a pretend module only. Check it against the
+tank's own level for the first fills.
+:::
+
 :::note[Rate control]
 The readout shows and warns. It does not regulate the rate: that is for a rate
 controller.
