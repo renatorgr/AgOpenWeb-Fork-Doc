@@ -1,6 +1,6 @@
 ---
 title: Field tools
-description: Move a field drawn on a photo onto the ground, make a headland along the passes, see what is left to paint in an area, and closing a field safely.
+description: Move a field drawn on a photo onto the ground, make a headland along the passes, see what is left to paint in an area or paint it by hand, and closing a field safely.
 sidebar:
   order: 5
 ---
@@ -52,6 +52,37 @@ one to close it.
 - It does not start while another drawing is on the map (an AB line, a
   boundary, a headland, a track edit, an obstacle): a message says to finish or
   cancel that one first.
+
+### Paint or erase it by hand
+
+:::note[Next beta]
+<!-- next-beta #761 -->
+
+Not in the beta of 24 December 2026: it comes with the next one.
+:::
+
+The painting is not always what was done: a work switch that let go leaves a
+strip unpainted, or a pass is painted with the implement lifted. The same panel
+puts it right, without closing the field:
+
+![A field on the map painted in green, with one strip in the middle left unpainted. A dashed outline as wide as the implement is over that strip. The Selected area panel says In the field 318 m², Unpainted 315 m² (99%), and has the buttons Draw again, Draw a strip, Mark painted, Erase paint and Close](./img/paint-strip-missed.png)
+
+| Button           | What it does                                                                                                     |
+| ---------------- | ---------------------------------------------------------------------------------------------------------------- |
+| **Draw a strip** | Two taps on the map, one at each end: a strip as wide as the implement. Made for a pass that was not painted.    |
+| **Mark painted** | Paints the area selected, up to the field's boundary and not over its obstacles.                                 |
+| **Erase paint**  | Takes the painting off the area selected, on the map and in the job. It asks first.                              |
+| **Undo**         | Takes the last change back, and says which: _Undo: painted 315 m²_. It goes away once something else is painted. |
+
+![The same strip after Mark painted: it is green as the rest, Unpainted says 0 m² (0%), and a new button says Undo: painted 315 m²](./img/paint-strip-marked.png)
+
+- **Worked** and **Remaining** follow at once. Ground painted by hand does not
+  count as work done now, so the job's pace and **Time left** are not thrown
+  off by it.
+- What is marked painted counts as worked for the U-turns and the way through
+  the headland, and for the sections that go off over worked ground. So only
+  mark what was really done.
+- Areas under 0.1 ha are in m².
 
 ## Closing a field
 
