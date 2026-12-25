@@ -218,7 +218,9 @@ implement works on the pass.
 - The card shows how far the line is moved. With the option off, it shows how
   far it would move.
 - Tried on a side slope on 24 December 2026: more than 5 cm off the line for
-  10 % of the way instead of 39 %, after the first 25 m of each pass: see
+  10 % of the way instead of 39 %, after the first 25 m of each pass, by the
+  drill's own GPS. If the drill's place is measured 3 cm wrong, which is still
+  being checked, the gain is much smaller: see
   [the test](/implements/implement-gps-results/#24-december-the-line-shift-off-and-on-on-a-side-slope).
 - To compare the two on a slope, drive with it off and then on: the day's file
   says which rows had it on (`line_steer`), and the app's log says each time
