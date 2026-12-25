@@ -299,7 +299,7 @@ Fork Extras: **Web cards**.
 
 ## Long curves on an older PC
 
-With a boundary curve and its extra guidelines, the map drew 7 frames a second
+With a boundary curve and its extra guidelines, the map was drawn at 7 Hz
 on an older PC, and the screen froze. Long lines are now drawn with only the
 points that show, and a guideline that doesn't enter the field is not drawn.
 One that crosses only a narrow strip of the field is drawn.

@@ -278,7 +278,7 @@ drill's.
 - With all the satellite systems on, about half of the messages arrived
   broken, 10 m from the base: too much data for the radio as it was set.
 - With only three RTCM messages left (1005, 1074 and 1094: the base's place,
-  GPS and Galileo, 389 bytes a second in all) the errors stopped: 0 or 1.
+  GPS and Galileo, 389 bytes/s in all) the errors stopped: 0 or 1.
 - The drill's F9P receiver still had no RTK then, with whole messages
   arriving. It got it after the same messages were also switched off on the
   base's USB port. The tractor's UM982 did not mind.

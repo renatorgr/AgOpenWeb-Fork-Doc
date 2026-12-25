@@ -198,7 +198,7 @@ zero learned either way leaves the tractor beside its line the other way.
   steering while the work switch says in work. It needs the work switch set in
   the same tab.
 - The work switch must say the other thing for 0.5 s first, then the angle
-  eases in or out at 1° a second. AutoSteer engaged in work adds it at once.
+  eases in or out at 1°/s. AutoSteer engaged in work adds it at once.
 
 Smart WAS learns both, telling the samples apart by the work switch:
 

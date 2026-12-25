@@ -31,7 +31,7 @@ finds:
 | One antenna or two                           | the receiver sends a heading, or not |
 | The IMU: TM171, BNO085 or LSM6DSK320X        | listens at start-up                  |
 | Which way the IMU turns                      | the first turns, against the GPS     |
-| AgOpenWeb or AgOpenGPS                       | their hello, every second            |
+| AgOpenWeb or AgOpenGPS                       | their hello, at 1 Hz                 |
 | A XIAO or a second F9P on the GPS2 port      | listens to the port                  |
 | A Keya motor, a wheel IMU node               | the first message on the CAN bus     |
 
@@ -117,7 +117,7 @@ A test, off until you press **Switch on**. It looks at whether the IMU's
 accelerometer can tell if the tractor drove off **forwards or in reverse**. It
 only measures: it steers nothing and sends nothing to the app.
 
-![The Start direction test card switched on, after four pretend starts: Test on, ready: drive off; IMU data 25 a second; Starts measured 4, along the IMU's forward axis 3, against it 1, can't tell 0; Against the antennas all 4 the same way as the antennas; the last start's numbers; and the Switch off button](./img/fw-start-direction.png)
+![The Start direction test card switched on, after four pretend starts: Test on, ready: drive off; IMU data at 25 Hz; Starts measured 4, along the IMU's forward axis 3, against it 1, can't tell 0; Against the antennas all 4 the same way as the antennas; the last start's numbers; and the Switch off button](./img/fw-start-direction.png)
 
 _In the simulator, with pretend starts._
 
@@ -161,7 +161,7 @@ chosen in Settings, and to the tractor only once it hears something on the bus.
   card: not one frame since start-up, and what to try: the ignition, CAN H and
   CAN L swapped, the next plug
   ([Find the plug](/modules/wheel-angle/#find-the-plug)).
-- **CAN bus**: frames a second, how many identifiers, the Keya, the wheel IMU
+- **CAN bus**: the rate of the frames in Hz, how many identifiers, the Keya, the wheel IMU
   node.
 - **CAN monitor**: every identifier heard (up to 64), how often and its last
   bytes. **Pause**, a filter, and **Save the table (CSV)**.

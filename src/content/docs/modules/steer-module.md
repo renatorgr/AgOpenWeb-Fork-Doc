@@ -67,7 +67,7 @@ module), with an orange band along the top, and the Status tab opens with
 _In the [module page simulator](https://renatorgr.github.io/Boards/teensy/),
 with a dual F9P and a TM171, in its light theme._
 
-- It sends its positions to UDP 9990, ten a second, with its **WORK** input at
+- It sends its positions to UDP 9990 at 10 Hz, with its **WORK** input at
   the end of each.
 - It sends nothing to the app's port 9999 and **never steers**.
 - This fork reads port 9990 in **Network IO › Implement GPS**.

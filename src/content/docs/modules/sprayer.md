@@ -36,7 +36,7 @@ The settings (target rate, nozzles, pressure limits, flow tolerance) are on the
 **module's own web page**, not in AgOpenWeb. The section widths stay in
 AgOpenWeb (Configure Tool… › Tool › Sections).
 
-The module sends PGN 160 once a second, and PGN 161 with ISOBUS process data.
+The module sends PGN 160 at 1 Hz, and PGN 161 with ISOBUS process data.
 The official project would rather handle sprayer data the ISOBUS way, so the
 readout lives in this fork for now
 ([official issue #390](https://github.com/AgOpenGPS-Official/AgOpenWeb/issues/390)).
