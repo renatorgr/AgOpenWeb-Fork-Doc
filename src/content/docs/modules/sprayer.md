@@ -1,6 +1,6 @@
 ---
 title: Sprayer module
-description: Sprayer_ESP32 runs the sprayer's section valves over Wi-Fi and measures boom pressure and flow; this fork shows them, with alarms, in a strip above the section buttons.
+description: Sprayer_ESP32 runs the sprayer's section valves over Wi-Fi and measures boom pressure and flow; this fork shows them, with alarms, in a box above the section buttons.
 sidebar:
   order: 5
 ---
@@ -21,7 +21,7 @@ Try its page in the [simulator](https://renatorgr.github.io/Boards/sprayer/).
 
 ## The sprayer readout in this fork
 
-While a sprayer module is sending data, a strip above the section buttons
+While a sprayer module is sending data, a box above the section buttons
 shows:
 
 - the pressure (bar), the flow (L/min), the actual rate (L/ha), and one small
@@ -40,6 +40,28 @@ The module sends PGN 160 once a second, and PGN 161 with ISOBUS process data.
 The official project would rather handle sprayer data the ISOBUS way, so the
 readout lives in this fork for now
 ([official issue #390](https://github.com/AgOpenGPS-Official/AgOpenWeb/issues/390)).
+
+### All in one box
+
+:::note[Next beta]
+<!-- next-beta #768 -->
+
+Not in the beta of 24 December 2026: there the readings take two rows, and in an
+alarm the whole strip goes red.
+:::
+
+Everything of the sprayer is on one line: the readings, with the target beside
+the L/ha, the section squares, the pressure to set, and what is left in
+[the tank](#the-tank-what-is-left-and-where-it-runs-out). With no tank filled, it
+shows the litres sprayed instead.
+
+![The sprayer's box four times, one under the other. Without an alarm: 3.2 bar, 12.4 L/min, 204 / 200 L/ha, five green squares, set 3.1 bar, Tank ≈ 401 L, 1.34 ha. Low pressure: a red frame, and only 0.8 bar Low pressure is red. Two alarms: 0.8 bar Low pressure and 6.1 L/min Flow too low are red. No data: No data from the sprayer in red first, and the last readings in grey](./img/sprayer-box.png)
+
+_Made-up readings, in the simulator._
+
+In an alarm, only the reading that is wrong is red, with the reason beside it,
+and the box gets a red frame. Two alarms mark two readings. When the module stops
+sending, that is said first and the last readings turn grey.
 
 ## The tank: what is left and where it runs out
 

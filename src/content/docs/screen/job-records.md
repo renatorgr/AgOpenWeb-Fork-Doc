@@ -19,10 +19,7 @@ In **Fields and Jobs**, pick a field and one of its jobs. Two buttons under
 
 ## Job Report
 
-![The Job Report of a spraying job in the simulator: Ground worked 1.02 ha, Work time 0:11, Pace 5.6 ha/h, Driven 1.45 km, U-turns 6, RTK fixed 100 %, AutoSteer on 96 %, AutoSteer off 1 times, and under Why AutoSteer went off: By the operator, × 1. At the bottom the button Save to the Job's Folder](./img/job-report.png)
-
-_From the simulator at 10x. Work time counts the simulator's time and Moving
-the real one, so here the two are far apart._
+![The Job Report of a spraying job in the simulator: Ground worked 1.02 ha, Work time 0:11, Pace 5.6 ha/h, Driven 1.45 km, U-turns 6, RTK fixed 100 %, AutoSteer on 99 %, AutoSteer off 1 time, and under Why AutoSteer went off: By the operator, × 1. At the bottom the button Save to the Job's Folder](./img/job-report.png)
 
 | Row                                   | What it says                                                                                                    |
 | ------------------------------------- | --------------------------------------------------------------------------------------------------------------- |
