@@ -37,7 +37,7 @@ the real one, so here the two are far apart._
 | First and last move                   | When the work started and ended                                                                                 |
 
 - It counts while the job is open, and goes on from there when the job is
-  opened again. A job done before this beta has only what the app already kept.
+  opened again. A job worked with an older version has only what it kept.
 - **Save to the Job's Folder** writes the same as text, in `report.txt` beside
   the job's other files, to keep or to send on.
 
