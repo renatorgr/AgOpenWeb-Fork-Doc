@@ -465,15 +465,25 @@ right._
   on curves alike. That is more than on the days before (0.7 to 1.0 cm).
 - With no roll, 3.0 cm to the left, both ways: the same as before, with new roll
   zeros. See [Is the 3 cm real?](#is-the-3-cm-real).
-- On the steepest line, with the option off, the drill ran 21 cm downhill of its
-  line one way and 15 cm the other. 9 and 6 cm of that were the tractor's own
-  distance from its line, which **Move the line so the implement stays on it** does
-  not correct.
+- With the option off, this is how far the drill ran off its line, 7 cm on average.
+  It is the slip, the tractor's own distance from its line, and on the curve
+  about 5 cm that a trailed drill runs inside the bend:
+
+  | Line               | One way    | The other way |
+  | ------------------ | ---------- | ------------- |
+  | Straight, 0 to 3 % | 3 cm left  | 6 cm left     |
+  | Straight, 7 to 8 % | 5 cm right | 8 cm left     |
+  | S-bend, 4 to 9 %   | 1 cm right | 10 cm left    |
+  | Curve, 9 to 12 %   | 16 cm left | 9 cm right    |
+
+- On the steepest line, the curve, 9 and 6 cm of it were the tractor's own distance
+  from its line, which **Move the line so the implement stays on it** does not
+  correct.
 - **This is no test of the option.** By the app's own reading it held the drill
   within 1 cm of its line on 7 of 8 passes. But that reading had the wrong roll
-  zero, so the drill was really about 10 cm to the right. For off against on, the
-  test of [24 December](#24-december-the-line-shift-off-and-on-on-a-side-slope)
-  stands.
+  zero: the drill was really 7 to 11 cm to the right of its line on seven passes,
+  and 1 cm on the other. For off against on, the test of
+  [24 December](#24-december-the-line-shift-off-and-on-on-a-side-slope) stands.
 
 ### Settling after the U-turn
 
