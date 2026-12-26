@@ -51,6 +51,21 @@ is on.
   level ground and zero the roll. Use Invert roll when the roll shown leans to
   the wrong side on a slope.
 
+**Zero roll (on level ground)** asks first, with the zero as it is and as it would
+be. Nothing changes until **Confirm**. While the implement moves, or with its GPS
+not heard, it is refused and the zero stays.
+
+![The question Zero the implement's roll? Only with the implement standing still on level ground: the roll it reads now becomes level. The zero goes from 0.00° to 0.41°. Below, the buttons Cancel and Confirm](./img/implement-roll-zero-asks.png)
+
+:::note[Next beta]
+<!-- next-beta #784 -->
+
+Not in the beta of 26 December 2026: it comes with the next one. There, one touch
+on the button changes the zero at once, without a word: keep your finger off it when
+you scroll the card. It
+[happened in a test](/implements/implement-gps-results/#26-december-slope-and-settling-each-pass-driven-once).
+:::
+
 The card then shows what is heard (the fix, the rate, the satellites, the
 correction age), whether each position was paired with the tractor's position
 of the same instant, and where the working centre is against the model.

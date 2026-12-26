@@ -28,7 +28,8 @@ For each vehicle profile, one line per run:
   samples in work and the angle before;
 - the implement's
   [roll zero by turning round](/implements/implement-gps/#zero-the-roll-without-level-ground),
-  each way;
+  each way, and its **Zero roll (on level ground)**
+  (_Next beta._)<!-- next-beta #784 -->;
 - the tractor's [roll zero by turning round](/steering/roll-zero/), each way.
 
 A run stopped part way keeps what it had measured.

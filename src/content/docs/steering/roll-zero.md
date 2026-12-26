@@ -124,6 +124,11 @@ _In the app, with a test sender playing the tractor's receiver._
 Roll) take the zero from the roll of the last second, as the receiver or the
 IMU sent it:
 
+- They ask first, with the zero as it is and as it would be, and nothing changes
+  until **Confirm** (_Next beta._)<!-- next-beta #788 -->. **Remove Offset**, under
+  Zero Now, asks too.
+- While the tractor moves they are refused, and the message says _Stop the tractor
+  first_ (_Next beta._)<!-- next-beta #788 -->.
 - Pressed twice, they give the same zero.
 - With no roll heard in the last second, they are refused and nothing changes.
 - Each one goes in the [calibration history](/steering/calibration-history/).

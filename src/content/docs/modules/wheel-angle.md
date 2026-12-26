@@ -200,7 +200,8 @@ disturbs what is there (Fendt One's K-Bus has 500).
    wheels.
 4. In the app: Steer Switch on **Button**, Proportional Gain 15, Max Limit 254,
    Min To Move 5 (that firmware's own advice), and **Zero WAS** with the wheels
-   straight. Set the Counts per Degree until the angle on the screen is the
+   straight, which asks before it changes anything
+   (_Next beta._)<!-- next-beta #788 -->. Set the Counts per Degree until the angle on the screen is the
    wheels' own, as with a WAS.
 
 Even with a brand chosen, the module sends nothing until it hears something on
