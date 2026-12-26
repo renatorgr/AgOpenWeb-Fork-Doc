@@ -85,22 +85,26 @@ _In the simulator: 8 sections of 4 m, two of them off._
 On the tool side of **Vehicle & Tool**, above the name box, the list **New
 tool: choose the implement…** names a new tool for you:
 
-![The Vehicle & Tool card. On the tool side, under Configure Tool…, the list is on Manure spreader, one axle, and the name box below it reads Manure spreader. At the bottom: Change the name if you like, then New](./img/new-tool-by-implement.png)
+![The Vehicle & Tool card. On the tool side, the button reads Create and Configure…, the list under it is on Manure spreader, one axle, and the name box below reads Manure spreader. At the bottom: Change the name if you like, then New, or Create and Configure](./img/new-tool-by-implement.png)
 
 1. Choose the implement. Its name goes in the name box: change it if you like.
    A name a tool has already gets a number (**Manure spreader 2**), and a name
    you typed before choosing is kept.
-2. Press **New**. The profile is made with that implement's picture on the map
-   and its tool type (Front Fixed, Rear Fixed, TBT or Trailing).
-3. Set its width, sections and hitch in **Configure Tool…**. It starts with the
-   app's first values: offset 0, overlap 0 and one section of 1 m. Nothing comes
-   from the tool in use.
+2. Press **Create and Configure…**: with an implement chosen, that is what
+   **Configure Tool…** reads. The profile is made with that implement's picture
+   on the map and its tool type (Front Fixed, Rear Fixed, TBT or Trailing), and
+   its own page opens. **New** makes the same profile and stays on this card.
+3. Set its width, sections and hitch on that page. It starts with the app's
+   first values: offset 0, overlap 0 and one section of 1 m. Nothing comes from
+   the tool in use.
 
 :::note[Next beta]
-<!-- next-beta #781 -->
+<!-- next-beta #781 #789 -->
 
-Not in the beta of 26 December 2026: it comes with the next one. There, the new
-tool copies every measure of the tool in use, so check its offset and overlap too.
+Not in the beta of 26 December 2026: it comes with the next one. There, press
+**New** first and **Configure Tool…** after it: pressed before, it opens the page
+of the tool in the list above. The new tool also copies every measure of the
+tool in use, so check its offset and overlap too.
 :::
 
 - The list has only what fits the vehicle in use: a combine gets its two
