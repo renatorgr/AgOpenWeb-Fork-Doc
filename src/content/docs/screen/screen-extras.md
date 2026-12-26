@@ -160,6 +160,10 @@ purpose. It never asks while AutoSteer is on, so the line never moves under
 the tractor. Kept, the line is saved with this implement's width and not asked
 about again.
 
+A line left for another one keeps the pass and the nudge it was driven on
+(_Next beta._)<!-- next-beta #774 -->. Before, a nudge made after the last save
+was lost when another line was chosen.
+
 ## Resume Job shows the work type
 
 Each job in **Resume Job** shows its work type (spraying, seeding…) under its

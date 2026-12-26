@@ -88,6 +88,38 @@ A test can ask the app to prepare it first. **Prepare** then, in order:
 for the tests. Nothing is changed while AutoSteer is on or the real tractor
 moves. **I'll Set It Up** skips this, and you set it up yourself.
 
+## A pass the app follows
+
+:::note[Next beta]
+<!-- next-beta #776 -->
+
+Not in the beta of 24 December 2026: it comes with the next one.
+:::
+
+A test that measures something on a pass is spoilt by small things: an option
+left as it was, the implement lowered too soon, the U-turn to the wrong side.
+When the test's step names the pass and the settings it needs, a coloured box at
+the top of the window says what to do next, also with the window folded:
+
+- **Before the pass:** a setting to put right, and how far away the pass is and
+  on which side.
+- **On the pass:** AutoSteer off or no RTK, when to lower the implement (not while
+  it is still turned more than 15° to the tractor), where to lift it, and a U-turn
+  planned to the wrong side.
+- **At its end:** whether the pass is good, or does not count and why.
+
+What to do now also comes once as a message with a sound.
+
+**A pass counts** when its whole measured part was driven within 1 m of it, with
+AutoSteer on, RTK fixed, the settings as asked, and the implement lowered in its
+place and kept down. The app then marks the step by itself and shows the next one,
+so your hands stay on the wheel. At the end it says which passes are still to be
+driven.
+
+The app **only looks**. It lowers and lifts nothing, steers nothing and changes no
+setting. It knows that the implement is in work from the work switch, or from the
+sections when there is none.
+
 ## Results and the pack format
 
 Results are kept in `HandTests/results.jsonl` in the data folder, one line per
