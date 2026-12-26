@@ -5,12 +5,12 @@ sidebar:
   order: 8
 ---
 
-<!-- results-up-to: 2026-12-24 -->
+<!-- results-up-to: 2026-12-26 -->
 
 Results from a 3 m trailed no-till seed drill with its own GPS, set up as on
 [A GPS on a trailed implement](/implements/implement-gps/). Eight days of
-sowing on sloping fields, from 3 to 16 December 2026, and a slope test on 23
-and 24 December, with the line shift off and on over the same passes.
+sowing on sloping fields, from 3 to 16 December 2026, and slope tests on 23, 24
+and 26 December, with the line shift off and on.
 
 - **Without**: what was measured, the drill's real place against where
   AgOpenWeb's trailer model puts it.
@@ -375,12 +375,13 @@ This is how far the drill ran off its pass there because of the slide, after the
 
 A slide down the slope changes side with the way driven. These 3 cm do not:
 the drill reads left of the model both ways, on every day measured (1.7 cm on 8
-Dec, 2.6 cm on 23 Dec, 3.2 cm on 24 Dec, with no roll). So either the drill
-really runs to the left, or something is measured wrong. It matters:
+Dec, 2.6 cm on 23 Dec, 3.2 cm on 24 Dec, 3.0 cm on 26 Dec, with no roll). So
+either the drill really runs to the left, or something is measured wrong. It
+matters for the result of 24 December:
 
 | If the 3 cm is...                 | Typical distance from the line, off and on | Over 5 cm, off and on |
 | --------------------------------- | ------------------------------------------ | --------------------- |
-| real, or the tractor's roll zero  | 5.7 and 3.1 cm                             | 39 and 10 %           |
+| real                              | 5.7 and 3.1 cm                             | 39 and 10 %           |
 | an error in the drill's GPS place | 3.8 and 3.7 cm                             | 20 and 16 %           |
 
 In the second case the option gained almost nothing in this test.
@@ -390,6 +391,11 @@ and 24 Dec) the drill read 2 to 3 cm more to the left with its discs down than
 lifted (0 to 5 cm by day), with the same settings, and on three of them it read
 about 0 lifted. A wrong measure would show the same up or down. But there is
 little driving with it lifted: 50 to 190 m a day.
+
+**It is not the roll zeros.** On 26 December both were found again by turning
+round, just before the test, and the 3 cm were still there. What is left is the
+place of the drill's antennas, or discs that pull to the left. The tape measure
+from the drawbar pin to each antenna is still to be done.
 
 ### The first 25 m after a U-turn
 
@@ -422,9 +428,66 @@ Replayed on a computer on the logs of three days, how far the shift in the first
 | 11 Dec | 8      | 3.4 cm (14.7 cm)        | 2.3 cm (6.6 cm)      |
 | 24 Dec | 36     | 4.4 cm (16.6 cm)        | 2.3 cm (9.9 cm)      |
 
-It has **not been driven yet**, and the 15 m were chosen on these same days, so
-this is not a test of its own. A replay does not show how the drill follows the
-line either.
+The 15 m were chosen on these same days, so this is not a test of its own, and a
+replay does not show how the drill follows the line. It was driven for the first
+time on [26 December](#26-december-slope-and-settling-each-pass-driven-once), but
+with a wrong roll zero in the drill, so how well it works in the field **is not
+known yet**.
+
+## 26 December: slope and settling, each pass driven once
+
+Four other lines, 16 passes, each driven once at about 7 km/h, on the beta of 26
+December. Both receivers were RTK fixed all the time. The roll zeros of the
+tractor and of the drill were found again by turning round just before, the
+drill's with its discs in the ground, as at work.
+
+**The drill's roll zero was changed by accident.** Two minutes into the test, a
+touch on the **Zero roll (on level ground)** button set it from −0.06° to −3.79°,
+and it stayed so to the end. The numbers here use the drill's place worked out again
+from the logged roll with the right zero. With the app's own zero, that
+calculation gives the app's own place within 2 mm.
+
+![Two charts. Left, the drill's slip against the tractor's roll, one mark for each of the 16 passes, with a line of 1.4 cm for each degree: from 12 cm left with the left side 6° down to 8 cm right with the right side 7° down, and 3 cm left with no roll. Right, the drill's distance from its steady place over the first 40 m after the tractor is back on the pass, 12 passes, discs down early or on its wheels first. It starts more than 40 cm off on most passes, and from about 10 m most are inside or near the band of plus or minus 10 cm](./img/drill-gps/slope-and-settling-26-dec.png)
+
+_The letters are the lines' ends. Minus is to the left of travel, plus to the
+right._
+
+### The slide
+
+| Line                  | Side slope | Slip one way | Slip the other way |
+| --------------------- | ---------- | ------------ | ------------------ |
+| Straight              | 0 to 3 %   | 2.4 cm left  | 4.0 cm left        |
+| Straight              | 7 to 8 %   | 4.5 cm right | 4.6 cm left        |
+| S-bend of 47 m radius | 4 to 9 %   | 1.4 cm right | 9.8 cm left        |
+| Curve of 100 m radius | 9 to 12 %  | 12.1 cm left | 7.4 cm right       |
+
+- **1.4 cm downhill for each degree** of the tractor's roll, on straight lines and
+  on curves alike. That is more than on the days before (0.7 to 1.0 cm).
+- With no roll, 3.0 cm to the left, both ways: the same as before, with new roll
+  zeros. See [Is the 3 cm real?](#is-the-3-cm-real).
+- On the steepest line, with the option off, the drill ran 21 cm downhill of its
+  line one way and 15 cm the other. 9 and 6 cm of that were the tractor's own
+  distance from its line, which **Move the line so the implement stays on it** does
+  not correct.
+- **This is no test of the option.** By the app's own reading it held the drill
+  within 1 cm of its line on 7 of 8 passes. But that reading had the wrong roll
+  zero, so the drill was really about 10 cm to the right. For off against on, the
+  test of [24 December](#24-december-the-line-shift-off-and-on-on-a-side-slope)
+  stands.
+
+### Settling after the U-turn
+
+Measured on 12 of the passes, from where the tractor was within 30 cm of its pass
+to where the drill was within 10 cm of its steady place. On 6 of them the discs
+went down early, as soon as the tractor was straight on the pass. On the other 6
+the drill stayed on its wheels to the start of the measured part, and it is
+measured against its own place on the wheels. Four passes are left out, for a stop
+at the start or a late joining.
+
+- **9 of the 12 took 10 m or less.** The other three took 21, 21 and 35 m.
+- On its wheels it settled sooner, 4 m against 9.5 m (medians). But lowering the
+  discs then moved the drill about 6 cm to the left, so waiting to lower them
+  gained nothing.
 
 ## Other things the logs showed
 
@@ -535,13 +598,15 @@ cross-track columns were empty.
   and 24 Dec the farm's own base with a radio gave both receivers RTK with no
   internet.
 - **The line shift just after a U-turn**: for about 25 m it could move the line
-  the wrong way (24 Dec). Changed since, still to be driven.
+  the wrong way (24 Dec). Changed since, but the test of 26 Dec could not tell
+  how well it works.
 - **The line shift in mud**: not tried yet.
 - **The last 8 cm**: the drill is now about 4 cm off the model and the
   tractor about 2 cm left of its line both ways. Next: Smart WAS while
   sowing, on a long straight pass with good signal.
 - **The small fixed offset to the left** with no roll (3.5 cm on 3 Dec, 1 to
-  2 cm on 5 and 8 Dec, 2.6 cm on 23 Dec, 3.2 cm on 24 Dec) is not explained
-  yet, and the result of 24 Dec [hangs on it](#is-the-3-cm-real). To check: both
-  roll zeros again, the pin to the drill's antennas with a tape, and the joints
-  of a few passes on flat ground with the line shift off.
+  2 cm on 5 and 8 Dec, 2.6 cm on 23 Dec, 3.2 cm on 24 Dec, 3.0 cm on 26 Dec) is
+  not explained yet, and the result of 24 Dec [hangs on it](#is-the-3-cm-real).
+  Both roll zeros were found again on 26 Dec and it is not them. To check: the pin
+  to the drill's antennas with a tape, and the joints of a few passes on flat
+  ground with the line shift off.
