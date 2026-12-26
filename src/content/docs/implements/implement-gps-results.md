@@ -326,7 +326,8 @@ of each pass, a move round an obstacle and a bump._
 - The side slope, from the tractor's roll both ways: 8 % on average on the
   steepest line, up to 11 %, and 3 % on the flattest.
 - **In a bend** the drill in the ground turns about 3.65 m behind the drawbar
-  pin, not the 4.15 m set (704 pieces of 5 m). In a bend of 47 m radius its
+  pin, not the 4.15 m set (704 pieces of 5 m). On its wheels it turns about 4.6 m
+  behind it (23, 24 and 26 December). In a bend of 47 m radius its
   discs ran about 3 cm outside the model. On a straight pass it changes
   nothing.
 - The line moved up to about 12 cm once settled, never near its 20 cm limit.
@@ -357,6 +358,25 @@ root mean square: it counts the average and the swing together.
 
 On the flattest line the drill was 1 cm further off with the option on. That is line
 C-D, the one with the tractor's roll reading low.
+
+### In the bends the tractor runs outside its line
+
+On the two S-bends (47 m radius) the tractor ran outside every bend, and the drill behind
+it stayed close to the line. How far outside, in the bends, against the average of the
+whole line:
+
+| Line        | Tractor, option off | Drill, option off | Tractor, option on | Drill, option on |
+| ----------- | ------------------- | ----------------- | ------------------ | ---------------- |
+| S-bend, 7 % | 9.2 cm              | 1.0 cm            | 9.4 cm             | 1.7 cm           |
+| S-bend, 4 % | 8.3 cm              | 2.4 cm            | 7.3 cm             | 1.5 cm           |
+
+- A trailed drill cuts the corner: by its lengths, this one runs about 10 cm inside the
+  tractor's track in a bend of 45 m radius. The two errors nearly cancel out.
+- **That is luck, nothing in the app does it.** With steering that keeps the tractor exactly
+  on the bend, this drill would run about that much inside it. That is worked out, not
+  measured.
+- The tractor turned 0.79 times as much as its wheel angle says it should. The tyres giving
+  way or the scale of the angle sensor: not known which.
 
 ### On ground driven once
 
@@ -407,6 +427,11 @@ real**, and three things say so:
 Why it pulls is not known. Its two rows of discs are angled opposite ways, and the
 back row has the longer arm to the pin, but with the same force on every disc that
 gives only about 0.3°.
+
+The springs that press the discs down were measured too, on 4 of the 19 discs, with the
+drill in the ground. The back row presses a little harder than the front one. With that,
+the two rows explain about 2 of the 5 cm, not all of it. What is left to look at is the
+angle of the discs: a few tenths of a degree between the rows would be enough.
 
 **It hid behind another setting.** The tool was set 4 cm to the left (**Tool ›
 Offset**), and the tape says its discs are in line with the pin. So the tractor
