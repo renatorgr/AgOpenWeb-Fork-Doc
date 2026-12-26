@@ -55,12 +55,6 @@ one to close it.
 
 ### Paint or erase it by hand
 
-:::note[Next beta]
-<!-- next-beta #761 -->
-
-Not in the beta of 24 December 2026: it comes with the next one.
-:::
-
 The painting is not always what was done: a work switch that let go leaves a
 strip unpainted, or a pass is painted with the implement lifted. The same panel
 puts it right, without closing the field:

@@ -410,9 +410,8 @@ the option took that swing for a slide, and moved the line the wrong way.
   later at 5 to 10 m, 10 cm at 10 to 15 m, 4.2 cm at 20 to 25 m, and about 3 cm
   from 30 m on. So here it needed 25 to 30 m.
 
-**What changed after the test** (_Next beta._)<!-- next-beta #756 -->: in the
-first 15 m of a pass the slide is no longer measured. It comes from the
-tractor's roll, learned from the slides measured before (see
+**What changed after the test**, in the beta of 26 December: in the first 15 m of
+a pass the slide is no longer measured. It comes from the tractor's roll, learned from the slides measured before (see
 [Move the line](/implements/implement-gps/#move-the-line-so-the-implement-stays-on-it)).
 Replayed on a computer on the logs of three days, how far the shift in the first
 25 m was from what the next 35 m needed:

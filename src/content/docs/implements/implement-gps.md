@@ -130,7 +130,7 @@ view, with the wheels drawn.
   as used, after its **Zero roll**, and + is right side down. It goes away when
   the implement's GPS stops for 2 s or Implement GPS is off.
 - The day can be looked at again in the app, pass by pass: see
-  [Replay a day](/screen/replay-a-day/) (_Next beta._)<!-- next-beta #767 -->.
+  [Replay a day](/screen/replay-a-day/).
 - One row per position in `ImplementGps/ImplementGps_<date>.csv` in the data
   folder, about 10 MB an hour. The app never deletes these files. Its column
   `tractor_checks` says if the tractor's fix was good (`ok`) or its RTK
@@ -138,8 +138,7 @@ view, with the wheels drawn.
   column `line_steer` says if
   [the line was being moved](#move-the-line-so-the-implement-stays-on-it): 1
   with the option on, 0 with it off. A last column, `slip_by_roll_cm`, is the
-  slip the tractor's roll tells, + right, empty until enough is learned
-  (_Next beta._)<!-- next-beta #756 -->.
+  slip the tractor's roll tells, + right, empty until enough is learned.
   A row with nothing worked out says why in its `no_pose` column, such as
   `not_rtk` for the implement's receiver without RTK.
 - A bug report holds the last 5 minutes of that day's file.
@@ -214,7 +213,7 @@ implement works on the pass.
   needs 50 m measured first, so on the first passes of the day the line stays
   on its pass there. What it learned is not saved, and is forgotten with
   another tool or when the antenna's place, a roll zero or the drawbar is
-  changed. (_Next beta._)<!-- next-beta #756 -->
+  changed.
 - The line moves at most 20 cm, by at most 2 cm a metre, and goes back to its
   pass at each U-turn.
 - The card shows how far the line is moved. With the option off, it shows how
@@ -231,14 +230,6 @@ implement works on the pass.
 ![Drawing, top view of a tractor and a trailed drill on a slope. Left, option off: the tractor is on its line, the drill slides downhill, and a strip is left unsown beside the last pass. Right, option on: the tractor's line is moved up the slope by the drill's slip, and the drill works on its pass.](./img/extra-line-shift.svg)
 
 _Drawing, not to scale: a drill sliding downhill, without and with the line moved._
-
-:::note[Next beta]
-<!-- next-beta #756 -->
-
-The beta of 24 December 2026 measures the slip from the start of the pass: it
-takes the swing out of a U-turn for a slip, and in the first 25 m or so it can
-move the line the wrong way.
-:::
 
 :::caution[Check the measures first]
 Measure the antenna's place and zero the roll before you turn this on, then

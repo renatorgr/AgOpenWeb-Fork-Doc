@@ -5,12 +5,6 @@ sidebar:
   order: 3
 ---
 
-:::note[Next beta]
-<!-- next-beta #763 -->
-
-Not in the beta of 24 December 2026: both come with the next one.
-:::
-
 In **Fields and Jobs**, pick a field and one of its jobs. Two buttons under
 **Resume Job** open what this fork keeps with that job: **Job Report** and
 **Treatment Record**. The official app has neither.

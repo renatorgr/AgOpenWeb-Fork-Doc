@@ -68,12 +68,6 @@ lengths and the width first.
 
 ### A new tool by its implement
 
-:::note[Next beta]
-<!-- next-beta #755 -->
-
-Not in the beta of 24 December 2026: it comes with the next one.
-:::
-
 On the tool side of **Vehicle & Tool**, above the name box, the list **New
 tool: choose the implement…** names a new tool for you:
 

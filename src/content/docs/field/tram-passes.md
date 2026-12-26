@@ -43,12 +43,6 @@ _In the simulator: tram width 30 m and a 7.5 m drill, so one pass in 4._
 
 ## From the map, in one tap
 
-:::note[Next beta]
-<!-- next-beta #753 -->
-
-Not in the beta of 24 December 2026: it comes with the next one.
-:::
-
 The quick button **Tram pass here** does what **Use the pass shown** does,
 without leaving the map. Put it on the bottom bar in **File / Application Menu ›
 Bar Buttons › Quick buttons on the bottom bar**: it is off at first (see

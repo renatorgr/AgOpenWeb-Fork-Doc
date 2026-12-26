@@ -68,12 +68,11 @@ GitHub login instead._
   `isobus/terminal.log`, up to about 10 MB, the newest kept. None of the
   tractor's other messages. The log also says which part of an implement's
   screens the terminal refused. Not tried with a real implement yet.
-  (_Next beta._)<!-- next-beta #758 -->
 - **The boards' own lines**, as `[Board] …` in the log: what the steer module,
   the sprayer or the seed drill module wrote in its own log, and when it started
   again. A board keeps only its last lines, and loses them at a restart. It
   needs the boards' firmware of 25 December 2026 or later, and has not been tried with real
-  boards yet. (_Next beta._)<!-- next-beta #765 -->
+  boards yet.
 
 Fork Extras: **Bug report: screenshot and field image**. Switched off: no Take
 Screenshot and the background image always in, as in the official app. Send
@@ -99,7 +98,7 @@ So this fork can keep the whole day, once its extra is switched on:
   service takes is refused.
 
 The days kept can be looked at again in the app: see
-[Replay a day](/screen/replay-a-day/) (_Next beta._)<!-- next-beta #767 -->.
+[Replay a day](/screen/replay-a-day/).
 
 Fork Extras: **Whole day's logs kept, and sent with a report** (off at first
 since 19 December 2026: a whole day of your GPS positions kept on your

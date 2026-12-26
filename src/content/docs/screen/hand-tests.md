@@ -90,12 +90,6 @@ moves. **I'll Set It Up** skips this, and you set it up yourself.
 
 ## A pass the app follows
 
-:::note[Next beta]
-<!-- next-beta #776 -->
-
-Not in the beta of 24 December 2026: it comes with the next one.
-:::
-
 A test that measures something on a pass is spoilt by small things: an option
 left as it was, the implement lowered too soon, the U-turn to the wrong side.
 When the test's step names the pass and the settings it needs, a coloured box at

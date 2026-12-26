@@ -43,13 +43,6 @@ readout lives in this fork for now
 
 ### All in one box
 
-:::note[Next beta]
-<!-- next-beta #768 -->
-
-Not in the beta of 24 December 2026: there the readings take two rows, and in an
-alarm the whole strip goes red.
-:::
-
 Everything of the sprayer is on one line: the readings, with the target beside
 the L/ha, the section squares, the pressure to set, and what is left in
 [the tank](#the-tank-what-is-left-and-where-it-runs-out). With no tank filled, it
@@ -64,12 +57,6 @@ and the box gets a red frame. Two alarms mark two readings. When the module stop
 sending, that is said first and the last readings turn grey.
 
 ## The tank: what is left and where it runs out
-
-:::note[Next beta]
-<!-- next-beta #764 -->
-
-Not in the beta of 24 December 2026: it comes with the next one.
-:::
 
 Give the tank its size and the app tells you how far it goes. It works with or
 without a sprayer module, and nothing of it shows until the size is given.

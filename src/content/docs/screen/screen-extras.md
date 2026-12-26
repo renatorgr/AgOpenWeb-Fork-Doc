@@ -31,9 +31,8 @@ one tap away instead of three.
 
 - Choose from **Drive AB**, **Record a curve**, **Curve along the boundary**,
   **AB line on the longest edge**, **Draw a straight line on the map**, **Draw
-  a curve on the map**, **Tracks** and **Tram pass here**
-  (_Next beta._)<!-- next-beta #753 -->, each **On the bar** or **Off**. At most
-  five: a sixth is refused. None at first.
+  a curve on the map**, **Tracks** and **Tram pass here**, each **On the bar** or
+  **Off**. At most five: a sixth is refused. None at first.
 - They stand on the bottom bar after the AB line button, past a thin divider.
   A tap starts what the button of the same name in Quick AB starts, with the
   first pass on the right. **Tracks** opens the Tracks manager, and **Tram pass
@@ -89,7 +88,6 @@ Remaining… Reset trip):
     with nothing worked it reads 0, and it is right again at once on the next
     pass. A real change, such as another gear, takes 30 s to show whole. In a
     job's first 2 minutes, Time left uses the speed of the last 30 s too.
-    (_Next beta._)<!-- next-beta #766 -->
 - **Ground left and time left**: Remaining is the ground inside the field still
   to paint, and Time left is that ground at the job's own pace, shown in a Pace
   row. The official Remaining is the boundary less the area worked, and its
@@ -160,9 +158,8 @@ purpose. It never asks while AutoSteer is on, so the line never moves under
 the tractor. Kept, the line is saved with this implement's width and not asked
 about again.
 
-A line left for another one keeps the pass and the nudge it was driven on
-(_Next beta._)<!-- next-beta #774 -->. Before, a nudge made after the last save
-was lost when another line was chosen.
+A line left for another one keeps the pass and the nudge it was driven on.
+Before, a nudge made after the last save was lost when another line was chosen.
 
 ## Resume Job shows the work type
 
@@ -180,8 +177,7 @@ new type. A save that fails says _The work type of … could not be changed_ and
 why. The same box still gives a new job its work type at **Start New Job**.
 
 Two more buttons there open what was done in the job picked: the
-[job report and the treatment record](/screen/job-records/)
-(_Next beta._)<!-- next-beta #763 -->.
+[job report and the treatment record](/screen/job-records/).
 
 ![Fields and Jobs on the Demo field: the job 2026-12-16, started without a work type, is picked in the Jobs list, Seeding is typed in the Work Type box, and the Set on Job button beside the box can be pressed](./img/fields-jobs-set-on-job.png)
 
@@ -261,14 +257,6 @@ The app says how far away the RTK base is, in two places:
 | ![The lower part of the GPS card: Fix RTK Fixed, Age 0.0, and the line Base 13.1 km](./img/gps-card-base.png) | ![The Quality part of System Data, with RTK base 1.2 km (radio) under HDOP](./img/system-data-base.png) |
 
 _In the simulator, with pretend bases._
-
-:::note[Next beta]
-<!-- next-beta #752 -->
-
-The beta of 24 December 2026 shows the distance with NTRIP only: with
-corrections by radio it shows a dash. In System Data it calls the line
-**Distance to base**.
-:::
 
 - There is nothing to set: the base sends its own position in its corrections
   (RTCM message 1005 or 1006).

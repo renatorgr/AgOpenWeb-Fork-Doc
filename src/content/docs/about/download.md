@@ -88,18 +88,11 @@ tablet: not every maker offers it.
 Seen working on a Samsung Galaxy Tab S7 FE on 24 December 2026, with the beta
 of that day. It opened, but took a while: give it time.
 
-After that beta the app asks Android to be among the first to open, so its
-**Starting AgOpenWeb (fork)…** window should show sooner. How much sooner has
-not been measured yet. (_Next beta._)<!-- next-beta #754 -->
+From the beta of 26 December 2026 on, the app asks Android to be among the first
+to open, so its **Starting AgOpenWeb (fork)…** window should show sooner. How much sooner has
+not been measured yet.
 
 ### Closing it, and switching the computer off (Windows)
-
-:::note[Next beta]
-<!-- next-beta #757 -->
-
-Not in the beta of 24 December 2026: it comes with the next one. That beta
-asks Yes or No, as the official app does, and switches nothing off.
-:::
 
 Only in the app's own window on Windows, not in a browser.
 

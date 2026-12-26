@@ -263,8 +263,7 @@ the search planner**, and it changes the next time AgOpenWeb starts.
   pass is no longer bent there, the tractor no longer follows such a bend past
   the planner's next turn, and **No room to go around … on this pass** no
   longer shows at every turn's end. Beside a
-  hard obstacle, AutoSteer also stays on there between one way round and the next
-  (_Next beta._)<!-- next-beta #775 -->.
+  hard obstacle, AutoSteer also stays on there between one way round and the next.
 - Two AutoSteer guards (an obstacle ahead with no turn before it, and a line
   joined in the headland that runs out of the field) go by the planner's
   answer: they take AutoSteer off only where the planner has no turn, or when

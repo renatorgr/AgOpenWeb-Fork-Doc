@@ -5,12 +5,6 @@ sidebar:
   order: 4
 ---
 
-:::note[Next beta]
-<!-- next-beta #767 -->
-
-Not in the beta of 24 December 2026: it comes with the next one.
-:::
-
 **File / Application Menu › Help & Info › Replay a Day** plays a recorded day
 again: where the tractor and the implement were, how far each pass was from its
 line, and how much both leaned. It only reads: no setting, field or job changes.
