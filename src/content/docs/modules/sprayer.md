@@ -63,7 +63,9 @@ without a sprayer module, and nothing of it shows until the size is given.
 
 1. **Once:** open Configure Tool… › Tool › Type › **Sprayer Tank…** and fill in
    the tank's size, the litres the pump can't reach and the planned L/ha. They
-   are saved with the tool profile, so each sprayer has its own tank.
+   are saved with the tool profile, so each sprayer has its own tank. The button is
+   there only for a sprayer's picture, a tool with no picture on the map or one that
+   has a tank already (_Next beta._)<!-- next-beta #791 -->.
 2. **At each fill:** tap the tank's level, over the section buttons, then **Tank
    Full**. When it is not filled to the top, type the litres in it and tap
    **Set**.

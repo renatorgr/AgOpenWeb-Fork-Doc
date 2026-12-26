@@ -1,12 +1,12 @@
 ---
 title: The simulator
-description: The simulator's 10x runs time ten times faster, so a field is worked in a tenth of the time with the same U-turns and sections; a Bench button for bench tests.
+description: The simulator's 10x runs time ten times faster, so a field is worked in a tenth of the time with the same U-turns and sections; Bench and Wheel buttons for bench tests.
 sidebar:
   order: 7
 ---
 
 The official [Simulator](https://docs.agopenweb.org/software/simulator/) page
-explains how to drive it. This fork changes two things.
+explains how to drive it. This is what the fork changes.
 
 ## 10x is a time-lapse
 
@@ -37,14 +37,21 @@ In this fork the simulator drives the tractor of the vehicle profile:
 The map's front wheels and the steer bar show the wheels as they are turned;
 the simulator bar keeps the angle asked.
 
-## Bench
+## Bench and Wheel
 
 ![The simulator bar: SIM, GPS, RST, the steering slider, the speed with its arrows, Stop, 10x and the reverse button](./img/simulator-bar.png)
 
-_The simulator bar with no steer module answering, so without the Bench button._
+_The simulator bar with no steer module answering, so without the two buttons._
 
-While a steer module answers, the simulator bar has a **Bench** button that
-lets the simulator move the real steering, for a bench test. See [Bench test](/steering/bench/).
+While a steer module answers, the simulator bar has two more buttons:
+
+- **Bench** lets the simulator move the real steering, for a bench test.
+- **Wheel** lets the real steering wheel drive the simulated tractor
+  (_Next beta._)<!-- next-beta #794 -->.
+
+See [Bench test](/steering/bench/). At UI size 130 or 150 %, the bar
+takes a second row on a small tablet, where it used to run off the screen
+(_Next beta._)<!-- next-beta #794 -->.
 
 ## The SIM button
 

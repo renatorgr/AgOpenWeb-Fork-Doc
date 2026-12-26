@@ -17,7 +17,7 @@ Read the official pages first:
 
 The tests are **Steering tests** on the [Fork Extras page](/about/fork-extras/)
 (switched only with AutoSteer off). Switched off, the wizard has no Tune the
-Wheel Response step, and Tune on Line and Bench are hidden.
+Wheel Response step, and Tune on Line, Bench and Wheel are hidden.
 
 :::caution[The wheels move by themselves]
 In these tests the wheels turn with nobody steering. Check that nobody is near

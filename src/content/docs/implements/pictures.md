@@ -89,7 +89,8 @@ tool: choose the implement…** names a new tool for you:
 
 1. Choose the implement. Its name goes in the name box: change it if you like.
    A name a tool has already gets a number (**Manure spreader 2**), and a name
-   you typed before choosing is kept.
+   you typed before choosing is kept. Put the list back on its first row and the
+   implement's name goes away again (_Next beta._)<!-- next-beta #792 -->.
 2. Press **Create and Configure…**: with an implement chosen, that is what
    **Configure Tool…** reads. The profile is made with that implement's picture
    on the map and its tool type (Front Fixed, Rear Fixed, TBT or Trailing), and

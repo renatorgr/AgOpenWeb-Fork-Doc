@@ -1,6 +1,6 @@
 ---
 title: The screen
-description: Hide the bar buttons you never use, fold the camera buttons away, the field card beside the buttons, a Rate and a ground left that count what is really worked, km/h, a calmer light bar number, how far the RTK base is, and the web cards.
+description: Hide the bar buttons you never use, fold the camera buttons away, the field card beside the buttons, a Rate and a ground left that count what is really worked, km/h, a calmer light bar number, how far the RTK base is, all the settings on one page to search and share, and the web cards.
 sidebar:
   order: 2
 ---
@@ -272,6 +272,32 @@ _In the simulator, with pretend bases._
   and 15 seconds after the radio goes silent.
 - Not tried with a real base yet.
 - An installer's idea. This has no switch.
+
+## View All Settings
+
+:::note[Next beta]
+<!-- next-beta #793 -->
+
+Not in the beta of 26 December 2026: that beta has the official page.
+:::
+
+**File / Application Menu › View All Settings** shows every setting in use on one page.
+Nothing is changed there.
+
+![The View All Settings page: a search box, the buttons Copy Image, Save Image and Save Values, a button for each group (Vehicle, GPS, Roll, Tool, U-Turn, Tram, Machine, Display, AutoSteer), and the settings in four columns, such as Drawbar pin 1.1 m and Look ahead on 1 s](./img/view-all-settings.png)
+
+- Each setting has the name its own page gives it, with its unit. The official page
+  has the names from the code (`threePointHitchLength`), with no units.
+- The columns only scroll down. On a phone there is one column.
+- **Search settings** leaves only the ones with that text in the name or the value.
+  The buttons under it go straight to a group.
+- **Copy Image** copies the whole list as a picture, to paste in a message. A screen
+  that can't copy pictures says so: use Save Image there.
+- **Save Image** (a picture) and **Save Values** (text) save the list in the
+  `AllSettings` folder of the data folder, with the profiles' names and the time in
+  the file's name. **Download** then brings that file to the device in your hand.
+- Only the screen in control can save.
+- This has no switch.
 
 ## Web cards
 
