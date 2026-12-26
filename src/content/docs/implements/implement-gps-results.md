@@ -334,6 +334,43 @@ of each pass, a move round an obstacle and a bump._
   Without that line the result holds: over 5 cm for 9 % of the way instead of
   43 %.
 
+### By kind of line
+
+The same passes, after the first 25 m, line by line. The typical distance is the
+root mean square: it counts the average and the swing together.
+
+| Line                  | Side slope | Passes | Typical distance, off | Typical distance, on |
+| --------------------- | ---------- | ------ | --------------------- | -------------------- |
+| Straight              | 8 %        | 4      | 7.3 cm                | 3.1 cm               |
+| Straight              | 3 %        | 2      | 3.1 cm                | 3.4 cm               |
+| Curve of 100 m radius | 5 %        | 4      | 4.3 cm                | 2.4 cm               |
+| S-bend of 47 m radius | 7 %        | 4      | 5.8 cm                | 3.3 cm               |
+| S-bend of 47 m radius | 4 %        | 4      | 6.0 cm                | 3.1 cm               |
+| **All**               |            | 18     | 5.7 cm                | 3.1 cm               |
+
+On the flattest line the option gained nothing. That is line C-D, the one with
+the tractor's roll reading low.
+
+### On ground driven once
+
+In this test every strip was driven twice. The sowing days before it have none of
+that: on 8 and 11 December each strip was driven once, both receivers with RTK.
+This is how far the drill ran off its pass there because of the slide, after the first 25 m of straight passes, with the shift at 0 and with it working:
+
+| Ground (the tractor's roll) | Shift   | Measured | Average     | Typical | Over 5 cm |
+| --------------------------- | ------- | -------- | ----------- | ------- | --------- |
+| Left side down, 2° or more  | at 0    | 1,105 m  | 5.9 cm left | 6.4 cm  | 64 %      |
+| Left side down, 2° or more  | working | 350 m    | 0.2 cm left | 1.9 cm  | 1 %       |
+| **All**                     | at 0    | 3,160 m  | 3.1 cm left | 4.6 cm  | 30 %      |
+| **All**                     | working | 730 m    | 0.0 cm      | 1.7 cm  | 1 %       |
+
+- So on ground not opened before, the drill follows the line that was moved for
+  it.
+- The tractor's own distance from its line is not in these numbers. In the test
+  of 24 December it is.
+- This was not a test made for it: the shift was at 0 only while the RTK
+  corrections were old, and in other places of the field.
+
 ### Is the 3 cm real?
 
 A slide down the slope changes side with the way driven. These 3 cm do not:
@@ -367,6 +404,11 @@ the option took that swing for a slide, and moved the line the wrong way.
 - In 7 of the 18 passes the drill was then further off than with the option
   off, by more than 1 cm. The worst one: 20 cm left instead of 4 cm, for about
   15 m.
+- From 10 to 25 m into the pass the typical distance from the line was 9.8 cm
+  with the option off and 8.8 cm with it on: far off both ways.
+- With the option off, the drill was typically 30 cm away from where it settled
+  later at 5 to 10 m, 10 cm at 10 to 15 m, 4.2 cm at 20 to 25 m, and about 3 cm
+  from 30 m on. So here it needed 25 to 30 m.
 
 **What changed after the test** (_Next beta._)<!-- next-beta #756 -->: in the
 first 15 m of a pass the slide is no longer measured. It comes from the
