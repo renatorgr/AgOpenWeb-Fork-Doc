@@ -72,6 +72,7 @@ switched off.
 | Slow down before a Go around bend                 | No warning; the bend is steered the same.                                                                                      |
 | Field tools                                       | Move the field, Along the Passes and Unpainted in an area are hidden. A headland made along the passes stays.                  |
 | Headland, U-turn skip and line kept per implement | The field has one headland, one skip choice and one line, whatever the implement.                                              |
+| A zone for each line                              | Every line's passes are shown everywhere, as in the official app. A zone already set is kept.                                  |
 
 ### Field card
 
@@ -135,4 +136,5 @@ off there until its version 1.0. This fork runs them.
 - [Bug report, whole day's logs](/screen/bug-reports/)
 - [The U-turn planner](/field/u-turns/#the-official-apps-u-turn-planner)
 - [Headland, U-turn skip and line kept per implement](/implements/per-implement/)
+- [A zone for each line](/field/line-zones/)
 - [The simulator's 10x](/screen/simulator/)

@@ -104,6 +104,12 @@ the top of the window says what to do next, also with the window folded:
 
 What to do now also comes once as a message with a sound.
 
+The metres still to go are counted down in large figures, with a bar that
+empties over the last 30 m. **IN** is the distance to the place itself, and
+**WITHIN** is the distance to the last place where it may still be done.
+
+![Four of the boxes. Keep the implement UP, lower in 24 m. LOWER the implement now, lower within 9 m, with a yellow bar. The implement is down, get ready to lift, lift in 12 m. In green: Pass 2L is good, LIFT the implement now, lift within 13 m](./img/hand-test-countdown.png)
+
 **A pass counts** when its whole measured part was driven within 1 m of it, with
 AutoSteer on, RTK fixed, the settings as asked, and the implement lowered in its
 place and kept down. The app then marks the step by itself and shows the next one,
@@ -112,7 +118,9 @@ driven.
 
 The app **only looks**. It lowers and lifts nothing, steers nothing and changes no
 setting. It knows that the implement is in work from the work switch, or from the
-sections when there is none.
+sections when there is none. The implement counts as up only after the switch has
+said so for 3 seconds, so a sensor that drops out for a moment does not spoil a
+pass.
 
 ## Results and the pack format
 
