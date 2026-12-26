@@ -233,11 +233,10 @@ implement works on the pass.
   pass at each U-turn.
 - The card shows how far the line is moved. With the option off, it shows how
   far it would move.
-- Tried on a side slope on 24 December 2026: more than 5 cm off the line for
-  10 % of the way instead of 39 %, after the first 25 m of each pass, by the
-  drill's own GPS. If the drill's place is measured 3 cm wrong, which is still
-  being checked, the gain is much smaller: see
-  [the test](/implements/implement-gps-results/#24-december-the-line-shift-off-and-on-on-a-side-slope).
+- Tried on a side slope on 24 December 2026: more than 5 cm off the line for 9 % of
+  the way instead of 26 %, after the first 25 m of each pass, by the drill's own
+  GPS: see [the
+  test](/implements/implement-gps-results/#24-december-the-line-shift-off-and-on-on-a-side-slope).
 - To compare the two on a slope, drive with it off and then on: the day's file
   says which rows had it on (`line_steer`), and the app's log says each time
   it is switched.
@@ -247,9 +246,13 @@ implement works on the pass.
 _Drawing, not to scale: a drill sliding downhill, without and with the line moved._
 
 :::caution[Check the measures first]
-Measure the antenna's place and zero the roll before you turn this on, then
-drive a straight pass both ways on level ground: the card should read about 0.
-A wrong measure moves the line by that much.
+Measure the antenna's place and zero the roll before you turn this on, then drive a
+straight pass both ways on level ground: the card should read about 0. A wrong
+measure moves the line by that much. If it reads the same to one side both ways,
+check the antenna's place [with a
+tape](/implements/implement-gps-results/#the-drill-pulls-5-cm-to-the-left): the
+drill tried here really pulls 5 cm to the left. With this on, set the tool's offset
+only for a tool that is really built to one side: the pull is already taken care of.
 :::
 
 Replaying a day's file from a 3 m drill: the drill's error went from 3.8 cm

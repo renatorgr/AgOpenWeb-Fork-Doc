@@ -60,8 +60,16 @@ the drill in work. Both days use the tractor's roll zero found from the field
 
 ![Top view to scale of the tractor and the trailed seed drill. The tractor's two antennas are on the cab roof, 1.50 m apart, 2.80 m high and 0.87 m ahead of the rear axle. The drawbar pin is 1.70 m behind the rear axle. The drill's working line is 2.55 m behind the pin and its wheels 1.60 m further back, so the trailing hitch is 4.15 m. The drill's two antennas are on its handrail, 2.44 m apart and 2.14 m high, about 3.7 m behind the pin. Below, the settings used that day in Vehicle, Tool and Implement GPS.](./img/drill-gps/antennas.png)
 
-_The measures used for sowing on 3 December. Not measured yet: the drill
-antennas' distance behind the pin (about 3.7 m, worked out from the logs)._
+_The measures used for sowing on 3 December._
+
+**Measured with a tape on 26 December**, from the middle of the drawbar pin: 3.91 m
+to the drill's right antenna and 3.92 m to the left one, 2.46 m to the last front
+disc on each side. So the right antenna is 1.20 m right of the pin's line, not
+1.17 m, and the discs are in line with the pin.
+
+The numbers of 23, 24 and 26 December below are put right with it. Those of the
+days before are as they were measured then, with 1.17 m: read about 2 cm more to
+the left wherever they give the drill's distance from the model.
 
 ## 3 December: 72 minutes of sowing
 
@@ -69,8 +77,8 @@ antennas' distance behind the pin (about 3.7 m, worked out from the logs)._
 
 - The steeper the side slope, the further the drill slid downhill: about
   0.8 cm for each degree of the tractor's roll.
-- On level ground the drill still read about 3.5 cm left of the model. That
-  part is probably a measuring offset, still being checked.
+- On level ground the drill still read about 3.5 cm left of the model. It is real,
+  and nearer 5 cm: see [below](#the-drill-pulls-5-cm-to-the-left).
 - Replayed with the line shift, the drill was more than 10 cm off 3.7 % of
   the time instead of 10.0 %.
 
@@ -247,13 +255,13 @@ fixed on every pass, on the beta of 22 December.
 
 | Pass and way driven       | Line shift | Drill from its line | More than 5 cm off |
 | ------------------------- | ---------- | ------------------- | ------------------ |
-| 1L, D to C (driven twice) | off        | 1.6 and 1.9 cm left | 15 and 17 %        |
-| 1L, D to C                | on         | 1.8 cm left         | 4 %                |
-| 1R, C to D (driven twice) | off        | 5.4 and 6.2 cm left | 68 and 76 %        |
+| 1L, D to C (driven twice) | off        | 0.3 cm right and 0  | 2 and 1 %          |
+| 1L, D to C                | on         | 0.1 cm right        | 0 %                |
+| 1R, C to D (driven twice) | off        | 3.5 and 4.3 cm left | 25 and 40 %        |
 
-- **The same slide as before**: 0.95 cm downhill for each degree of the
-  tractor's roll (75 pieces of 5 m), about 1 cm on 8 Dec. With no roll the
-  drill ran 2.6 cm left of the model.
+- **The same slide as before**: 0.95 cm downhill for each degree of the tractor's
+  roll (75 pieces of 5 m), about 1 cm on 8 Dec. With no roll the drill ran 4.7 cm
+  left of the model.
 - The ground was not level sideways either: the tractor's roll went from 4°
   left side down to 3° right side down. So the drill slid on a line that runs
   straight up and down the slope too.
@@ -264,7 +272,7 @@ fixed on every pass, on the beta of 22 December.
   a third. It was the third time over that pass, so this does not show
   what the line shift does on fresh ground: the next day's test does.
 
-![Two charts. Left, how far the drill ran from its line along the way, in cm, plus to the right and minus to the left of travel. Pass 1L with the option off, driven twice: the two lines lie almost on each other, from about 6 cm left near C to 2 cm right at 30 and 55 m. With the option on, about 2 cm nearer the line over the first 15 m, the same up to about 57 m, then 1 to 2 cm further left. Pass 1R, option off, driven twice: 3 to 9 cm left. Right, the drill's slip against the tractor's roll in 5 m pieces, with the line slip = -2.6 cm + 1.0 cm per degree of roll](./img/drill-gps/slope-test-23-dec.png)
+![Two charts. Left, how far the drill ran from its line along the way, in cm, plus to the right and minus to the left of travel. Pass 1L with the option off, driven twice: the two lines lie almost on each other, from about 4 cm left near C to 4 cm right at 30 and 55 m. With the option on, about 2 cm nearer the line over the first 15 m, the same up to about 57 m, then 1 to 2 cm further left. Pass 1R, option off, driven twice: 1 to 7 cm left. Right, the drill's slip against the tractor's roll in 5 m pieces, with the line slip = -4.7 cm + 1.0 cm per degree of roll](./img/drill-gps/slope-test-23-dec.png)
 
 _The option is **Move the line so the implement stays on it**. C and D are the
 two ends of the line. Pass 1R is measured on the first 50 m from C._
@@ -294,27 +302,27 @@ once with it on. About 7 km/h, both receivers RTK fixed all the time from the
 farm's own base, on the beta of 24 December.
 
 **After the first 25 m of each pass, the drill stays on its line with the
-option on**: more than 5 cm off for 10 % of the way instead of 39 %, and more
-than 10 cm off for 0 % instead of 8 %. That is by the drill's own GPS, and it
-hangs on one thing not settled yet: [see below](#is-the-3-cm-real).
+option on**: more than 5 cm off for 9 % of the way instead of 26 %, and more
+than 10 cm off for 0 % instead of 2 %. That is by the drill's own GPS, with its
+antenna where the tape puts it.
 
-| Ground (the tractor's roll) | Average, off | Average, on | Over 5 cm, off | Over 5 cm, on |
-| --------------------------- | ------------ | ----------- | -------------- | ------------- |
-| Left side down, 3° or more  | 7.4 cm left  | 0.6 cm left | 80 %           | 12 %          |
-| Less than 3°                | 3.4 cm left  | 1.2 cm left | 28 %           | 7 %           |
-| Right side down, 3° or more | 2.3 cm left  | 2.4 cm left | 10 %           | 13 %          |
-| **All passes**              | 4.3 cm left  | 1.2 cm left | 39 %           | 10 %          |
+| Ground (the tractor's roll) | Average, off | Average, on  | Over 5 cm, off | Over 5 cm, on |
+| --------------------------- | ------------ | ------------ | -------------- | ------------- |
+| Left side down, 3° or more  | 5.5 cm left  | 1.3 cm right | 59 %           | 15 %          |
+| Less than 3°                | 1.5 cm left  | 0.7 cm right | 17 %           | 7 %           |
+| Right side down, 3° or more | 0.4 cm left  | 0.5 cm left  | 1 %            | 5 %           |
+| **All passes**              | 2.4 cm left  | 0.7 cm right | 26 %           | 9 %           |
 
-![Two charts. Left, the drill's average distance from its line on each of the 18 passes, in cm, minus to the left of travel, sorted by the tractor's roll. With the option off, from 9.8 cm left on the pass with the left side 5.8° down to between 1 and 3 cm left with the right side 3° or more down. With the option on, between 2.4 cm left and 0.4 cm right on every pass. Right, the share of the way more than 5 cm off the line, off and on: leaning left 80 and 12 %, less than 3° 28 and 7 %, leaning right 10 and 13 %, all passes 39 and 10 %](./img/drill-gps/slope-option-24-dec.png)
+![Two charts. Left, the drill's average distance from its line on each of the 18 passes, in cm, minus to the left of travel, sorted by the tractor's roll. With the option off, from 7.9 cm left on the pass with the left side 5.8° down to within 1 cm of the line with the right side 3° or more down. With the option on, between 0.5 cm left and 2.3 cm right on every pass. Right, the share of the way more than 5 cm off the line, off and on: leaning left 59 and 15 %, less than 3° 17 and 7 %, leaning right 1 and 5 %, all passes 26 and 9 %](./img/drill-gps/slope-option-24-dec.png)
 
 _The letters are the lines' ends and 1L, 1R the passes. Left out: the first 25 m
 of each pass, a move round an obstacle and a bump._
 
-- With the right side down there was next to nothing to correct: the slide to
-  the right and the fixed offset to the left cancel out.
-- **The slide**: 0.7 cm downhill for each degree of the tractor's roll (331
-  pieces of 5 m, first drives only), and 3.2 cm to the left with no roll,
-  whichever way it is driven.
+- With the right side down there was next to nothing to correct: the slide to the
+  right and the drill's own pull to the left nearly cancel out.
+- **The slide**: 0.7 cm downhill for each degree of the tractor's roll (331 pieces
+  of 5 m, first drives only), and 5.3 cm to the left with no roll, whichever way it
+  is driven.
 - The side slope, from the tractor's roll both ways: 8 % on average on the
   steepest line, up to 11 %, and 3 % on the flattest.
 - **In a bend** the drill in the ground turns about 3.65 m behind the drawbar
@@ -331,8 +339,7 @@ of each pass, a move round an obstacle and a bump._
   drive, so this does not tell how the drill runs on worked ground.
 - On the first two passes (line C-D, option on) the tractor's roll read 0.3 to
   1.6° less than later on the same ground: its board was adjusted after them.
-  Without that line the result holds: over 5 cm for 9 % of the way instead of
-  43 %.
+  Without that line the result holds: over 5 cm for 7 % of the way instead of 28 %.
 
 ### By kind of line
 
@@ -341,15 +348,15 @@ root mean square: it counts the average and the swing together.
 
 | Line                  | Side slope | Passes | Typical distance, off | Typical distance, on |
 | --------------------- | ---------- | ------ | --------------------- | -------------------- |
-| Straight              | 8 %        | 4      | 7.3 cm                | 3.1 cm               |
-| Straight              | 3 %        | 2      | 3.1 cm                | 3.4 cm               |
-| Curve of 100 m radius | 5 %        | 4      | 4.3 cm                | 2.4 cm               |
-| S-bend of 47 m radius | 7 %        | 4      | 5.8 cm                | 3.3 cm               |
-| S-bend of 47 m radius | 4 %        | 4      | 6.0 cm                | 3.1 cm               |
-| **All**               |            | 18     | 5.7 cm                | 3.1 cm               |
+| Straight              | 8 %        | 4      | 5.9 cm                | 2.5 cm               |
+| Straight              | 3 %        | 2      | 2.8 cm                | 3.8 cm               |
+| Curve of 100 m radius | 5 %        | 4      | 2.8 cm                | 2.1 cm               |
+| S-bend of 47 m radius | 7 %        | 4      | 4.4 cm                | 3.1 cm               |
+| S-bend of 47 m radius | 4 %        | 4      | 4.7 cm                | 3.0 cm               |
+| **All**               |            | 18     | 4.4 cm                | 2.9 cm               |
 
-On the flattest line the option gained nothing. That is line C-D, the one with
-the tractor's roll reading low.
+On the flattest line the drill was 1 cm further off with the option on. That is line
+C-D, the one with the tractor's roll reading low.
 
 ### On ground driven once
 
@@ -368,50 +375,68 @@ This is how far the drill ran off its pass there because of the slide, after the
   it.
 - The tractor's own distance from its line is not in these numbers. In the test
   of 24 December it is.
+- These are the app's own readings of 8 and 11 December, from before the
+  [tape measure](#where-the-antennas-are), so the averages can be about 2 cm out.
+  The two rows of each pair have the same error.
 - This was not a test made for it: the shift was at 0 only while the RTK
   corrections were old, and in other places of the field.
 
-### Is the 3 cm real?
+### The drill pulls 5 cm to the left
 
-A slide down the slope changes side with the way driven. These 3 cm do not:
-the drill reads left of the model both ways, on every day measured (1.7 cm on 8
-Dec, 2.6 cm on 23 Dec, 3.2 cm on 24 Dec, 3.0 cm on 26 Dec, with no roll). So
-either the drill really runs to the left, or something is measured wrong. It
-matters for the result of 24 December:
+A slide down the slope changes side with the way driven. This does not: on level
+ground the drill runs to the left of the tractor's track both ways, every day
+measured.
 
-| If the 3 cm is...                 | Typical distance from the line, off and on | Over 5 cm, off and on |
-| --------------------------------- | ------------------------------------------ | --------------------- |
-| real                              | 5.7 and 3.1 cm                             | 39 and 10 %           |
-| an error in the drill's GPS place | 3.8 and 3.7 cm                             | 20 and 16 %           |
+| Day    | Slip with no roll |
+| ------ | ----------------- |
+| 23 Dec | 4.7 cm left       |
+| 24 Dec | 5.3 cm left       |
+| 26 Dec | 5.1 cm left       |
 
-In the second case the option gained almost nothing in this test.
+At first it was given here as 3 cm, and perhaps only a wrong measure. **It is
+real**, and three things say so:
 
-The logs point to a real one, without proving it. Over five days (3, 5, 8, 11
-and 24 Dec) the drill read 2 to 3 cm more to the left with its discs down than
-lifted (0 to 5 cm by day), with the same settings, and on three of them it read
-about 0 lifted. A wrong measure would show the same up or down. But there is
-little driving with it lifted: 50 to 190 m a day.
+- **The tape** ([the measures](#where-the-antennas-are)) puts the antenna 3 cm
+  further right than it was set, so the drill is further left than it was thought
+  to be, not nearer.
+- **The drill's own heading**, from its two antennas, points 1.1° to the right of
+  the way it moves, on level ground. It runs a little sideways, and 1.1° is 4.9 cm
+  at the discs. No roll zero comes into that.
+- **New roll zeros** on both machines on 26 December did not change it.
 
-**It is not the roll zeros.** On 26 December both were found again by turning
-round, just before the test, and the 3 cm were still there. What is left is the
-place of the drill's antennas, or discs that pull to the left. The tape measure
-from the drawbar pin to each antenna is still to be done.
+Why it pulls is not known. Its two rows of discs are angled opposite ways, and the
+back row has the longer arm to the pin, but with the same force on every disc that
+gives only about 0.3°.
+
+**It hid behind another setting.** The tool was set 4 cm to the left (**Tool ›
+Offset**), and the tape says its discs are in line with the pin. So the tractor
+drove 4 cm to the right of the line, and that made up for most of the pull by luck.
+For this drill:
+
+- Line shift **on**: offset 0. The line shift takes care of the pull.
+- Line shift **off**: 4 cm to the left, which leaves the drill about 1 cm off on
+  level ground.
+
+**To check yours**, with two antennas on the implement: measure from the middle of
+the pin to each antenna. The right one's place, in metres to the right of the pin's
+line, is half the distance between the two, plus (right² − left²) divided by twice
+that distance. Here: 1.22 + (3.91² − 3.92²) / 4.88 = 1.20 m. A mistake of 1 cm with
+the tape is 1.6 cm in the answer.
 
 ### The first 25 m after a U-turn
 
 There the option did harm. The drill was still swinging in behind the tractor,
 the option took that swing for a slide, and moved the line the wrong way.
 
-![Three charts. Left, the drill's slip against the tractor's roll in 5 m pieces, with the line slip = -3.2 cm + 0.7 cm per degree of roll. Middle and right, the drill's distance from its line over the first 60 m of the two worst starts. Middle, a straight line: with the option off it settles about 4 cm left after 8 m; with it on it goes to 20 cm left between 8 and 15 m and joins the other after 23 m. Right, a curved line: with the option off 5 cm right, then 13 cm left at 12 m; with it on 23 cm right at 2 m, then 18 cm left at 14 m, together again from 22 m](./img/drill-gps/slope-pass-start-24-dec.png)
+![Three charts. Left, the drill's slip against the tractor's roll in 5 m pieces, with the line slip = -5.3 cm + 0.7 cm per degree of roll. Middle and right, the drill's distance from its line over the first 60 m of the two worst starts. Middle, a straight line: with the option off it settles about 2 cm left after 8 m; with it on it goes to 18 cm left between 8 and 15 m and joins the other after 23 m. Right, a curved line: with the option off 7 cm right, then 11 cm left at 12 m; with it on 25 cm right at 2 m, then 16 cm left at 14 m, together again from 22 m](./img/drill-gps/slope-pass-start-24-dec.png)
 
 - In 20 of the 36 starts the shift (or, with the option off, what it would have
   been) was more than 5 cm away from where it settled later, between 4 and 16 m
   into the pass.
 - In 7 of the 18 passes the drill was then further off than with the option
-  off, by more than 1 cm. The worst one: 20 cm left instead of 4 cm, for about
-  15 m.
-- From 10 to 25 m into the pass the typical distance from the line was 9.8 cm
-  with the option off and 8.8 cm with it on: far off both ways.
+  off, by more than 1 cm. The worst one: 18 cm left instead of 2 cm, for about 15 m.
+- From 10 to 25 m into the pass the typical distance from the line was 8.9 cm with
+  the option off and 8.5 cm with it on: far off both ways.
 - With the option off, the drill was typically 30 cm away from where it settled
   later at 5 to 10 m, 10 cm at 10 to 15 m, 4.2 cm at 20 to 25 m, and about 3 cm
   from 30 m on. So here it needed 25 to 30 m.
@@ -444,12 +469,12 @@ drill's with its discs in the ground, as at work.
 **The drill's roll zero was changed by accident.** Two minutes into the test, a
 touch on the **Zero roll (on level ground)** button set it from −0.06° to −3.79°,
 and it stayed so to the end. The numbers here use the drill's place worked out again
-from the logged roll with the right zero. With the app's own zero, that
-calculation gives the app's own place within 2 mm. Since then the button
-[asks first](/implements/implement-gps/#in-agopenweb)
+from the logged roll with the right zero, and with the antenna where the tape puts
+it. With the app's own settings, that calculation gives the app's own place within 2
+mm. Since then the button [asks first](/implements/implement-gps/#in-agopenweb)
 (_Next beta._)<!-- next-beta #784 -->.
 
-![Two charts. Left, the drill's slip against the tractor's roll, one mark for each of the 16 passes, with a line of 1.4 cm for each degree: from 12 cm left with the left side 6° down to 8 cm right with the right side 7° down, and 3 cm left with no roll. Right, the drill's distance from its steady place over the first 40 m after the tractor is back on the pass, 12 passes, discs down early or on its wheels first. It starts more than 40 cm off on most passes, and from about 10 m most are inside or near the band of plus or minus 10 cm](./img/drill-gps/slope-and-settling-26-dec.png)
+![Two charts. Left, the drill's slip against the tractor's roll, one mark for each of the 16 passes, with a line of 1.4 cm for each degree: from 14 cm left with the left side 6° down to 6 cm right with the right side 7° down, and 5 cm left with no roll. Right, the drill's distance from its steady place over the first 40 m after the tractor is back on the pass, 12 passes, discs down early or on its wheels first. It starts more than 40 cm off on most passes, and from about 10 m most are inside or near the band of plus or minus 10 cm](./img/drill-gps/slope-and-settling-26-dec.png)
 
 _The letters are the lines' ends. Minus is to the left of travel, plus to the
 right._
@@ -458,33 +483,35 @@ right._
 
 | Line                  | Side slope | Slip one way | Slip the other way |
 | --------------------- | ---------- | ------------ | ------------------ |
-| Straight              | 0 to 3 %   | 2.4 cm left  | 4.0 cm left        |
-| Straight              | 7 to 8 %   | 4.5 cm right | 4.6 cm left        |
-| S-bend of 47 m radius | 4 to 9 %   | 1.4 cm right | 9.8 cm left        |
-| Curve of 100 m radius | 9 to 12 %  | 12.1 cm left | 7.4 cm right       |
+| Straight              | 0 to 3 %   | 4.5 cm left  | 6.1 cm left        |
+| Straight              | 7 to 8 %   | 2.4 cm right | 6.7 cm left        |
+| S-bend of 47 m radius | 4 to 9 %   | 0.7 cm left  | 11.9 cm left       |
+| Curve of 100 m radius | 9 to 12 %  | 14.2 cm left | 5.4 cm right       |
 
 - **1.4 cm downhill for each degree** of the tractor's roll, on straight lines and
   on curves alike. That is more than on the days before (0.7 to 1.0 cm).
-- With no roll, 3.0 cm to the left, both ways: the same as before, with new roll
-  zeros. See [Is the 3 cm real?](#is-the-3-cm-real).
+- With no roll, 5.1 cm to the left, both ways: the same as before, with new roll
+  zeros. See [The drill pulls 5 cm to the left](#the-drill-pulls-5-cm-to-the-left).
 - With the option off, this is how far the drill ran off its line, 7 cm on average.
-  It is the slip, the tractor's own distance from its line, and on the curve
-  about 5 cm that a trailed drill runs inside the bend:
+  It is the slip, the tractor's own distance from its line, the 4 cm to the right
+  that the tractor drove for the tool's offset, and on the curve about 5 cm that a
+  trailed drill runs inside the bend:
 
   | Line               | One way    | The other way |
   | ------------------ | ---------- | ------------- |
-  | Straight, 0 to 3 % | 3 cm left  | 6 cm left     |
-  | Straight, 7 to 8 % | 5 cm right | 8 cm left     |
-  | S-bend, 4 to 9 %   | 1 cm right | 10 cm left    |
-  | Curve, 9 to 12 %   | 16 cm left | 9 cm right    |
+  | Straight, 0 to 3 % | 1 cm left  | 4 cm left     |
+  | Straight, 7 to 8 % | 7 cm right | 6 cm left     |
+  | S-bend, 4 to 9 %   | 3 cm right | 8 cm left     |
+  | Curve, 9 to 12 %   | 14 cm left | 11 cm right   |
 
-- On the steepest line, the curve, 9 and 6 cm of it were the tractor's own distance
-  from its line, which **Move the line so the implement stays on it** does not
-  correct.
+- On the steepest line, the curve, about 9 and 6 cm of it were the tractor's own
+  distance from its line, which **Move the line so the implement stays on it** does
+  not correct.
 - **This is no test of the option.** By the app's own reading it held the drill
   within 1 cm of its line on 7 of 8 passes. But that reading had the wrong roll
-  zero: the drill was really 7 to 11 cm to the right of its line on seven passes,
-  and 1 cm on the other. For off against on, the test of
+  zero: the drill was really 9 to 13 cm to the right of its line on seven passes,
+  and 3 cm on the other. With every setting right it would have been about 2.5 cm
+  off on average: that is worked out, not measured. For off against on, the test of
   [24 December](#24-december-the-line-shift-off-and-on-on-a-side-slope) stands.
 
 ### Settling after the U-turn
@@ -616,9 +643,7 @@ cross-track columns were empty.
 - **The last 8 cm**: the drill is now about 4 cm off the model and the
   tractor about 2 cm left of its line both ways. Next: Smart WAS while
   sowing, on a long straight pass with good signal.
-- **The small fixed offset to the left** with no roll (3.5 cm on 3 Dec, 1 to
-  2 cm on 5 and 8 Dec, 2.6 cm on 23 Dec, 3.2 cm on 24 Dec, 3.0 cm on 26 Dec) is
-  not explained yet, and the result of 24 Dec [hangs on it](#is-the-3-cm-real).
-  Both roll zeros were found again on 26 Dec and it is not them. To check: the pin
-  to the drill's antennas with a tape, and the joints of a few passes on flat
-  ground with the line shift off.
+- **Why the drill pulls 5 cm to the left** on level ground: it is
+  [real](#the-drill-pulls-5-cm-to-the-left), but the cause is not known.
+- **The line shift with every setting right**: the antenna's place, the drill's roll
+  zero and an offset of 0 have not been driven together yet.
