@@ -86,11 +86,10 @@ Switching the tablet itself on when the charger gets power is up to the
 tablet: not every maker offers it.
 
 Seen working on a Samsung Galaxy Tab S7 FE on 24 December 2026, with the beta
-of that day. It opened, but took a while: give it time.
-
-From the beta of 26 December 2026 on, the app asks Android to be among the first
-to open, so its **Starting AgOpenWeb (fork)…** window should show sooner. How much sooner has
-not been measured yet.
+of that day, but it took a while to open. From the beta of 26 December 2026 on,
+the app asks Android to be among the first to open. An installer who tried that
+beta the same day found that it opens quicker. How much quicker was not measured,
+so give it time.
 
 ### Closing it, and switching the computer off (Windows)
 
