@@ -62,9 +62,23 @@ lengths and the width first.
 - A tool profile made with **New** in the Vehicle & Tool profile list starts
   with **Sections only** and no imported drawing, so pick its picture, or
   [choose the implement first](#a-new-tool-by-its-implement). Its other
-  measures are copied from the tool in use.
+  measures are copied from the tool in use, and the line at the bottom says of
+  which tool (_Next beta._)<!-- next-beta #781 -->: check its width, offset and
+  overlap.
 - **Imported drawing**, under the list: a picture you drew yourself, shown in
   place of the app's. See [Your own machine pictures](/implements/own-pictures/).
+
+### The sections over the picture
+
+The sections show as a strip across the picture, where it works, in the colours
+of the section buttons. The strip is always at least 10 pixels deep on the
+screen, so with a wide boom all in view you still see which sections are on
+(_Next beta._)<!-- next-beta #780 -->. Zoomed in, it is as thin as the picture
+asks.
+
+![A tractor with a 32 m sprayer on its rear links, seen from above with the whole boom in view. The strip over the boom has eight sections: the second and the seventh are red, the others yellow, the same as the section buttons at the bottom](./img/sections-over-picture.png)
+
+_In the simulator: 8 sections of 4 m, two of them off._
 
 ### A new tool by its implement
 
@@ -78,12 +92,24 @@ tool: choose the implement…** names a new tool for you:
    you typed before choosing is kept.
 2. Press **New**. The profile is made with that implement's picture on the map
    and its tool type (Front Fixed, Rear Fixed, TBT or Trailing).
-3. Set its width and hitch in **Configure Tool…**: they, and the sections, are
-   copied from the tool in use, as for any new tool.
+3. Set its width, sections and hitch in **Configure Tool…**. It starts with the
+   app's first values: offset 0, overlap 0 and one section of 1 m. Nothing comes
+   from the tool in use.
+
+:::note[Next beta]
+<!-- next-beta #781 -->
+
+Not in the beta of 26 December 2026: it comes with the next one. There, the new
+tool copies every measure of the tool in use, so check its offset and overlap too.
+:::
 
 - The list has only what fits the vehicle in use: a combine gets its two
   headers.
-- With nothing chosen, **New** works as before.
+- With nothing chosen, **New** makes a copy of the tool in use, without its
+  picture.
+- **Reset**, under Tool, puts every setting of the Default tool profile back to
+  its first value (_Next beta._)<!-- next-beta #781 -->. In the official app the
+  zones, the switches and the section widths of the last tool stay in it.
 - It is not there with **Map drawings** off, or with New, Rename and Delete of
   profiles locked by the [installer lock](/about/installer-lock/).
 - An installer's idea. The official app has no implement pictures to choose
