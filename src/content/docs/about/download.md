@@ -103,14 +103,6 @@ Only in the app's own window on Windows, not in a browser.
   says what to do first.
 - **Cancel** goes back.
 
-:::note[Next beta]
-<!-- next-beta #807 #808 -->
-
-With the beta of 27 December 2026, on a Windows tablet used with a pen, the buttons of this
-box may not answer, and the on-screen keyboard may close after one letter. The next beta
-should put both right. Until then press with a finger, without sliding it.
-:::
-
 If the field or the settings could not be saved, the computer stays on and a
 box says to open AgOpenWeb again and check the field.
 

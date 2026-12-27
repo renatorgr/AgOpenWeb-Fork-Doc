@@ -41,7 +41,7 @@ GitHub login instead._
 - A **GitHub username** or an **email** is needed, so the maintainer can
   reply. An email goes only into the zip, never into the public issue.
 - When it has gone, the panel says **Sent as issue #…. Thank you!** with the issue's
-  number, in a green box with a tick (_Next beta._)<!-- next-beta #806 -->.
+  number, in a green box with a tick.
 - With no internet, the report waits in the app and is sent by itself when the
   device is back online.
 - A build of your own (with local changes, or not published on GitHub) can't

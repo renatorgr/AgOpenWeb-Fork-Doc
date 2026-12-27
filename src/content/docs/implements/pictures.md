@@ -83,24 +83,11 @@ _In the simulator: 8 sections of 4 m, two of them off._
 **Over any other implement** it is thin, at least 4 pixels, and has no black
 outline until it is 8 pixels deep, so you see the machine under it.
 
-:::note[Next beta]
-<!-- next-beta #810 -->
-
-In the beta of 27 December 2026 the strip is at least 10 pixels deep over every
-implement, with its outline.
-:::
-
 ![Three machines seen from above at work, each with a thin strip of nine sections across it, yellow for on and red for off: a triple mower, a rake with four rotors and a manure spreader. The machines show above and below the strip](./img/sections-over-others.png)
 
 _In the simulator: 9 sections, three of them off._
 
 ### The parts that turn
-
-:::note[Next beta]
-<!-- next-beta #811 -->
-
-Not in the beta of 27 December 2026: it comes with the next one.
-:::
 
 While the implement works, its turning parts turn on the map: the rotors of the
 rakes and the tedder, the mowers' discs, the power harrow's rotors, the discs of
@@ -171,13 +158,6 @@ picture:
 **The pattern goes the way the implement went**: in a curve, in a U-turn and on
 the headland it turns with it.
 
-:::note[Next beta]
-<!-- next-beta #809 -->
-
-In the beta of 27 December 2026 the pattern has one direction for the whole
-field, along the passes of the line in use.
-:::
-
 ![Four passes of a rake seen from above, on a curve: the green windrow in the middle of each pass bends with the curve and with the end of the U-turn at the top](./img/pattern-follows-implement.png)
 
 _In the simulator: a rake on a curved line, with the ends of its U-turns at the
@@ -215,7 +195,7 @@ On **Vehicle & Tool › Configure Vehicle… › Vehicle**:
 **Screen & Alerts › Display › Rolling Wheels** makes the tyres' tread move as
 the wheels roll. Off, the tyres look the same, standing still, and the drive
 tyres' lugs point the way they drive. It also stops [the implement's parts that
-turn](#the-parts-that-turn) (_Next beta._)<!-- next-beta #811 -->.
+turn](#the-parts-that-turn).
 
 ![The whole Screen & Alerts panel: Display with Rolling Wheels on, Guidance Bar, UI Size, Field Card Background at 50 %, VT & Web Cards, On-Screen Buttons and Alerts & Sounds](./img/screen-alerts.png)
 

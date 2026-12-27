@@ -275,12 +275,6 @@ _In the simulator, with pretend bases._
 
 ## The battery on the status bar
 
-:::note[Next beta]
-<!-- next-beta #812 -->
-
-Not in the beta of 27 December 2026: it comes with the next one.
-:::
-
 The far right of the status bar shows the tablet's battery, and whether the
 charger is there. If the plug shakes loose in the cab, you see it before the
 tablet goes off.
