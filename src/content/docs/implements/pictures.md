@@ -71,13 +71,28 @@ lengths and the width first.
 ### The sections over the picture
 
 The sections show as a strip across the picture, where it works, in the colours
-of the section buttons. The strip is always at least 10 pixels deep on the
-screen, so with a wide boom all in view you still see which sections are on. Zoomed in, it is as thin as the picture
-asks.
+of the section buttons. Zoomed in, it is as thin as the picture asks.
+
+**Over a sprayer** the strip is always at least 10 pixels deep on the screen, so
+with a wide boom all in view you still see which sections are on.
 
 ![A tractor with a 32 m sprayer on its rear links, seen from above with the whole boom in view. The strip over the boom has eight sections: the second and the seventh are red, the others yellow, the same as the section buttons at the bottom](./img/sections-over-picture.png)
 
 _In the simulator: 8 sections of 4 m, two of them off._
+
+**Over any other implement** it is thin, at least 4 pixels, and has no black
+outline until it is 8 pixels deep, so you see the machine under it.
+
+:::note[Next beta]
+<!-- next-beta #810 -->
+
+In the beta of 27 December 2026 the strip is at least 10 pixels deep over every
+implement, with its outline.
+:::
+
+![Three machines seen from above at work, each with a thin strip of nine sections across it, yellow for on and red for off: a triple mower, a rake with four rotors and a manure spreader. The machines show above and below the strip](./img/sections-over-others.png)
+
+_In the simulator: 9 sections, three of them off._
 
 ### A new tool by its implement
 
