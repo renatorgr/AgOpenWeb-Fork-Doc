@@ -41,12 +41,14 @@ _A pretend steer module sent the angle and the roll in this picture._
   steer module answers, not only here. The official app has them too, from the release
   after 26.8.1.
 - The roll gauge shows the real IMU's roll. That comes with the GPS receiver's
-  messages, so the board needs a receiver plugged in, but no fix.
+  messages, so the board needs a receiver plugged in, but no fix. Leave its antenna
+  unplugged: a real fix turns the simulator off.
 - It shows while the simulator is on and a steer module answers, and does not start
   with **10x** on.
 - It is never saved, and goes off by itself when the simulator is turned off, 10x is
   turned on or the module is silent for 2 seconds.
-- Not tried with a real steering motor yet.
+- An installer has tried it on a real AiO board with a Keya motor, no wheel angle sensor
+  and the antenna unplugged: the wheels' angle and the IMU's roll both show.
 - An installer's idea. The official app has neither button.
 
 Fork Extras: **Steering tests**, for both buttons.
