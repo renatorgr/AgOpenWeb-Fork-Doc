@@ -145,8 +145,27 @@ picture:
   section colour.
 - **Plain coverage colour**: the official look.
 
-The pattern lies along the passes of the line in use.
+**The pattern goes the way the implement went**: in a curve, in a U-turn and on
+the headland it turns with it.
 
+:::note[Next beta]
+<!-- next-beta #809 -->
+
+In the beta of 27 December 2026 the pattern has one direction for the whole
+field, along the passes of the line in use.
+:::
+
+![Four passes of a rake seen from above, on a curve: the green windrow in the middle of each pass bends with the curve and with the end of the U-turn at the top](./img/pattern-follows-implement.png)
+
+_In the simulator: a rake on a curved line, with the ends of its U-turns at the
+top. Not tried on a tablet yet._
+
+- A job begun before this keeps the straight pattern. Once you work on it again, the
+  ground painted before shows only the work's colour, with no pattern.
+- Ground [painted by hand](/field/field-tools/#paint-or-erase-it-by-hand) has only
+  the colour too.
+- Zoomed out until a pass is only a few pixels wide, the map shows the colour with no
+  pattern.
 - A screen with no graphics card keeps the plain colour.
 
 ## The tractor
