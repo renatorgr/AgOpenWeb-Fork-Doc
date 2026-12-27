@@ -1,6 +1,6 @@
 ---
 title: The screen
-description: Hide the bar buttons you never use, fold the camera buttons away, the field card beside the buttons, a Rate and a ground left that count what is really worked, km/h, a calmer light bar number, how far the RTK base is, all the settings on one page to search and share, and the web cards.
+description: Hide the bar buttons you never use, fold the camera buttons away, the field card beside the buttons, a Rate and a ground left that count what is really worked, km/h, a calmer light bar number, how far the RTK base is, the tablet's battery, all the settings on one page to search and share, and the web cards.
 sidebar:
   order: 2
 ---
@@ -271,6 +271,30 @@ _In the simulator, with pretend bases._
   With a radio also when the firmware is older or the board is of another make,
   and 15 seconds after the radio goes silent.
 - Not tried with a real base yet.
+- An installer's idea. This has no switch.
+
+## The battery on the status bar
+
+:::note[Next beta]
+<!-- next-beta #812 -->
+
+Not in the beta of 27 December 2026: it comes with the next one.
+:::
+
+The far right of the status bar shows the tablet's battery, and whether the
+charger is there. If the plug shakes loose in the cab, you see it before the
+tablet goes off.
+
+![The status bar twice: on the charger, a battery with a green fill, a bolt and 65 % under it; with no charger, the whole sign in red, no bolt, 41 %](./img/battery-sign.png)
+
+_In the simulator, with a pretend battery. Not tried on a tablet yet._
+
+- **Green with a bolt**: the charger is there. It stays green with the battery
+  full, or when the tablet stops charging at 80 or 85 % to spare it.
+- **All red, no bolt**: it runs on the battery.
+- It is the battery of the device AgOpenWeb runs on. A second screen shows that
+  same battery, not its own.
+- A computer with no battery shows no sign.
 - An installer's idea. This has no switch.
 
 ## View All Settings
