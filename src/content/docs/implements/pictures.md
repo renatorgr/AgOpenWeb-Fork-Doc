@@ -94,6 +94,29 @@ implement, with its outline.
 
 _In the simulator: 9 sections, three of them off._
 
+### The parts that turn
+
+:::note[Next beta]
+<!-- next-beta #811 -->
+
+Not in the beta of 27 December 2026: it comes with the next one.
+:::
+
+While the implement works, its turning parts turn on the map: the rotors of the
+rakes and the tedder, the mowers' discs, the power harrow's rotors, the discs of
+the fertiliser spreader, the beaters of the manure spreader, the rollers, the
+finger wheels and the reel of the grain header.
+
+![A tedder behind a tractor, seen from above at three moments, 0.2 seconds apart: the arms of its six rotors have turned a little more in each](./img/parts-turn.png)
+
+_In the simulator, 0.2 s between one picture and the next. Not tried on a tablet yet._
+
+- They turn only with a section on and the tractor moving. Lifted or standing
+  still, they stop: so you see at a glance if the implement is working.
+- They turn slower than the real ones, so that you can see them turn.
+- Off with **Screen & Alerts › Display › Rolling Wheels**, which stops the
+  tyres too.
+
 ### A new tool by its implement
 
 On the tool side of **Vehicle & Tool**, above the name box, the list **New
@@ -191,7 +214,8 @@ On **Vehicle & Tool › Configure Vehicle… › Vehicle**:
 
 **Screen & Alerts › Display › Rolling Wheels** makes the tyres' tread move as
 the wheels roll. Off, the tyres look the same, standing still, and the drive
-tyres' lugs point the way they drive.
+tyres' lugs point the way they drive. It also stops [the implement's parts that
+turn](#the-parts-that-turn) (_Next beta._)<!-- next-beta #811 -->.
 
 ![The whole Screen & Alerts panel: Display with Rolling Wheels on, Guidance Bar, UI Size, Field Card Background at 50 %, VT & Web Cards, On-Screen Buttons and Alerts & Sounds](./img/screen-alerts.png)
 
