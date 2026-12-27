@@ -40,9 +40,10 @@ Max Limit rules come from those runs.
 
 ### Each side on its own
 
-Some steering does not answer the same way to each side: a single-rod cylinder
-turns the wheels faster one way, and a valve can need more to start one way
-than the other. The step measures each side and can set:
+Some steering does not turn equally fast to both sides, and a valve can need more
+to start one way than the other. It can happen on a tractor with two steering
+cylinders too: the user who asked for this has one. The step measures each side
+and can set:
 
 - **Minimum To Move Right** and **Minimum To Move Left**, each side its own;
 - **Slow the Faster Side (%)**, which slows the faster side down to the other
