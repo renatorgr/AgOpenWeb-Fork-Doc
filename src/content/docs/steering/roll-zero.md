@@ -125,12 +125,11 @@ Roll) take the zero from the roll of the last second, as the receiver or the
 IMU sent it:
 
 - They ask first, with the zero as it is and as it would be, and nothing changes
-  until **Confirm** (_Next beta._)<!-- next-beta #788 -->. **Remove Offset**, under
+  until **Confirm**. **Remove Offset**, under
   Zero Now, asks too.
 - While the tractor moves (0.5 km/h or more), and for a second after, the buttons are
   grey and read **Stop to zero the roll**. A question left open when the tractor drives
-  off closes by itself, and the message says that the roll zero is not changed
-  (_Next beta._)<!-- next-beta #788 #797 -->.
+  off closes by itself, and the message says that the roll zero is not changed.
 - Pressed twice, they give the same zero.
 - With no roll heard in the last second, they are refused and nothing changes.
 - Each one goes in the [calibration history](/steering/calibration-history/).

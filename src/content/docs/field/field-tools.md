@@ -15,7 +15,7 @@ A field drawn on a satellite photo is often a metre or two off the ground.
 
 1. Line the tractor up with the drawing using **GPS Offset Fix**. The red **0**
    between the arrows asks before it takes the offset off, so a finger that
-   misses an arrow loses nothing (_Next beta._)<!-- next-beta #788 -->.
+   misses an arrow loses nothing.
 2. Press **Move the field instead**.
 3. Choose whether the tracks move too (**Move the tracks too**).
 

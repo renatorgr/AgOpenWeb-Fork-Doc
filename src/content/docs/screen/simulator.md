@@ -46,12 +46,10 @@ _The simulator bar with no steer module answering, so without the two buttons._
 While a steer module answers, the simulator bar has two more buttons:
 
 - **Bench** lets the simulator move the real steering, for a bench test.
-- **Wheel** lets the real steering wheel drive the simulated tractor
-  (_Next beta._)<!-- next-beta #794 -->.
+- **Wheel** lets the real steering wheel drive the simulated tractor.
 
 See [Bench test](/steering/bench/). At UI size 130 or 150 %, the bar
-takes a second row on a small tablet, where it used to run off the screen
-(_Next beta._)<!-- next-beta #794 -->.
+takes a second row on a small tablet, where it used to run off the screen.
 
 ## The SIM button
 

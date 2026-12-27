@@ -58,14 +58,9 @@ tractor drives off closes by itself. With the implement's GPS not heard, the zer
 
 ![The question Zero the implement's roll? Only with the implement standing still on level ground: the roll it reads now becomes level. The zero goes from 0.00° to 0.41°. Below, the buttons Cancel and Confirm](./img/implement-roll-zero-asks.png)
 
-:::note[Next beta]
-<!-- next-beta #784 #797 -->
-
-Not in the beta of 26 December 2026: it comes with the next one. There, one touch
-on the button changes the zero at once, also while moving, and without a word: keep your finger off it when
-you scroll the card. It
+In the betas up to that of 26 December 2026, one touch on the button changed the zero at
+once, without a word. It
 [happened in a test](/implements/implement-gps-results/#26-december-slope-and-settling-each-pass-driven-once).
-:::
 
 The card then shows what is heard (the fix, the rate, the satellites, the
 correction age), whether each position was paired with the tractor's position
@@ -153,8 +148,11 @@ view, with the wheels drawn.
   corrections too old (`old_corrections`); only good fixes move the line. The
   column `line_steer` says if
   [the line was being moved](#move-the-line-so-the-implement-stays-on-it): 1
-  with the option on, 0 with it off. A last column, `slip_by_roll_cm`, is the
+  with the option on, 0 with it off. The column `slip_by_roll_cm` is the
   slip the tractor's roll tells, + right, empty until enough is learned.
+  `steer_angle` is the angle AutoSteer asks for, and the last column, `wheel_angle`, the one
+  the steer module's sensor read, in degrees, + right. It is empty with no reading in the
+  last 0.5 s, and in the simulator.
   A row with nothing worked out says why in its `no_pose` column, such as
   `not_rtk` for the implement's receiver without RTK.
 - A bug report holds the last 5 minutes of that day's file.

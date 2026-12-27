@@ -496,8 +496,7 @@ touch on the **Zero roll (on level ground)** button set it from −0.06° to −
 and it stayed so to the end. The numbers here use the drill's place worked out again
 from the logged roll with the right zero, and with the antenna where the tape puts
 it. With the app's own settings, that calculation gives the app's own place within 2
-mm. Since then the button [asks first](/implements/implement-gps/#in-agopenweb)
-(_Next beta._)<!-- next-beta #784 -->.
+mm. Since then the button [asks first](/implements/implement-gps/#in-agopenweb).
 
 ![Two charts. Left, the drill's slip against the tractor's roll, one mark for each of the 16 passes, with a line of 1.4 cm for each degree: from 14 cm left with the left side 6° down to 6 cm right with the right side 7° down, and 5 cm left with no roll. Right, the drill's distance from its steady place over the first 40 m after the tractor is back on the pass, 12 passes, discs down early or on its wheels first. It starts more than 40 cm off on most passes, and from about 10 m most are inside or near the band of plus or minus 10 cm](./img/drill-gps/slope-and-settling-26-dec.png)
 

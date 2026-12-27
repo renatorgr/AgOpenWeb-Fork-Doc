@@ -275,12 +275,6 @@ _In the simulator, with pretend bases._
 
 ## View All Settings
 
-:::note[Next beta]
-<!-- next-beta #793 -->
-
-Not in the beta of 26 December 2026: that beta has the official page.
-:::
-
 **File / Application Menu › View All Settings** shows every setting in use on one page.
 Nothing is changed there.
 

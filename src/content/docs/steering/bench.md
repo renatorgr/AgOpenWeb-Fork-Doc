@@ -22,12 +22,6 @@ the bench only.
 
 ## Wheel: the real steering drives the simulator
 
-:::note[Next beta]
-<!-- next-beta #794 -->
-
-Not in the beta of 26 December 2026: it comes with the next one.
-:::
-
 **Wheel**, beside Bench on the simulator bar, is the other way round: the simulated
 tractor is steered by the real wheels, at the angle the steer module sends. It is for
 showing a steering motor indoors, at a fair for example, with no GPS: turn the steering
@@ -45,7 +39,7 @@ _A pretend steer module sent the angle and the roll in this picture._
 - The status bar at the top shows two angles beside the heading, over the word **STEER**:
   the one the app asks for, and under it the one the wheels are at. They show whenever a
   steer module answers, not only here. The official app has them too, from the release
-  after 26.8.1 (_Next beta._)<!-- next-beta #798 -->.
+  after 26.8.1.
 - The roll gauge shows the real IMU's roll. That comes with the GPS receiver's
   messages, so the board needs a receiver plugged in, but no fix.
 - It shows while the simulator is on and a steer module answers, and does not start

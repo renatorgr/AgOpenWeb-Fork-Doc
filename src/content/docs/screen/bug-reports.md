@@ -33,7 +33,7 @@ GitHub login instead._
   issue is public: it shows the title, the description, the app's version and
   system, and the GitHub username if you give one. The zip never goes on it,
   only a link that opens for the maintainer.
-- The version is the app's own, for example 26.8.1 (_Next beta._)<!-- next-beta #796 -->.
+- The version is the app's own, for example 26.8.1.
   Reports from the betas up to that of 26 December 2026 say 1.0.0.0 whatever the app: only
   the commit beside it is right.
 - A title and description help, but are not needed: on a tractor there is
@@ -89,7 +89,8 @@ So this fork can keep the whole day, once its extra is switched on:
 
 - Every GPS position and every line of the log go to the `DayLogs` folder in
   the data folder, a file a day (`gps_<date>.csv`, `log_<date>.txt`). The GPS
-  rows also have `sats`, `hdop` and `rtk_hold_m` at the end.
+  rows also have `sats`, `hdop`, `rtk_hold_m` and `wheel_angle` at the end: the angle the
+  wheels are at, beside `steer_angle`, the one asked for.
 - A report sent to the fork's maintainer takes everything written since the
   last report sent (with none sent yet, today's), and the implement's GPS file
   too. Send one at the end of each job and it holds the whole job.

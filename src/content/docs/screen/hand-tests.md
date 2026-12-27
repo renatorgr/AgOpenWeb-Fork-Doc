@@ -27,7 +27,7 @@ switches the simulator, and never changes a steering setting.
 4. Tap a test to start it. The window shows **Do** and **Should** for each
    step, and the buttons **As Expected**, **Not as Expected** (opens a note),
    **◀ Back**, **Note…** and **Stop Test**.
-5. At the end it asks **Passed** or **Failed**.
+5. At the end it asks **Passed** or **Failed**, and the list comes back where you left it.
 
 | The list                                                                                                                                                                                                                                                                               | A step                                                                                |
 | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------- |

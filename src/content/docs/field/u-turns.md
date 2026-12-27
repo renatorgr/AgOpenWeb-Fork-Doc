@@ -218,6 +218,18 @@ wheelbase at 23° turns no tighter than 6.4 m.
 - [Go around](/field/obstacles/#going-round) bends already keep to the same
   limit.
 
+## The tractor runs wide of a U-turn
+
+Too fast for its wheels, a tractor can leave the U-turn's path. More than 4 m off it,
+AutoSteer goes off with the alarm, and the screen says "AutoSteer off: the tractor is more
+than 4 m off the U-turn. Finish the turn by hand, and take the next one slower."
+
+- Finish the turn by hand, line up on a pass and switch AutoSteer on again there.
+- Before, the app took the turn as done and left AutoSteer on: it steered to the next pass
+  from 20 to 35 m away, and across it. That was seen on a round field in the simulator, at
+  15 km/h where the app asked for 8. The official app still steers on.
+- It is always on: it has no switch in Fork Extras.
+
 ## Slow down before a U-turn
 
 A sound, and the speed to slow down to, when the steering would take the
