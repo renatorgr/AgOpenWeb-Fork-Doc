@@ -112,12 +112,6 @@ app.
 
 ## The day's work in a shared folder
 
-:::note[Next beta]
-<!-- next-beta #803 -->
-
-Not in the beta of 27 December 2026: it comes with the next one.
-:::
-
 **File / Application Menu › Fork Extras**, under the groups, has the box
 **Send the Day's Work**. It puts the day's records in a folder of a cloud drive
 on the computer (Google Drive for desktop, for example), to look at them on

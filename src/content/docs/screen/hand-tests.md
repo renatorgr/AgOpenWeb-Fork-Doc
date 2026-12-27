@@ -73,7 +73,7 @@ list, **Shared folder**:
   **Load Tests…** and the results stay on the computer.
 - The same folder can take
   [the day's work](/screen/bug-reports/#the-days-work-in-a-shared-folder), in a
-  folder of its own, `Work records` (_Next beta._)<!-- next-beta #803 -->.
+  folder of its own, `Work records`.
 
 ## Tests the app sets up
 

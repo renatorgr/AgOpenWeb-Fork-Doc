@@ -30,8 +30,7 @@ build.
 - A setting of an extra that is switched off is hidden, not lost: it is there
   again when the extra is switched back on.
 - Under the groups, the box **Send the Day's Work** is not an extra: see
-  [The day's work in a shared folder](/screen/bug-reports/#the-days-work-in-a-shared-folder)
-  (_Next beta._)<!-- next-beta #803 -->.
+  [The day's work in a shared folder](/screen/bug-reports/#the-days-work-in-a-shared-folder).
 
 :::note[Always on]
 The safety stops (a hard fence, a hard obstacle, the end of a pass with no
