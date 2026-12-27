@@ -113,8 +113,8 @@ tool in use, so check its offset and overlap too.
 - With nothing chosen, **New** makes a copy of the tool in use, without its
   picture.
 - **Reset**, under Tool, puts every setting of the Default tool profile back to
-  its first value (_Next beta._)<!-- next-beta #781 -->. In the official app the
-  zones, the switches and the section widths of the last tool stay in it.
+  its first value (_Next beta._)<!-- next-beta #781 -->. In the official app, up
+  to release 26.8.1, the zones, the switches and the section widths of the last tool stay in it.
 - It is not there with **Map drawings** off, or with New, Rename and Delete of
   profiles locked by the [installer lock](/about/installer-lock/).
 - An installer's idea. The official app has no implement pictures to choose

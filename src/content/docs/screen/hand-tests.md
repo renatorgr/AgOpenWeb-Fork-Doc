@@ -105,18 +105,13 @@ the top of the window says what to do next, also with the window folded:
 What to do now also comes once as a message with a sound.
 
 The metres still to go are counted down in large figures, with a bar that
-empties over the last 30 m. **Metres always mean wait.** At the place itself they
-give way to **NOW** in a filled yellow box: do it at once.
+empties over the last 30 m. There are two kinds:
 
-![Four of the boxes. Keep the implement UP until NOW shows, lower in 24 m. LOWER the implement at once, with LOWER NOW in a yellow box. The implement is down, get ready, but keep it DOWN until NOW shows, lift in 12 m. In green: Pass 2L is good, LIFT the implement at once, with LIFT NOW in a yellow box](./img/hand-test-countdown.png)
+- **IN** means wait: these are the metres to the place itself.
+- **WITHIN** means do it now: these are the metres left to do it in, so do not wait for
+  zero.
 
-:::note[Next beta]
-<!-- next-beta #785 -->
-
-Not in the beta of 26 December 2026: it comes with the next one. There, the
-box has no NOW. It counts the metres to the last place where it may still be done
-(**LOWER WITHIN**, **LIFT WITHIN**), so do not wait for its zero.
-:::
+![Four of the boxes. Keep the implement UP, lower in 24 m. LOWER the implement now, lower within 9 m, with a yellow bar. The implement is down, get ready to lift, lift in 12 m. In green: Pass 2L is good, LIFT the implement now, lift within 13 m](./img/hand-test-countdown.png)
 
 **A pass counts** when its whole measured part was driven within 1 m of it, with
 AutoSteer on, RTK fixed, the settings as asked, and the implement lowered in its

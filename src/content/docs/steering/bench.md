@@ -42,6 +42,10 @@ _A pretend steer module sent the angle and the roll in this picture._
   follows its line only as well as that motor does.
 - **It moves nothing real**: only Bench does. So it does not ask first, and turns
   green.
+- The status bar at the top shows two angles beside the heading, over the word **STEER**:
+  the one the app asks for, and under it the one the wheels are at. They show whenever a
+  steer module answers, not only here. The official app has them too, from the release
+  after 26.8.1 (_Next beta._)<!-- next-beta #798 -->.
 - The roll gauge shows the real IMU's roll. That comes with the GPS receiver's
   messages, so the board needs a receiver plugged in, but no fix.
 - It shows while the simulator is on and a steer module answers, and does not start
