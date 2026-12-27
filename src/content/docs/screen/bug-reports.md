@@ -40,6 +40,8 @@ GitHub login instead._
   often no time to type.
 - A **GitHub username** or an **email** is needed, so the maintainer can
   reply. An email goes only into the zip, never into the public issue.
+- When it has gone, the panel says **Sent as issue #…. Thank you!** with the issue's
+  number, in a green box with a tick (_Next beta._)<!-- next-beta #806 -->.
 - With no internet, the report waits in the app and is sent by itself when the
   device is back online.
 - A build of your own (with local changes, or not published on GitHub) can't
@@ -117,7 +119,7 @@ app.
 on the computer (Google Drive for desktop, for example), to look at them on
 another computer without a bug report or a copy by hand.
 
-![The box Send the Day's Work: what it sends and never sends, the shared folder, Automatically when a field is closed Off, Send Today's Work Now, and under it Sent 15:38, 4 files, 169 kB, with the names of the files](./img/send-the-days-work.png)
+![The box Send the Day's Work: what it sends and never sends, the shared folder, Automatically when a field is closed Off, Send Today's Work Now, and under it a green box with a tick, Sent 20:26, 4 files, 164 kB, and the names of the files](./img/send-the-days-work.png)
 
 _Taken with a pretend Drive folder on a Linux computer. On Windows the folder
 is in the drive that Google Drive makes._
