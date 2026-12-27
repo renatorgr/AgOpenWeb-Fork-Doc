@@ -120,9 +120,11 @@ Settings › Switch Off When the Power Goes**.
 - **Keep It On** leaves the computer on until the power has been back once. The
   power coming back, AutoSteer on or the tractor moving stop the count too.
 
-:::caution[Not tried on Windows yet]
-Tried only in a test build on Linux, with a pretend power cut. The first times,
-stay by the computer and check that the field was saved.
+:::caution[Switching off: not tried on Windows yet]
+Closing AgOpenWeb was tried on Windows on 27 December 2026, and works. Switching the
+computer off, from the box or when the power goes, was tried only in a test build on
+Linux, with a pretend power cut. The first times, stay by the computer and check that the
+field was saved.
 :::
 
 An installer's idea. On Android no app can switch the tablet off.
