@@ -109,3 +109,62 @@ since 19 December 2026: a whole day of your GPS positions kept on your
 computer, and sent with a report, is yours to choose).
 Off, nothing is kept and a report has the last 5 minutes, as in the official
 app.
+
+## The day's work in a shared folder
+
+:::note[Next beta]
+<!-- next-beta #803 -->
+
+Not in the beta of 27 December 2026: it comes with the next one.
+:::
+
+**File / Application Menu › Fork Extras**, under the groups, has the box
+**Send the Day's Work**. It puts the day's records in a folder of a cloud drive
+on the computer (Google Drive for desktop, for example), to look at them on
+another computer without a bug report or a copy by hand.
+
+![The box Send the Day's Work: what it sends and never sends, the shared folder, Automatically when a field is closed Off, Send Today's Work Now, and under it Sent 15:38, 4 files, 169 kB, with the names of the files](./img/send-the-days-work.png)
+
+_Taken with a pretend Drive folder on a Linux computer. On Windows the folder
+is in the drive that Google Drive makes._
+
+1. Make a folder named `Agopenweb` in your Google Drive, and tap **Find Drive
+   Folder**. It is the same folder as the
+   [hand tests' shared folder](/screen/hand-tests/#a-shared-folder), where
+   another one can be chosen by its path.
+2. Tap **Send Today's Work Now**, or switch on **Automatically when a field is
+   closed** (off at first). Then it sends 10 seconds after a field is closed,
+   and when the app starts.
+
+The files go to `Work records` in that folder, each with the day and the
+computer's name:
+
+| File                | What it has                                                                   |
+| ------------------- | ----------------------------------------------------------------------------- |
+| `gps_…zip`          | the day's GPS positions, from the whole day's logs                            |
+| `log_…zip`          | the day's log lines, from the whole day's logs                                |
+| `ImplementGps_…zip` | the implement's GPS, when it has its own                                      |
+| `jobs_…zip`         | the jobs worked that day, with their fields, and the calibrations of that day |
+| `day_…txt`          | a list of what each zip has, and of what was left out                         |
+
+- The GPS positions and the log lines are there only with **Whole day's logs
+  kept** on (off at first). With it off, the box says so.
+- A zip has at most 9 MB; what does not fit goes in a second one, `_2`.
+- Each send also looks at the 3 days before, and sends the ones that changed
+  since they were last sent. A day sent again takes the place of the first.
+- The line under the button says what was done: **Sent** with the time and the
+  size, **Nothing new to send**, **Nothing to send for today**, or why it was
+  not sent.
+- Never sent: the app's settings, the AgShare link, the NTRIP casters, the
+  treatment records and the fields' pictures. A field's file over 5 MB is left
+  out, and the list says so.
+
+The zips hold your GPS positions and your fields: whoever can open that Drive
+folder can see them.
+
+:::caution[Not tried with a real Google Drive yet]
+Tried so far with a pretend Drive folder. After the first send, check that the
+files show in Google Drive.
+:::
+
+The official app has no such box.

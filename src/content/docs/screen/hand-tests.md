@@ -71,6 +71,9 @@ list, **Shared folder**:
   and copies your results there as `hand-test-results-<computer>.jsonl`.
 - The folder chosen is kept for that computer. With none, the tests come from
   **Load Tests…** and the results stay on the computer.
+- The same folder can take
+  [the day's work](/screen/bug-reports/#the-days-work-in-a-shared-folder), in a
+  folder of its own, `Work records` (_Next beta._)<!-- next-beta #803 -->.
 
 ## Tests the app sets up
 

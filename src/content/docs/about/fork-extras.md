@@ -12,7 +12,7 @@ build.
 
 ## How the switches behave
 
-![The Fork Extras page as it opens: eight folded groups, Steering, U-turns, Field, headland and obstacles, Field card, Map and screen, Simulator, Bug reports, logs and diagnostics, and Cards and AgShare, each saying how many of its extras are on: Steering 5 of 6, Map and screen 4 of 5, Bug reports, logs and diagnostics 1 of 3, the others all on](./img/fork-extras-groups.png)
+![The Fork Extras page as it opens: eight folded groups, Steering, U-turns, Field, headland and obstacles, Field card, Map and screen, Simulator, Bug reports, logs and diagnostics, and Cards and AgShare, each saying how many of its extras are on: Steering 5 of 6, Map and screen 4 of 5, Bug reports, logs and diagnostics 1 of 3, the others all on; under them the box Send the Day's Work, with no shared folder set, and Always on](./img/fork-extras-groups.png)
 
 - The extras are in 8 groups that fold: tap a group to open it. Each group
   says how many of its extras are on.
@@ -29,6 +29,9 @@ build.
   starts.
 - A setting of an extra that is switched off is hidden, not lost: it is there
   again when the extra is switched back on.
+- Under the groups, the box **Send the Day's Work** is not an extra: see
+  [The day's work in a shared folder](/screen/bug-reports/#the-days-work-in-a-shared-folder)
+  (_Next beta._)<!-- next-beta #803 -->.
 
 :::note[Always on]
 The safety stops (a hard fence, a hard obstacle, the end of a pass with no
@@ -42,7 +45,7 @@ that, install the official one.
 In the page's groups and order. "Off" is what the app does with the extra
 switched off.
 
-![The whole Fork Extras page with every group opened: each extra with its On or Off button, what it does when on, and the official way when off. Off: the colours on the Steer Response slider, the XTE display filter, the whole day's logs and the diagnostics line; the U-turn planner, named U-turns by the search planner, is on](./img/fork-extras-page.png)
+![The whole Fork Extras page with every group opened: each extra with its On or Off button, what it does when on, and the official way when off. Off: the colours on the Steer Response slider, the XTE display filter, the whole day's logs and the diagnostics line; the U-turn planner, named U-turns by the search planner, is on. The box Send the Day's Work is under the groups](./img/fork-extras-page.png)
 
 ### Steering
 
@@ -133,7 +136,7 @@ off there until its version 1.0. This fork runs them.
 - [Forwards or reverse known at the start](/steering/start-direction/)
 - [Colours on the Steer Response slider](/steering/tuning/#colours-on-the-steer-response-slider)
 - [Map drawings](/implements/pictures/)
-- [Bug report, whole day's logs](/screen/bug-reports/)
+- [Bug report, whole day's logs, Send the Day's Work](/screen/bug-reports/)
 - [The U-turn planner](/field/u-turns/#the-official-apps-u-turn-planner)
 - [Headland, U-turn skip and line kept per implement](/implements/per-implement/)
 - [A zone for each line](/field/line-zones/)
