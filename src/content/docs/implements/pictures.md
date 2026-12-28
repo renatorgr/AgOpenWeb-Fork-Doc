@@ -101,7 +101,7 @@ _In the simulator, 0.2 s between one picture and the next._
 - They turn only with a section on and the tractor moving. Lifted or standing
   still, they stop: so you see at a glance if the implement is working.
 - They turn slower than the real ones, so that you can see them turn.
-- Off with **Screen & Alerts › Display › Rolling Wheels**, which stops the
+- Off with **Screen & Alerts › Display › [Moving Parts](#the-tractor)**, which stops the
   tyres too.
 
 ### A new tool by its implement
@@ -192,12 +192,18 @@ On **Vehicle & Tool › Configure Vehicle… › Vehicle**:
 - **Imported drawing**: a picture you drew yourself, shown in place of the
   app's. See [Your own machine pictures](/implements/own-pictures/).
 
-**Screen & Alerts › Display › Rolling Wheels** makes the tyres' tread move as
+**Screen & Alerts › Display › Moving Parts** makes the tyres' tread move as
 the wheels roll. Off, the tyres look the same, standing still, and the drive
 tyres' lugs point the way they drive. It also stops [the implement's parts that
 turn](#the-parts-that-turn).
 
-![The whole Screen & Alerts panel: Display with Rolling Wheels on, Guidance Bar, UI Size, Field Card Background at 50 %, VT & Web Cards, On-Screen Buttons and Alerts & Sounds](./img/screen-alerts.png)
+:::note[Next beta]
+<!-- next-beta #818 -->
+
+In the beta of 28 December 2026 this button is called **Rolling Wheels**. It does the same.
+:::
+
+![The whole Screen & Alerts panel: Display with Moving Parts on, Guidance Bar, UI Size, Field Card Background at 50 %, VT & Web Cards, On-Screen Buttons and Alerts & Sounds](./img/screen-alerts.png)
 
 The tractor's tail lights sit on its mudguards and light up as brake lights
 when it slows down, and the 3-point links are drawn to the implement's pins.
