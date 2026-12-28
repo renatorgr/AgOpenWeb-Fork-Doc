@@ -663,11 +663,36 @@ bends were driven by hand._
 - **The tractor itself ran 3.3 cm to the left of its line**, both ways. On 23 to 27
   December that was 0.3 to 1.4 cm. The line shift does not correct it, so the drill ran to
   the left with the tractor.
-- **Mud** made no difference that can be seen, at 6 to 7 km/h: 1.8 cm of slip not
-  explained on 330 m of straights in mud, 1.5 cm in the rest of the field.
+- **Mud** made a big difference where the drill sank: see [below](#in-the-mud).
 - **Uphill** the drill read about 0.2 cm further left for each 1 % of climb, on all four
   days looked at. Why is not known: a roll sensor turned a little in its mount on the
   tractor would do the same.
+
+### In the mud
+
+**Where the drill sank, it slid down the slope.** Five lines side by side show it: the
+same turn before them, the same way, AutoSteer on, and the tractor leaning 4 to 6° to the
+right. In two of them the drill sank. From 6 to 30 m after it went down:
+
+|                                   | Two lines where it sank | Three lines beside them |
+| --------------------------------- | ----------------------- | ----------------------- |
+| Slowest                           | 1.9 and 2.5 km/h        | 6.1 to 7.1 km/h         |
+| Drill off the model, typical      | 10 and 13 cm            | 2 to 4 cm               |
+| Drill off the model, at most      | 19 cm                   | 4 to 6 cm               |
+| Tractor off its own line, at most | 28 and 46 cm            | 6 to 13 cm              |
+
+![Two charts against the metres since the drill went down, 0 to 60. Above, the drill's distance from the model, up being down the slope: the two lines where it sank rise to 18 or 19 cm between 10 and 25 m and are back near 0 from about 35 m; the three lines beside them stay between 6 cm one way and 5 cm the other. Below, the speed: down to about 2 km/h on the two lines, 6 to 8 km/h on the others](./img/drill-gps/mud-28-dec.png)
+
+_The model has the 3.3 m and the slip by the tractor's roll in it, so this is what the mud
+added._
+
+- About 35 m after the start both lines were normal again.
+- In the other muddy places the drill was only 2 to 3 cm off the model.
+- **The work sensor lost its signal there**, with the drill still down in the mud: 108 m,
+  about 0.03 ha, which is not in the 2.2 ha.
+- So a log must not be read by the work signal alone. This page first said that mud made
+  no difference, because the metres with no signal had been left out. The height of the
+  drill's antenna tells the two apart: about 40 cm higher when the drill is lifted.
 
 ## Other things the logs showed
 
@@ -744,7 +769,8 @@ With the drill lifted at the turns it read "lifted".
 
 **On 28 Dec, sowing with the two sensors, it was lost again** when the drill leaned to the
 right: 14 % of the time at 3 to 4°, and 20 to 30 % above 4°. The app left 0.14 of the
-2.2 ha off the map. The gap from the sensors to the arm, and mud on them, are the next
+2.2 ha off the map. In the mud it was also lost with the drill down
+([above](#in-the-mud)). The gap from the sensors to the arm, and mud on them, are the next
 things to look at.
 
 ### The tractor's roll zero
