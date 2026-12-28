@@ -632,8 +632,7 @@ A tighter S-curve, of 22.5 m radius, was started and not finished: in its first 
 a hard boundary, the U-turn planner took the pass as ended and went to the next one. The
 planner is the official app's. The case was
 [reported there](https://github.com/AgOpenGPS-Official/AgOpenWeb/issues/1237), and
-[the fault is put right](/field/u-turns/#the-official-apps-u-turn-planner) in both apps
-(_Next beta._)<!-- next-beta #813 -->.
+[the fault is put right](/field/u-turns/#the-official-apps-u-turn-planner) in both apps.
 
 ## Other things the logs showed
 

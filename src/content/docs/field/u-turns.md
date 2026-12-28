@@ -238,6 +238,10 @@ wheels, which the steer wizard measures: see
 [Wheel speed](/steering/tuning/#wheel-speed). Not measured, a slow 15°/s is
 taken.
 
+It comes at every end of a pass, also where an obstacle cuts the pass in
+pieces and there is a U-turn before each one. The betas up to 27 December 2026 give
+it only at the first of those ends.
+
 Fork Extras: **Slow down before a U-turn**. The turn is steered the same
 either way.
 
@@ -278,11 +282,11 @@ the search planner**, and it changes the next time AgOpenWeb starts.
   hard obstacle, AutoSteer also stays on there between one way round and the next.
 - **A trailed implement round a bend**, beside a hard fence or an obstacle: the
   pass goes on where the implement fits as it is really pulled, and ends before
-  the bend where it does not (_Next beta._)<!-- next-beta #813 -->. Up to the beta of
-  27 December 2026 the app takes it as straight behind the tractor. A pass 2 m from a
-  hard fence can end before the bend, and AutoSteer then drives onto the next
-  pass with the implement down. On the inside of a bend the implement can go over
-  the fence, up to 1.5 m on the app's test curves.
+  the bend where it does not. The betas up to 27 December 2026 take it as straight
+  behind the tractor. With them a pass 2 m from a hard fence can end before the bend,
+  and AutoSteer then drives onto the next pass with the implement down. On the
+  inside of a bend the implement can go over the fence, up to 1.5 m on the app's
+  test curves.
 - Two AutoSteer guards (an obstacle ahead with no turn before it, and a line
   joined in the headland that runs out of the field) go by the planner's
   answer: they take AutoSteer off only where the planner has no turn, or when

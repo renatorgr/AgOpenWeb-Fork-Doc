@@ -161,7 +161,7 @@ the headland it turns with it.
 ![Four passes of a rake seen from above, on a curve: the green windrow in the middle of each pass bends with the curve and with the end of the U-turn at the top](./img/pattern-follows-implement.png)
 
 _In the simulator: a rake on a curved line, with the ends of its U-turns at the
-top. Not tried on a tablet yet._
+top._
 
 - A job begun before this keeps the straight pattern. Once you work on it again, the
   ground painted before shows only the work's colour, with no pattern.

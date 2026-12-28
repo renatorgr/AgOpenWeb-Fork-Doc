@@ -122,8 +122,8 @@ The three in the last group are built into the official app too, but switched
 off there until its version 1.0. This fork runs them.
 
 The **ISOBUS virtual terminal** also loads screens with a drawing area (a "graphics
-context"), which shows as a box with a label (_Next beta._)<!-- next-beta #814 -->. Without
-this, one such area has all of the implement's screens refused, and the upload stops at 99 %.
+context"), which shows as a box with a label. In the betas up to 27 December 2026 one such
+area has all of the implement's screens refused, and the upload stops at 99 %.
 Screens with an animation, a colour palette, an external object or a maker's own kind of
 object are still refused. Not tried with a real implement yet.
 

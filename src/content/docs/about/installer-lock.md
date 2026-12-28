@@ -74,7 +74,7 @@ was set up well, and reset everything._
   the app never removes it.
 - The Steer Wizard, opened on a steering already set up, asks first and says a
   restore point is kept, and so does Reset All Settings. With AutoSteer on, it first asks if it may take
-  AutoSteer off, as the official app does (_Next beta._)<!-- next-beta #815 -->.
+  AutoSteer off, as the official app does.
 - While the installer lock holds the resets, **Put Back** and **Delete** are
   hidden, except Put Back for the installer's setup.
 
