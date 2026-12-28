@@ -181,9 +181,9 @@ implement's own GPS puts it.
 
 - The implement turns about the same pin as the model: its place is the
   model's, turned by the difference between the two headings.
-- Only the sections and the painted area move. The steering, the U-turns and
-  the section bars drawn on the map stay on the model; the dashed line shows
-  where the implement is.
+- The sections and the painted area move, and the map draws the implement, its
+  picture and its section bars at the same place. The steering, the U-turns and
+  the guards at the fence stay on the model.
 - Its GPS is followed while both receivers are RTK fixed with a position of
   the same instant, and the implement is within 15° of the model. Without that
   for 1 s, the model's place is used again.
@@ -192,6 +192,20 @@ implement's own GPS puts it.
   stands still.
 - A **Trailing** tool only. With another type the box stays ticked, and the
   card says it is not used.
+
+:::note[Next beta]
+<!-- next-beta #819 -->
+
+In the beta of 28 December 2026 the map still draws the implement and its section
+bars where the model has them, so on a slope or in a bend they stand up to about
+10 cm beside the painted area.
+:::
+
+![The back of a tractor and a trailed seed drill from above, twice, in a bend. Left: the yellow section bar on the drill stands a little to the right of the dashed magenta line, and the green painted strip starts to the left of the drill. Right: the drill is turned a little more, its section bar lies under the dashed line and the green strip starts right behind it](./img/drawn-where-it-is.png)
+
+_The same moment of a drive played back in the app. Left: the drill drawn where
+the model has it, up to the beta of 28 December 2026. Right: drawn where its GPS
+puts it. The dashed magenta line is where the GPS has the drill in both._
 
 The line under the tick box says what is used:
 
