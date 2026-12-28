@@ -72,7 +72,8 @@ GitHub login instead._
 - **What an ISOBUS implement and the terminal said** to each other, in
   `isobus/terminal.log`, up to about 10 MB, the newest kept. None of the
   tractor's other messages. The log also says which part of an implement's
-  screens the terminal refused. Not tried with a real implement yet.
+  screens the terminal refused, and why (_Next beta._)<!-- next-beta #814 -->. Not tried with a
+  real implement yet.
 - **The boards' own lines**, as `[Board] …` in the log: what the steer module,
   the sprayer or the seed drill module wrote in its own log, and when it started
   again. A board keeps only its last lines, and loses them at a restart. It

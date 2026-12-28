@@ -608,10 +608,32 @@ fits the drill's own GPS best is where the drill really turns.
   (**Tool › Hitch**). So in tight curves the drill in the ground runs up to several
   centimetres from where the model puts it.
 
+### Would the right length alone help? No
+
+The 12 passes were played again on a computer, with the app's own rule and 3.3 m in place
+of 4.15 m. That is a replay, not a drive.
+
+- **The drill would stay as far from its line as before**: the same on the straight line,
+  0.6 cm worse on the 100 m curve and 0.2 cm better on the 30 m curves.
+- The reason is two errors that nearly cancel out. In the 30 m curves the tractor ran
+  12 to 17 cm outside its line, and the drill cuts in by about 12 cm.
+- So putting only one right makes it worse: with the drill's cut alone put right, the
+  drill would be about 14 cm off in those curves, not 6 cm.
+- The tractor turns less than its wheel angle says: 0.84 times with the drill's discs in
+  the ground, 0.90 times with the drill lifted. Whether the tyres slip or the wheel angle
+  reads too much is not known.
+- **In the simulator**, a tractor made to turn and slide like the real one, with
+  the length, the tractor and the curve all put right, took the drill from 3.6 to 2.4 cm in
+  30 m curves at 7 km/h, and from 5.8 to 2.6 cm at 10 km/h.
+
+This is not in the app. The curves of 22.5 m radius have to be driven first.
+
 A tighter S-curve, of 22.5 m radius, was started and not finished: in its first bend, beside
 a hard boundary, the U-turn planner took the pass as ended and went to the next one. The
-planner is the official app's, and the case was
-[reported there](https://github.com/AgOpenGPS-Official/AgOpenWeb/issues/1237).
+planner is the official app's. The case was
+[reported there](https://github.com/AgOpenGPS-Official/AgOpenWeb/issues/1237), and
+[the fault is put right](/field/u-turns/#the-official-apps-u-turn-planner) in both apps
+(_Next beta._)<!-- next-beta #813 -->.
 
 ## Other things the logs showed
 
