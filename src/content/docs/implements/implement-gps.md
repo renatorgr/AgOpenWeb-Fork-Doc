@@ -42,7 +42,8 @@ is on.
 
 ## In AgOpenWeb
 
-**Network IO › Implement GPS** (off at first) listens on UDP 9990.
+**Network IO › Implement GPS** (off at first) listens on UDP 9990. The round (i)
+beside it says which firmware the implement's board needs.
 
 - **Antenna height (m)** and **Antenna right of centre (m)**: the position
   antenna's height over the ground, and how far right of the implement's
@@ -66,7 +67,7 @@ The card then shows what is heard (the fix, the rate, the satellites, the
 correction age), whether each position was paired with the tractor's position
 of the same instant, and where the working centre is against the model.
 
-![The Implement GPS card in Network IO, in two halves side by side. Left: Implement 3 cm left of the model, the fix heard at 10 Hz with RTK fixed, Same instant as the tractor's fix, the roll and the WORK input, the antenna measures, Invert roll and Zero roll. Right: Zero by turning round, the options Its WORK input is the work switch and Move the line so the implement stays on it (not ticked), and Sections and painting where it really is (ticked), with Sections and painting by its GPS: 3 cm left of the model](./img/implement-gps-card.png)
+![The Implement GPS card in Network IO, in two halves side by side. Left: the round (i) beside the name, Implement 3 cm left of the model, the fix heard at 10 Hz with RTK fixed, Same instant as the tractor's fix, the roll and the WORK input, the antenna measures, Invert roll and the grey button Stop to zero the roll, as the tractor moves. Right: Zero by turning round, the options Its WORK input is the work switch and Move the line so the implement stays on it (not ticked), and Sections and painting where it really is (ticked), with Sections and painting by its GPS: 3 cm left of the model](./img/implement-gps-card.png)
 
 _In the app, with test senders playing both receivers. The card is long: its
 top half on the left, its bottom half on the right._

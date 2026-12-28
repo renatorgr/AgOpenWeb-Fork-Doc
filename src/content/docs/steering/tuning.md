@@ -64,7 +64,7 @@ After **Use these values** the boxes hold what the step found:
 
 _A run in the app on the emulated steer module of its own tests, set up with the
 left side 1.25 times as fast as the right. A real steering gives its own
-numbers._
+numbers. Both pictures are from before the round (i) below was there._
 
 :::note[Needs this fork's steer module firmware]
 The steer module must know these two values: the
@@ -72,6 +72,23 @@ The steer module must know these two values: the
 another firmware they stay at 0, the wizard says so, and the module steers as
 before.
 :::
+
+**The round (i)** beside each of the three settings opens a line that says which
+firmware it needs. Tap it again to close it. The app also asks the steer module's web page
+which firmware it has. With another one, or one from before 30 Nov 2026, the three
+are grey and locked, here and in the wizard. One **Minimum To Move**, which every
+firmware reads, shows above them:
+
+![Part of the AutoSteer page with another firmware on the board: Minimum To Move at 25 can be changed. Under it Minimum To Move Right, Minimum To Move Left and Slow the Faster Side (%) are grey, each with a round blue (i). The last one's is open: Works only with the AiO_WEB firmware (github.com/renatorgr/Boards), 30 Nov 2026 or newer. With any other firmware it does nothing. Locked: the board connected has another firmware, which cannot use it.](./img/sides-locked.png)
+
+_In the simulator. Not tried with a real board yet._
+
+- The values are kept, and can be changed again once the board has the right firmware.
+- With no board connected, nothing is locked.
+- A board whose web page does not answer three tries counts as another firmware.
+- An installer's idea. The lock and the (i) have no switch.
+- **If you write firmware**: yours can unlock them too, by saying that it takes them. See
+  [Settings the board's firmware must know](https://github.com/renatorgr/AgOpenWeb/blob/implements-extras/Docs/WEB_CLIENT.md#settings-the-boards-firmware-must-know).
 
 Before it offers them, the step checks that the module takes them, by the PWM
 the module reports while it drives each side. Each value is kept or left out
