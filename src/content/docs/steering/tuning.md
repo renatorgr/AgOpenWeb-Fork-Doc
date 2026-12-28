@@ -81,11 +81,13 @@ firmware reads, shows above them:
 
 ![Part of the AutoSteer page with another firmware on the board: Minimum To Move at 25 can be changed. Under it Minimum To Move Right, Minimum To Move Left and Slow the Faster Side (%) are grey, each with a round blue (i). The last one's is open: Works only with the AiO_WEB firmware (github.com/renatorgr/Boards), 30 Nov 2026 or newer. With any other firmware it does nothing. Locked: the board connected has another firmware, which cannot use it.](./img/sides-locked.png)
 
-_In the simulator. Not tried with a real board yet._
+_In the simulator. Seen locked on a real board with another firmware. Not tried yet on a real
+board with this fork's firmware, where they stay open._
 
 - The values are kept, and can be changed again once the board has the right firmware.
 - With no board connected, nothing is locked.
-- A board whose web page does not answer three tries counts as another firmware.
+- The lock can take about 20 seconds after the board connects: the app asks the board up to
+  three times before it decides. A board that never answers counts as another firmware.
 - An installer's idea. The lock and the (i) have no switch.
 - **If you write firmware**: yours can unlock them too, by saying that it takes them. See
   [Settings the board's firmware must know](https://github.com/renatorgr/AgOpenWeb/blob/implements-extras/Docs/WEB_CLIENT.md#settings-the-boards-firmware-must-know).
