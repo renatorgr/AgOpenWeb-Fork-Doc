@@ -52,8 +52,49 @@ the wheel angle. No sensor arm to bend, no zero to set.
 - **On the wheel**: a small
   [board in a box](https://github.com/renatorgr/Boards/tree/main/WheelImu_Board)
   with its own IMU chip, or a TM171 or a BNO085 wired to it, on the CAN bus. It
-  lies flat; upside down is fine.
+  lies flat; upside down is fine. Or a TM171 with no box,
+  [wired straight to the steer module](#a-tm171-with-no-box-on-the-radio-port).
 - **On the tractor**: a TM171, BNO085 or LSM6DSK320X, as for the heading.
+
+### A TM171 with no box, on the radio port
+
+:::caution[Not tried yet]
+Not tried on a real board or on a tractor yet. It needs the module's firmware of 28
+December 2026 or later.
+:::
+
+A TM171 on the knuckle can be wired straight to the Teensy, on the port of the
+correction radio (**Serial3**). It is one or the other: the radio comes out of its
+socket, and the corrections have to come from the app (NTRIP).
+
+| Wire of the TM171 | Where                                             |
+| ----------------- | ------------------------------------------------- |
+| TX                | the Teensy's pin 15 (RX3), the one the radio used |
+| GND               | GND of the board                                  |
+| Supply            | 5 V, as the tractor's TM171                       |
+
+1. **Before the TX goes on the pin**, power the TM171 alone and measure from TX to
+   GND. It must read about 3.3 V: that is the most a Teensy's pin takes.
+2. Set it up before it goes on the wheel, plugged in place of the tractor's TM171 or
+   by its USB cable. Its settings are the same, better at 100 Hz. On the radio port
+   it is only read.
+3. On the module's page: **Settings › Radio port (Serial3) › Wired there: wheel's
+   TM171**, then **Save**, with AutoSteer off. It counts at once, without a restart.
+
+From there on it is the same as with the box: [compare it with the
+WAS](#compare-it-with-the-was) first, then [steer by it](#steer-by-it). The card's first step then says
+**TM171 on the radio port**.
+
+![The top of the card Wheel IMU: TM171 on the radio port and tractor's own IMU ticked, drive a turn now, drive straight 5 m still to do; State: wheel IMU: drive a turn of 90 deg or more](./img/fw-wheel-imu-port.png)
+
+- A wire this long beside a motor is less sure than the CAN bus. Use a shielded one,
+  away from the motor's wires. What arrives damaged is thrown away and counted on the
+  card, as **bad frames**.
+- A broken wire switches AutoSteer off within 0.2 s.
+- A box on the CAN bus at the same time is not used, and **Messages** says so.
+- With the port still on **correction radio**, **Messages** says that a TM171 sends
+  there, and nothing steers by it.
+- On an implement's GPS the port is always the radio's.
 
 ### Compare it with the WAS
 
@@ -93,6 +134,8 @@ fails, and the card and the app's screen say why:
 | On the screen                                   | What to look at                               |
 | ----------------------------------------------- | --------------------------------------------- |
 | wheel IMU not on the CAN bus                    | its power, CAN H and L not swapped            |
+| no yaw from the wheel's TM171                   | on the radio port: its wire or its power      |
+| no yaw (a radio on its port?)                   | the radio is still in its socket              |
 | does not see the turns: fit it lying flat       | the box stands on its side                    |
 | does not turn with the wheels: on the knuckle?  | the box is on the axle or the frame           |
 | the wheel IMU and the tractor's IMU are swapped | each one in the other's place                 |
@@ -101,7 +144,7 @@ fails, and the card and the app's screen say why:
 
 Try it without a board: the
 [simulator](https://renatorgr.github.io/Boards/teensy/) has **Wheel IMU:
-steers instead of the WAS** in its bar. All the details are in the
+steers instead of the WAS** in its bar, and **a TM171 on the radio port, steers**. All the details are in the
 [firmware's README](https://github.com/renatorgr/Boards/blob/main/Firmware/v4.5_AiO_WEB/README.md#wheel-imu).
 
 ## A tractor sold ready for autosteer
