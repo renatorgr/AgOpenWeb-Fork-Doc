@@ -276,6 +276,13 @@ the search planner**, and it changes the next time AgOpenWeb starts.
   the planner's next turn, and **No room to go around … on this pass** no
   longer shows at every turn's end. Beside a
   hard obstacle, AutoSteer also stays on there between one way round and the next.
+- **A trailed implement round a bend**, beside a hard fence or an obstacle: the
+  pass goes on where the implement fits as it is really pulled, and ends before
+  the bend where it does not (_Next beta._)<!-- next-beta #813 -->. Up to the beta of
+  27 December 2026 the app takes it as straight behind the tractor. A pass 2 m from a
+  hard fence can end before the bend, and AutoSteer then drives onto the next
+  pass with the implement down. On the inside of a bend the implement can go over
+  the fence, up to 1.5 m on the app's test curves.
 - Two AutoSteer guards (an obstacle ahead with no turn before it, and a line
   joined in the headland that runs out of the field) go by the planner's
   answer: they take AutoSteer off only where the planner has no turn, or when
