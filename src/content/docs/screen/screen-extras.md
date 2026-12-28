@@ -1,6 +1,6 @@
 ---
 title: The screen
-description: Hide the bar buttons you never use, fold the camera buttons away, the field card beside the buttons, a Rate and a ground left that count what is really worked, km/h, a calmer light bar number, how far the RTK base is, the tablet's battery, all the settings on one page to search and share, and the web cards.
+description: Hide the bar buttons you never use, fold the camera buttons away, the field card beside the buttons, a Rate and a ground left that count what is really worked, km/h, a calmer light bar number, how far the RTK base is, the tablet's battery, a brightness that follows the light, all the settings on one page to search and share, and the web cards.
 sidebar:
   order: 2
 ---
@@ -290,6 +290,47 @@ _In the simulator, with a pretend battery._
   same battery, not its own.
 - A computer with no battery shows no sign.
 - An installer's idea. This has no switch.
+
+## Screen brightness
+
+A screen bright enough for the sun is too bright in the cab at night. **Screen &
+Alerts › Screen Brightness** has three ways:
+
+:::note[Next beta]
+<!-- next-beta #823 -->
+
+Not in the beta of 28 December 2026.
+:::
+
+- **System**, as it comes: AgOpenWeb leaves the screen alone, as the official app
+  does.
+- **Fixed**: one level, 40, 60, 80 or 100 %.
+- **Follows Light**: brighter in daylight and dimmer at night, by the tablet's own
+  light sensor. Choose the level **In the Dark** and the one **In Daylight**.
+
+![The Screen Brightness part of Screen & Alerts with Follows Light chosen: In the Dark 20 %, In Daylight 100 %, and under them Light 500 lux, Screen 73 %](./img/screen-brightness.png)
+
+_The light and the level in this picture were put in by hand. **Not tried on a tablet
+yet.**_
+
+With the levels it starts with:
+
+| Light                                         | Screen |
+| --------------------------------------------- | ------ |
+| 5 lux or less, the cab at night               | 20 %   |
+| 50 lux                                        | 47 %   |
+| 500 lux                                       | 73 %   |
+| 5,000 lux or more, daylight through the glass | 100 %  |
+
+- Out of a shed it brightens in about 2 s. It dims over about 15 s, so the shadow of a
+  tree does not darken the screen.
+- With **System** again, or when AgOpenWeb closes, the brightness from before comes back.
+- It works in the **Windows** app only, on the computer's own screen, and Follows Light
+  needs a light sensor in it. On anything else a line under the buttons says why nothing
+  changes.
+- Windows can change the brightness by itself too. When that is on, the same line asks
+  you to switch it off in Windows (**Settings › System › Display**).
+- This has no switch.
 
 ## View All Settings
 

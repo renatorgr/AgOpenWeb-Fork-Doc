@@ -5,12 +5,12 @@ sidebar:
   order: 8
 ---
 
-<!-- results-up-to: 2026-12-27 -->
+<!-- results-up-to: 2026-12-28 -->
 
 Results from a 3 m trailed no-till seed drill with its own GPS, set up as on
-[A GPS on a trailed implement](/implements/implement-gps/). Eight days of
-sowing on sloping fields, from 3 to 16 December 2026, and slope tests on 23, 24,
-26 and 27 December, with the line shift off and on.
+[A GPS on a trailed implement](/implements/implement-gps/). Nine days of
+sowing on sloping fields, eight from 3 to 16 December 2026 and one on 28 December, and
+slope tests on 23, 24, 26 and 27 December, with the line shift off and on.
 
 - **Without**: what was measured, the drill's real place against where
   AgOpenWeb's trailer model puts it.
@@ -67,8 +67,8 @@ to the drill's right antenna and 3.92 m to the left one, 2.46 m to the last fron
 disc on each side. So the right antenna is 1.20 m right of the pin's line, not
 1.17 m, and the discs are in line with the pin.
 
-The numbers of 23, 24, 26 and 27 December below are put right with it. Those of the
-days before are as they were measured then, with 1.17 m: read about 2 cm more to
+The numbers of 23, 24, 26 and 27 December below are put right with it, and on 28
+December it was set right in the app. Those of the days before 23 December are as they were measured then, with 1.17 m: read about 2 cm more to
 the left wherever they give the drill's distance from the model.
 
 ## 3 December: 72 minutes of sowing
@@ -414,6 +414,7 @@ measured.
 | 24 Dec | 5.3 cm left       |
 | 26 Dec | 5.1 cm left       |
 | 27 Dec | 3.7 cm left       |
+| 28 Dec | 3.4 cm left       |
 
 On 27 December the drill's roll zero was found again and came out 0.4° from the day
 before. That alone is 1.5 cm at the discs.
@@ -634,6 +635,40 @@ planner is the official app's. The case was
 [reported there](https://github.com/AgOpenGPS-Official/AgOpenWeb/issues/1237), and
 [the fault is put right](/field/u-turns/#the-official-apps-u-turn-planner) in both apps.
 
+## 28 December: a day of sowing, with tight bends and mud
+
+Not a test but a day's work: 2.2 ha, each strip sown once, about 7 km/h, 7.9 km with the
+discs in the ground. **Move the line so the implement stays on it** was on all day.
+For the first time every setting was right from the start: the antenna at 1.20 m, the
+tool's offset at 0 and the drill's roll zero as found the day before. Corrections came from
+the farm's own base, by radio.
+
+![Three charts. Left, how far the drill was from the trailer model in bends, typical distance in cm, with 4.15 m and with 3.3 m behind the pin: 60 to 200 m radius 5.8 and 2.4, 30 to 60 m 8.0 and 2.5, 20 to 30 m 9.2 and 2.9, 10 to 20 m 10.5 and 3.4. Middle, the same by the distance since the last turn: 0 to 5 m 9.8 and 3.0, 5 to 10 m 6.0 and 2.7, 10 to 15 m 2.8 and 1.8, 15 to 45 m 1.9 and 1.8. Right, the drill's slip against the tractor's roll on straights, in pieces of 5 m, with the line slip = -3.4 cm + 0.90 cm for each degree](./img/drill-gps/sowing-28-dec.png)
+
+_The slip by the tractor's roll is already taken out of the two charts on the left. The
+bends were driven by hand._
+
+- **In tight bends too, the drill in the ground turns 3.3 m behind the pin** (3.31 m over
+  the whole day, the same to the left and to the right). There were 774 m sown in bends of
+  10 to 30 m radius. This is how the drill follows the tractor, not how AutoSteer drives
+  such a bend.
+- **Most of the swing after a turn was the wrong length** in the model, not the drill
+  settling: in the first 5 m the drill was 9.8 cm off the model with 4.15 m and 3.0 cm
+  with 3.3 m.
+- **The slide** on straights: 0.9 cm downhill for each degree of the tractor's roll, and
+  3.4 cm to the left with no roll.
+- **The line shift** left 1.4 cm of that slide, and hardly ever more than 5 cm (2.2 km of
+  straights with AutoSteer, from 25 m after a turn). The option was never off that day, so
+  there is no other half to compare with.
+- **The tractor itself ran 3.3 cm to the left of its line**, both ways. On 23 to 27
+  December that was 0.3 to 1.4 cm. The line shift does not correct it, so the drill ran to
+  the left with the tractor.
+- **Mud** made no difference that can be seen, at 6 to 7 km/h: 1.8 cm of slip not
+  explained on 330 m of straights in mud, 1.5 cm in the rest of the field.
+- **Uphill** the drill read about 0.2 cm further left for each 1 % of climb, on all four
+  days looked at. Why is not known: a roll sensor turned a little in its mount on the
+  tractor would do the same.
+
 ## Other things the logs showed
 
 ### In the U-turns
@@ -707,6 +742,11 @@ sees the arm says "working".
 to 4° of drill roll, right side down, and 96 to 99.5 % of the way from 4 to 7°.
 With the drill lifted at the turns it read "lifted".
 
+**On 28 Dec, sowing with the two sensors, it was lost again** when the drill leaned to the
+right: 14 % of the time at 3 to 4°, and 20 to 30 % above 4°. The app left 0.14 of the
+2.2 ha off the map. The gap from the sensors to the arm, and mud on them, are the next
+things to look at.
+
 ### The tractor's roll zero
 
 The roll zero matters: 0.4° wrong is 2 cm at a 2.80 m high antenna, on
@@ -734,8 +774,8 @@ cross-track columns were empty.
 
 - **The work sensor**: one sensor lost the metering wheel's arm on most of
   each run once the drill's right side was 2° down (16 Dec). With a second one
-  beside it the slope test of 24 Dec had almost none. A day of sowing with the
-  two is still to come.
+  beside it the slope test of 24 Dec had almost none, but on 28 Dec, sowing, it was
+  lost again 14 to 30 % of the time from 3° of lean to the right.
 - **Internet in the tractor**: the line shift waits for fresh RTK
   corrections, and they were too old for most of the time on 8 and 11 Dec.
   On 14, 15 and 16 Dec none came at all: on 14 and 15 Dec the position was
@@ -745,13 +785,11 @@ cross-track columns were empty.
 - **The line shift just after a U-turn**: for about 25 m it could move the line
   the wrong way (24 Dec). Changed since, but the test of 26 Dec could not tell
   how well it works, and that of 27 Dec measured only the middle of each pass.
-- **Curves tighter than 30 m radius**: the 22.5 m one of 27 Dec has to be driven again.
-- **The line shift in mud**: not tried yet.
-- **The last 8 cm**: the drill is now about 4 cm off the model and the
-  tractor about 2 cm left of its line both ways. Next: Smart WAS while
-  sowing, on a long straight pass with good signal.
+- **Curves tighter than 30 m radius with AutoSteer**: the 22.5 m one of 27 Dec has to be
+  driven again. The bends of 28 Dec were driven by hand.
+- **The tractor to the left of its line**, both ways: 3.3 cm on 28 Dec. Next: Smart WAS
+  while sowing, on a long straight pass with good signal.
 - **Why the drill pulls 5 cm to the left** on level ground: it is
   [real](#the-drill-pulls-5-cm-to-the-left), but the cause is not known.
-- **The line shift with every setting right**: on 27 Dec the drill's roll zero was, but
-  the antenna's place (1.17 m, not 1.20 m) and the tool's offset (4 cm, not 0) were not
-  yet.
+- **The line shift off against on with every setting right**: on 28 Dec they all were,
+  but the option was on the whole day.

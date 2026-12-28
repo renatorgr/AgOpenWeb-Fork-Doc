@@ -203,7 +203,7 @@ turn](#the-parts-that-turn).
 In the beta of 28 December 2026 this button is called **Rolling Wheels**. It does the same.
 :::
 
-![The whole Screen & Alerts panel: Display with Moving Parts on, Guidance Bar, UI Size, Field Card Background at 50 %, VT & Web Cards, On-Screen Buttons and Alerts & Sounds](./img/screen-alerts.png)
+![The whole Screen & Alerts panel: Display with Moving Parts on, Guidance Bar, UI Size, Field Card Background at 50 %, Screen Brightness on System, VT & Web Cards, On-Screen Buttons and Alerts & Sounds](./img/screen-alerts.png)
 
 The tractor's tail lights sit on its mudguards and light up as brake lights
 when it slows down, and the 3-point links are drawn to the implement's pins.
