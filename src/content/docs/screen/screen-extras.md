@@ -281,7 +281,7 @@ tablet goes off.
 
 ![The status bar twice: on the charger, a battery with a green fill, a bolt and 65 % under it; with no charger, the whole sign in red, no bolt, 41 %](./img/battery-sign.png)
 
-_In the simulator, with a pretend battery. Not tried on a tablet yet._
+_In the simulator, with a pretend battery._
 
 - **Green with a bolt**: the charger is there. It stays green with the battery
   full, or when the tablet stops charging at 80 or 85 % to spare it.

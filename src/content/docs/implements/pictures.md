@@ -96,7 +96,7 @@ finger wheels and the reel of the grain header.
 
 ![A tedder behind a tractor, seen from above at three moments, 0.2 seconds apart: the arms of its six rotors have turned a little more in each](./img/parts-turn.png)
 
-_In the simulator, 0.2 s between one picture and the next. Not tried on a tablet yet._
+_In the simulator, 0.2 s between one picture and the next._
 
 - They turn only with a section on and the tractor moving. Lifted or standing
   still, they stop: so you see at a glance if the implement is working.
