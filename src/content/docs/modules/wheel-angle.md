@@ -37,6 +37,28 @@ power. So the module waits until it knows where straight ahead is:
 
 Losing the motor's power forgets it, and the module waits again.
 
+### A Keya that shakes on the line
+
+With a WAS or without one. A Keya turns at the speed it is told, so the app's
+**Minimum To Move** is a speed too: however small the error, the wheel turns at least
+that fast, goes past the angle asked for and comes back.
+
+**Settings › Steering › Keya: soft near the set point** brings that speed in little by
+little: nothing at the angle asked for, all of it from the error you choose on.
+
+![The row Keya: soft near the set point in Settings, on off, with its text: For a Keya that shakes on the line: its Min To Move comes in little by little over this error. Default off. Set it to off before AgOpenWeb's steer wizard measures the wheels](./img/fw-keya-soft.png)
+
+- The choices are **off**, as it comes, **0.5° (soft)**, **1°**, **2°** and **3° (very
+  soft)**. Start with 0.5° and go up only while the wheel still shakes. Too soft, and
+  the wheels can stop a little short of the angle asked for.
+- **Set it to off before the steer wizard's
+  [Tune the Wheel Response](/steering/tuning/#tune-the-wheel-response)**, and put it back
+  after. With it on, the wizard would find a Minimum To Move that is too low.
+- The row shows once a Keya was heard. If it does not, update the module's firmware:
+  the row came late on 28 December 2026. With a valve, or a motor on a Cytron or an
+  IBT2, the choice does nothing.
+- **Tried only on a computer, not with a real Keya yet.**
+
 ## A wheel IMU
 
 :::caution[New: compare it first]

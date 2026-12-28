@@ -33,6 +33,9 @@ they answer.
   past 22° stop the test.
 - With Max Limit under 50 it does not start, and says why: the module is
   always sent at least 50.
+- With a Keya set to go
+  [soft near the set point](/modules/wheel-angle/#a-keya-that-shakes-on-the-line) on the
+  module's page, set that to **off** first, and put it back after.
 - You can leave this step out with **Next**.
 
 It was first run on two tractors, standing still and at walking pace, and the
