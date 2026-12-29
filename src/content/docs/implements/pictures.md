@@ -155,7 +155,12 @@ picture:
   section colour.
 - **Plain coverage colour**: the official look. Ground painted twice is darker in it,
   as in AgOpenGPS; the other two looks do not show that.
-  (_Next beta._)<!-- next-beta #826 -->
+  (_Next beta._)<!-- next-beta #826 #827 -->
+
+![A field seen from above in the plain coverage colour: the tractor and its seed drill went round in a loop, and where the drill came back over its own strip the light green is a darker, even green](./img/painted-twice.png)
+
+_In the simulator: a loop driven back over its own strip, in the plain coverage
+colour._
 
 **The pattern goes the way the implement went**: in a curve, in a U-turn and on
 the headland it turns with it.
