@@ -87,12 +87,29 @@ puts it right, without closing the field:
 panel covers. Your own view comes back when the line is made or cancelled. In a field with
 no boundary the view stays as it is.
 
-![The map after Draw a straight line: the whole field in its orange boundary with the tractor small in the middle, the words Tap Point A at the top, and under them the buttons A at Tractor and Cancel](./img/draw-whole-field.png)
+:::note[Next beta]
+<!-- next-beta #835 #837 -->
+
+In the beta of 29 December 2026 the bars at the bottom stay on the screen while you draw, so
+the field is smaller. A and B stand at the ends of the line there, which can be up to
+180 m from where you tapped.
+:::
+
+![The screen after Draw a straight line: the whole field in its orange boundary fills the map, with the tractor small in the middle. The words Tap Point A are at the top, and under them the buttons A at Tractor and Cancel. The left and right bars are there, and nothing at the bottom](./img/draw-whole-field.jpg)
+
+**The bars at the bottom make room.** While you tap the points they leave the screen, so the
+field is larger and a finger lands nearer the place you mean. Only with the tractor standing
+still (2 km/h or less), AutoSteer off and no section on. They come back at once when the
+tractor drives, AutoSteer goes on or a section does, and when the line is made or cancelled.
+The right bar, with AutoSteer and the sections, never goes.
 
 - **A at Tractor**, before the first tap, puts point A where the tractor is. The line then
   goes on as a driven one: drive to the other end and press **Set Point B**.
 - A line drawn on the map is the edge between two passes. A driven line is where the
   tractor drives.
+- **A and B stand where you put them**, on a drawn line and on a driven one. The line itself
+  runs on straight past the boundary. A line made with an older version keeps its letters at
+  its two ends until you make it again.
 - **Curve** with two taps on the boundary follows it between them, the shorter way round,
   and runs straight on past both ends. In the beta of 29 December 2026 an end tapped on a
   corner of the boundary can run on in a wrong direction: look at both ends of the line
@@ -103,13 +120,19 @@ no boundary the view stays as it is.
 - A line started in Quick AB or the Field Builder while another is being made cancels the
   first one.
 
+![The whole field from above with a straight line made by two taps: a dashed purple line runs from below the field to above it, with the letter A and the letter B on it inside the boundary, and the passes in orange beside it](./img/line-letters.jpg)
+
+_A line made with two taps, in the simulator. The dashed line is the one drawn, and A and B
+are where the taps were._
+
 **Field Builder › Tracks › ＋ Add** has the lines you drive too, and each kind has its own
 picture, a pencil on the drawn ones:
 
 ![Field Builder, Tracks tab, Add Track, in three groups. By Driving: A+ Line, Drive AB, Curve. Draw on Map, with a pencil: Straight, Curve. From Boundary: Longest Edge, Whole Boundary, All Edges](./img/field-builder-add-track.png)
 
 - This has no switch. **Not tried on a tractor yet.**
-- The whole field in view and the curve in one press are an installer's ideas.
+- The whole field in view, the room the bars make for it, the letters where you put them and
+  the curve in one press are an installer's ideas.
 
 ## Closing a field
 
