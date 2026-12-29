@@ -337,7 +337,7 @@ With the levels it starts with:
 **File / Application Menu › View All Settings** shows every setting in use on one page.
 Nothing is changed there.
 
-![The View All Settings page: a search box, the buttons Copy Image, Save Image and Save Values, a button for each group (Vehicle, GPS, Roll, Tool, U-Turn, Tram, Machine, Display, AutoSteer), and the settings in four columns, such as Drawbar pin 1.1 m and Look ahead on 1 s](./img/view-all-settings.png)
+![The View All Settings page: a search box, the buttons Copy Image, Save Image and Save Values, a button for each group (Vehicle, GPS, Roll, Tool, U-Turn, Tram, Machine, Display, AutoSteer), a green box that says Saved as … in AgOpenWeb's AllSettings folder with the Download button beside it, and the settings in four columns, such as Drawbar pin 1.1 m and Look ahead on 1 s](./img/view-all-settings.png)
 
 - Each setting has the name its own page gives it, with its unit. The official page
   has the names from the code (`threePointHitchLength`), with no units.
@@ -349,8 +349,19 @@ Nothing is changed there.
 - **Save Image** (a picture) and **Save Values** (text) save the list in the
   `AllSettings` folder of the data folder, with the profiles' names and the time in
   the file's name. **Download** then brings that file to the device in your hand.
+- A box above the list says how it went: **green** with a tick when the file is saved
+  or the picture copied, **red** with a cross and the reason when it is not.
 - Only the screen in control can save.
 - This has no switch.
+
+:::note[Next beta]
+<!-- next-beta #824 #825 -->
+
+The box is new. In the beta of 28 December 2026 the message is plain text, and a long one
+runs over the list. On one Windows tablet **Save Image** saves nothing there (Save Values
+works), and at a UI size over 100 % the group buttons go past
+their group. All three are put right.
+:::
 
 ## Web cards
 

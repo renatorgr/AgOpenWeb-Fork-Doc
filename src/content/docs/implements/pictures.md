@@ -153,7 +153,9 @@ picture:
   and subsoiled).
 - **Coverage colour with the work's pattern**: the pattern of the work over the
   section colour.
-- **Plain coverage colour**: the official look.
+- **Plain coverage colour**: the official look. Ground painted twice is darker in it,
+  as in AgOpenGPS; the other two looks do not show that.
+  (_Next beta._)<!-- next-beta #826 -->
 
 **The pattern goes the way the implement went**: in a curve, in a U-turn and on
 the headland it turns with it.

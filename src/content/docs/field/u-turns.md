@@ -280,6 +280,10 @@ the search planner**, and it changes the next time AgOpenWeb starts.
   the planner's next turn, and **No room to go around … on this pass** no
   longer shows at every turn's end. Beside a
   hard obstacle, AutoSteer also stays on there between one way round and the next.
+- **Steering by hand, with U-turns on**, the turn at the end ahead is on the map too,
+  with the next pass, the distance to it and the alarm before it. It is only shown:
+  the tractor takes it when AutoSteer is on before the turn starts. This comes from the
+  official app. (_Next beta._)<!-- next-beta #826 -->
 - **A trailed implement round a bend**, beside a hard fence or an obstacle: the
   pass goes on where the implement fits as it is really pulled, and ends before
   the bend where it does not. The betas up to 27 December 2026 take it as straight
