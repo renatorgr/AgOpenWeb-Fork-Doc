@@ -125,7 +125,15 @@ The **ISOBUS virtual terminal** also loads screens with a drawing area (a "graph
 context"), which shows as a box with a label. In the betas up to 27 December 2026 one such
 area has all of the implement's screens refused, and the upload stops at 99 %.
 Screens with an animation, a colour palette, an external object or a maker's own kind of
-object are still refused. Not tried with a real implement yet.
+object are still refused.
+
+**It does not work with every implement yet.** Tried with a real sprayer on 29 December
+2026: its screens load to the end, but the sprayer does not let them be shown. It waits
+for the terminal to say its language and units, which the library that makes the terminal
+does not do yet. That is reported to the library.
+The **VT** card then says "The implement's screens are loaded, but the implement does not
+let them be shown yet."; up to the beta of 28 December 2026 it says "No implement".
+(_Next beta._)<!-- next-beta #834 -->
 
 ## Where each extra is explained
 
