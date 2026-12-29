@@ -55,6 +55,39 @@ one tap away instead of three.
 
 Fork Extras: **Buttons hidden on the Bar Buttons page**.
 
+## Buttons locked while moving
+
+:::note[Next beta]
+<!-- next-beta #831 -->
+
+Not in the beta of 28 December 2026.
+:::
+
+A bump throws a hand onto the screen, and the wrong button opens another field or takes a
+line away. So the buttons that must not be pressed by accident are locked while the tractor
+works. A locked button is grey, and a press on it only says why.
+
+![The map with the tractor on a pass at 9 km/h and AutoSteer on. Vehicle & Tool and Field Operations are grey on the left bar, the contour button on the right bar, and the headland buttons and the quick buttons for new lines on the bottom bar. AutoSteer, U-turn, the section buttons, the nudges and the flag keep their colours. The message says Stop, and take AutoSteer off, to use this](./img/buttons-locked.jpg)
+
+_In the simulator, after a press on Field Operations._
+
+| Locked                                 | What                                                                                                                                                                                                                     |
+| -------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| **Above 2 km/h, or with AutoSteer on** | Field Operations, Vehicle & Tool, the Steer Wizard, Free Drive, the Field Builder, changes to a boundary, deleting or renaming a line, painting by hand, Tank Full, the settings in Network IO and the settings in File. |
+| **Only with AutoSteer on**             | Contour, the next line and Auto Track, choosing a line in Tracks, Quick AB and the quick buttons, making a line longer or shorter, the headland buttons, and the tap on the tractor that turns its direction round.      |
+
+- **These always answer**: AutoSteer, the sections, the U-turn button and its arrows, the
+  skip, the nudges, the flag, the camera, the AutoSteer gains, the bug report, and
+  everything that closes or cancels. Free Drive can always be switched off.
+- You can still make a line while you drive by hand, with the sections on.
+- The hotkeys follow the same rules.
+- It is on at first. To switch it off on this computer: **Screen & Alerts › Lock Buttons
+  While Moving**, with the tractor stopped.
+- It is against a touch by mistake on this screen, nothing more. A question already open
+  when the tractor moves off can still be answered.
+- The official app locks no button on the screen, only the hotkeys that open a page.
+- **Not tried on a tractor yet.**
+
 ## Camera buttons folded away
 
 Only zoom **−** and **+** show, with an eye between them. The eye shows the
@@ -299,7 +332,7 @@ A screen bright enough for the sun is too bright in the cab at night. **Screen &
 Alerts › Screen Brightness** has three ways:
 
 :::note[Next beta]
-<!-- next-beta #823 -->
+<!-- next-beta #823 #829 -->
 
 Not in the beta of 28 December 2026.
 :::
@@ -327,11 +360,12 @@ With the levels it starts with:
 - Out of a shed it brightens in about 2 s. It dims over about 15 s, so the shadow of a
   tree does not darken the screen.
 - With **System** again, or when AgOpenWeb closes, the brightness from before comes back.
-- It works in the **Windows** app only, on the computer's own screen, and Follows Light
-  needs a light sensor in it. On anything else a line under the buttons says why nothing
-  changes.
-- Windows can change the brightness by itself too. When that is on, the same line asks
-  you to switch it off in Windows (**Settings › System › Display**).
+- It shows only where it works: in the **Windows** app, on the screen of the computer
+  AgOpenWeb runs on, when that screen's brightness can be set (a tablet or a laptop).
+  **Follows Light** shows only with a light sensor. A phone or a second screen does not
+  have it.
+- Windows can change the brightness by itself too. When that is on, a line under the
+  buttons asks you to switch it off in Windows (**Settings › System › Display**).
 - This has no switch.
 
 ## View All Settings
