@@ -27,12 +27,14 @@ The Bar Buttons page starts with **Quick buttons on the bottom bar**: up to
 five of the Quick AB dialog's buttons, put on the bottom bar so a new line is
 one tap away instead of three.
 
-![The top of the Bar Buttons page: Quick buttons on the bottom bar (5 of 5), what they do, then Drive AB, Record a curve, Curve along the boundary, AB line on the longest edge and Draw a straight line on the map On the bar, and Draw a curve on the map, Tracks and Tram pass here Off](./img/bar-buttons-quick.png)
+![The top of the Bar Buttons page: Quick buttons on the bottom bar (5 of 5), what they do, then Drive AB, Record a curve, Curve along the boundary, Curve round the whole boundary and Draw a straight line on the map On the bar, and AB line on the longest edge, Draw a curve on the map, Tracks and Tram pass here Off](./img/bar-buttons-quick.png)
 
 - Choose from **Drive AB**, **Record a curve**, **Curve along the boundary**,
   **AB line on the longest edge**, **Draw a straight line on the map**, **Draw
   a curve on the map**, **Tracks** and **Tram pass here**, each **On the bar** or
   **Off**. At most five: a sixth is refused. None at first.
+- **Curve round the whole boundary** makes that line at once, with no point to tap.
+  (_Next beta._)<!-- next-beta #828 -->
 - They stand on the bottom bar after the AB line button, past a thin divider.
   A tap starts what the button of the same name in Quick AB starts, with the
   first pass on the right. **Tracks** opens the Tracks manager, and **Tram pass
@@ -49,7 +51,7 @@ one tap away instead of three.
   straight line on the map** have pictures of their own, here and in Quick AB.
 - An installer's idea.
 
-![The bottom bar: its usual buttons, a thin divider after the AB line button, then the five quick buttons: Drive AB, Record a curve, Curve along the boundary, AB line on the longest edge and Draw a straight line on the map](./img/quick-buttons-bar.png)
+![The bottom bar: its usual buttons, a thin divider after the AB line button, then the five quick buttons: Drive AB, Record a curve, Curve along the boundary, Curve round the whole boundary and Draw a straight line on the map](./img/quick-buttons-bar.png)
 
 Fork Extras: **Buttons hidden on the Bar Buttons page**.
 

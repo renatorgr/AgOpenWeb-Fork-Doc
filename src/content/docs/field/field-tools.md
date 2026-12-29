@@ -1,6 +1,6 @@
 ---
 title: Field tools
-description: Move a field drawn on a photo onto the ground, make a headland along the passes, see what is left to paint in an area or paint it by hand, and closing a field safely.
+description: Move a field drawn on a photo onto the ground, make a headland along the passes, see what is left to paint in an area or paint it by hand, draw a line with the whole field in view, and closing a field safely.
 sidebar:
   order: 5
 ---
@@ -79,6 +79,40 @@ puts it right, without closing the field:
   the headland, and for the sections that go off over worked ground. So only
   mark what was really done.
 - Areas under 0.1 ha are in m².
+
+## Making a line
+
+:::note[Next beta]
+<!-- next-beta #828 -->
+
+What is in this part is not in the beta of 28 December 2026. There a line is drawn in the
+view you had, and in the Field Builder **AB Line** and **Curve** only take taps on the map.
+:::
+
+**The whole field while you draw.** With **Straight** or **Curve** under Draw on Map, or
+**Bnd. Curve**, the map shows the whole field, north up and from above, in the part no
+panel covers. Your own view comes back when the line is made or cancelled. In a field with
+no boundary the view stays as it is.
+
+![The map after Draw a straight line: the whole field in its orange boundary with the tractor small in the middle, the words Tap Point A at the top, and under them the buttons A at Tractor and Cancel](./img/draw-whole-field.png)
+
+- **A at Tractor**, before the first tap, puts point A where the tractor is. The line then
+  goes on as a driven one: drive to the other end and press **Set Point B**.
+- A line drawn on the map is the edge between two passes. A driven line is where the
+  tractor drives.
+- **Whole Boundary** makes a curve round the whole boundary in one press, with no point to
+  tap. It is in the Quick AB dialog, in the Field Builder and among the
+  [quick buttons](/screen/screen-extras/#quick-buttons-on-the-bottom-bar).
+- A line started in Quick AB or the Field Builder while another is being made cancels the
+  first one.
+
+**Field Builder › Tracks › ＋ Add** has the lines you drive too, and each kind has its own
+picture, a pencil on the drawn ones:
+
+![Field Builder, Tracks tab, Add Track, in three groups. By Driving: A+ Line, Drive AB, Curve. Draw on Map, with a pencil: Straight, Curve. From Boundary: Longest Edge, Whole Boundary, All Edges](./img/field-builder-add-track.png)
+
+- This has no switch. **Not tried on a tractor yet.**
+- The whole field in view and the curve in one press are an installer's ideas.
 
 ## Closing a field
 
