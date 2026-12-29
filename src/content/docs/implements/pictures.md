@@ -155,7 +155,6 @@ picture:
   section colour.
 - **Plain coverage colour**: the official look. Ground painted twice is darker in it,
   as in AgOpenGPS; the other two looks do not show that.
-  (_Next beta._)<!-- next-beta #826 #827 -->
 
 ![A field seen from above in the plain coverage colour: the tractor and its seed drill went round in a loop, and where the drill came back over its own strip the light green is a darker, even green](./img/painted-twice.png)
 
@@ -203,12 +202,6 @@ On **Vehicle & Tool › Configure Vehicle… › Vehicle**:
 the wheels roll. Off, the tyres look the same, standing still, and the drive
 tyres' lugs point the way they drive. It also stops [the implement's parts that
 turn](#the-parts-that-turn).
-
-:::note[Next beta]
-<!-- next-beta #818 -->
-
-In the beta of 28 December 2026 this button is called **Rolling Wheels**. It does the same.
-:::
 
 ![The whole Screen & Alerts panel: Display with Moving Parts and Lock Buttons While Moving on, Guidance Bar, UI Size, Field Card Background at 50 %, VT & Web Cards, On-Screen Buttons and Alerts & Sounds](./img/screen-alerts.png)
 

@@ -133,7 +133,6 @@ for the terminal to say its language and units, which the library that makes the
 does not do yet. That is reported to the library.
 The **VT** card then says "The implement's screens are loaded, but the implement does not
 let them be shown yet."; up to the beta of 28 December 2026 it says "No implement".
-(_Next beta._)<!-- next-beta #834 -->
 
 ## Where each extra is explained
 

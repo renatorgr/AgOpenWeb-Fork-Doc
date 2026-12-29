@@ -36,13 +36,6 @@ In **Fields and Jobs**, pick a field and one of its jobs. Two buttons under
 
 What was sprayed, where, on what and by whom, kept in the job.
 
-:::note[Next beta]
-<!-- next-beta #821 -->
-
-The beta of 28 December 2026 has a shorter record: no start time, no EPPO
-code, no growth stage, nothing under **Where**, and no seller for a product.
-:::
-
 ![The Treatment Record of a made-up job, saved. Type of use: treatment of surfaces (a field). Boxes for the date, the start time 09:30, the crop Winter wheat, its EPPO code TRZAX, growth stage 37 and against Leaf rust. Under Where: Example farm and two parcel numbers. Then two example products, each with registration number, dose, unit, safety interval, active substance, where it was bought and the seller's licence, and a line with how much was used and the rate for each hectare. Ground treated says 1.02 measured, Spray used 205 L, Planned 200 L/ha, and a line says 201 L/ha applied, harvest from 2027-02-01. Then who applied it, the sprayer and notes](./img/treatment-record.png)
 
 _With made-up names and numbers. The line under the parcel numbers, with the

@@ -75,7 +75,7 @@ GitHub login instead._
   screens the terminal refused, and why. First used with a real sprayer on
   29 December 2026.
 - **The link to the CAN adapter or gateway**, as `VT link: …` lines in the log: when it
-  connects and when it goes, and why. (_Next beta._)<!-- next-beta #834 -->
+  connects and when it goes, and why.
 - **The boards' own lines**, as `[Board] …` in the log: what the steer module,
   the sprayer or the seed drill module wrote in its own log, and when it started
   again. A board keeps only its last lines, and loses them at a restart. It
@@ -85,7 +85,6 @@ GitHub login instead._
   often it was drawn, how long each drawing took, the connection to the screen,
   and how much of the time the tractor was moving and working. With it, a report
   of a slow map can be looked at afterwards.
-  (_Next beta._)<!-- next-beta #820 -->
 
 Fork Extras: **Bug report: screenshot and field image**. Switched off: no Take
 Screenshot and the background image always in, as in the official app. Send

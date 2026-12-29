@@ -56,6 +56,5 @@ Bar Buttons › Quick buttons on the bottom bar**: it is off at first (see
 - If the highlighting was off, it goes on.
 - It is saved in the tool profile at once.
 - With AutoSteer on it is [locked](/screen/screen-extras/#buttons-locked-while-moving).
-  (_Next beta._)<!-- next-beta #831 -->
 - With no line chosen, or a tram width of less than two passes, nothing
   changes and the message says why.

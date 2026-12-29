@@ -34,7 +34,6 @@ one tap away instead of three.
   a curve on the map**, **Tracks** and **Tram pass here**, each **On the bar** or
   **Off**. At most five: a sixth is refused. None at first.
 - **Curve round the whole boundary** makes that line at once, with no point to tap.
-  (_Next beta._)<!-- next-beta #828 -->
 - They stand on the bottom bar after the AB line button, past a thin divider.
   A tap starts what the button of the same name in Quick AB starts, with the
   first pass on the right. **Tracks** opens the Tracks manager, and **Tram pass
@@ -56,12 +55,6 @@ one tap away instead of three.
 Fork Extras: **Buttons hidden on the Bar Buttons page**.
 
 ## Buttons locked while moving
-
-:::note[Next beta]
-<!-- next-beta #831 -->
-
-Not in the beta of 28 December 2026.
-:::
 
 A bump throws a hand onto the screen, and the wrong button opens another field or takes a
 line away. So the buttons that must not be pressed by accident are locked while the tractor
@@ -331,12 +324,6 @@ _In the simulator, with a pretend battery._
 A screen bright enough for the sun is too bright in the cab at night. **Screen &
 Alerts › Screen Brightness** has three ways:
 
-:::note[Next beta]
-<!-- next-beta #823 #829 -->
-
-Not in the beta of 28 December 2026.
-:::
-
 - **System**, as it comes: AgOpenWeb leaves the screen alone, as the official app
   does.
 - **Fixed**: one level, 40, 60, 80 or 100 %.
@@ -389,15 +376,6 @@ Nothing is changed there.
   or the picture copied, **red** with a cross and the reason when it is not.
 - Only the screen in control can save.
 - This has no switch.
-
-:::note[Next beta]
-<!-- next-beta #824 #825 -->
-
-The box is new. In the beta of 28 December 2026 the message is plain text, and a long one
-runs over the list. On one Windows tablet **Save Image** saves nothing there (Save Values
-works), and at a UI size over 100 % the group buttons go past
-their group. All three are put right.
-:::
 
 ## Web cards
 

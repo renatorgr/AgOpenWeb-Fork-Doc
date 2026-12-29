@@ -193,14 +193,6 @@ implement's own GPS puts it.
 - A **Trailing** tool only. With another type the box stays ticked, and the
   card says it is not used.
 
-:::note[Next beta]
-<!-- next-beta #819 -->
-
-In the beta of 28 December 2026 the map still draws the implement and its section
-bars where the model has them, so on a slope or in a bend they stand up to about
-10 cm beside the painted area.
-:::
-
 ![The back of a tractor and a trailed seed drill from above, twice, in a bend. Left: the yellow section bar on the drill stands a little to the right of the dashed magenta line, and the green painted strip starts to the left of the drill. Right: the drill is turned a little more, its section bar lies under the dashed line and the green strip starts right behind it](./img/drawn-where-it-is.png)
 
 _The same moment of a drive played back in the app. Left: the drill drawn where

@@ -101,7 +101,7 @@ fence, or goes off when none fits. See
 - **In the corners.** The laps go into the field's corners, as in AgOpenGPS. They were
   rounded to the U-turn radius, which left about 3 m of a square corner out with an 8 m
   radius. The tractor can't turn that sharply: stop in the corner and back into it to
-  work it. This comes from the official app. (_Next beta._)<!-- next-beta #826 -->
+  work it. This comes from the official app.
 
 ## AutoSteer flickering on and off
 

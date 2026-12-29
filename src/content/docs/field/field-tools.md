@@ -82,13 +82,6 @@ puts it right, without closing the field:
 
 ## Making a line
 
-:::note[Next beta]
-<!-- next-beta #828 -->
-
-What is in this part is not in the beta of 28 December 2026. There a line is drawn in the
-view you had, and in the Field Builder **AB Line** and **Curve** only take taps on the map.
-:::
-
 **The whole field while you draw.** With **Straight** or **Curve** under Draw on Map, or
 **Bnd. Curve**, the map shows the whole field, north up and from above, in the part no
 panel covers. Your own view comes back when the line is made or cancelled. In a field with
