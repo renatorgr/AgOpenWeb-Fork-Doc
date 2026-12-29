@@ -93,6 +93,10 @@ no boundary the view stays as it is.
   goes on as a driven one: drive to the other end and press **Set Point B**.
 - A line drawn on the map is the edge between two passes. A driven line is where the
   tractor drives.
+- **Curve** with two taps on the boundary follows it between them, the shorter way round,
+  and runs straight on past both ends. In the beta of 29 December 2026 an end tapped on a
+  corner of the boundary can run on in a wrong direction: look at both ends of the line
+  before you use it. (_Next beta._)<!-- next-beta #836 -->
 - **Whole Boundary** makes a curve round the whole boundary in one press, with no point to
   tap. It is in the Quick AB dialog, in the Field Builder and among the
   [quick buttons](/screen/screen-extras/#quick-buttons-on-the-bottom-bar).
