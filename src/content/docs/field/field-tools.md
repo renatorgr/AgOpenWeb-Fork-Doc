@@ -134,6 +134,30 @@ picture, a pencil on the drawn ones:
 - The whole field in view, the room the bars make for it, the letters where you put them and
   the curve in one press are an installer's ideas.
 
+## Auto Track in a corner
+
+**Auto Track**, on the right bar when more than one line is ticked in Tracks, chooses the line
+for you while AutoSteer is off. It goes by the way the tractor points, as in AgOpenGPS:
+
+- **Only a line you drive along counts**, in either direction: within 25° of the way the
+  tractor points. Of those, it takes the one with a pass nearest the tractor.
+- **Turned onto the next side of a headland**, that side's line is taken at once. It stays
+  when you back into the corner.
+- **Beside another line that goes the same way**, it changes once that line's pass has been
+  1 m nearer for 2 m of driving.
+- **Backing up without turning, or under 1 km/h**, never changes the line. Contour and
+  AutoSteer on don't either.
+
+:::note[Next beta]
+<!-- next-beta #838 -->
+
+In the beta of 29 December 2026, as in the official release 26.8.1, Auto Track takes the line
+nearest the tractor, also standing still or backing up. Back into a corner there and it can
+give you the side you have just left: look at the line before you press AutoSteer.
+:::
+
+This has no switch. **Not tried on a tractor yet.**
+
 ## Closing a field
 
 - Closing a field also stops a recorded path that is being driven or

@@ -38,8 +38,9 @@ that follows the boundary and a recorded path cannot.
 - **The other lines with a zone:** a pale area, with the line and its passes
   faint.
 - **The pass shown with AutoSteer off** is always one of the zone's passes.
-- **Auto track** picks the line whose zone the tractor is in. Where two zones
-  overlap, it picks the nearer line.
+- **Auto Track** picks the line whose zone the tractor is in. Where two zones
+  overlap, it picks the nearer line that
+  [the tractor drives along](/field/field-tools/#auto-track-in-a-corner).
 
 ## What does not change
 
