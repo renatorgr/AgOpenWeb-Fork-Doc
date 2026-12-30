@@ -36,6 +36,32 @@ Install it as the official app: follow
 [Install](https://docs.agopenweb.org/software/install/) in the official docs
 for your system. The same hardware, settings and fields work.
 
+### On Linux
+
+There is one file for a computer, `agopenweb-linux-x64.tar.gz`, or `-arm64` for a Raspberry
+Pi and the like. Extract it, open a terminal in its folder and choose one:
+
+| You want                                            | Command                       |
+| --------------------------------------------------- | ----------------------------- |
+| The app in its own window, to try it                | `./run.sh`                    |
+| The app in its own window, in the applications menu | `./install.sh`                |
+| No window: a service that starts with the computer  | `sudo ./install.sh --service` |
+
+With the service, open the screen in a browser at `http://<the computer's address>:5174`.
+To update, do the same with the new file. Your fields and settings stay.
+
+`agopenweb-hat-linux-arm64.tar.gz` is only for a Raspberry Pi with the AOW HAT. The HAT's own
+installer puts it there.
+
+:::note[Next beta]
+<!-- next-beta #840 -->
+
+The beta of 29 December 2026 still has two files, as the official release 26.8.1:
+`agopenweb-launcher-linux-…` is the app in its own window, and `agopenweb-linux-…` is only the
+service, installed with `sudo ./install.sh --from app`. In the next beta the launcher file is
+gone.
+:::
+
 ### On Android
 
 The fork's Android app is an app of its own, **AgOpenWeb (fork)**, installed
@@ -185,7 +211,8 @@ How to update:
   service first and start it after: in that folder, from an administrator
   command prompt, `install-service.cmd -Action stop`, then
   `install-service.cmd -Action start`.
-- **Linux**: press **Beta Page** and take the file for your computer.
+- **Linux**: press **Beta Page**, take the file for your computer and install it as
+  [above](#on-linux).
 
 **Download** shows only on the device AgOpenWeb runs on. On a phone or tablet
 that only shows its screen there is nothing to install: update the device it

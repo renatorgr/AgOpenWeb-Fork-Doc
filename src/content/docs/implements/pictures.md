@@ -214,6 +214,7 @@ and _Antenna offset_ to the side. With **Dual GPS** on and the antenna set off
 the centre line, the second one is drawn as far to the other side, as two
 antennas side by side are usually mounted. The height is not drawn: the map is
 the ground seen from above. On an articulated tractor, each antenna turns with
-the half it is on.
+the half it is on. With **Map drawings** off it is a cyan dot of one size, as in the
+official app. (_Next beta._)<!-- next-beta #840 -->
 
 ![Close up of the Case-red tractor on the map with its cab roof drawn at 1.75 by 1.65 m and Dual GPS on: two small GPS antennas, black on grey plates, on the roof's edges, 0.75 m each side of the centre line](./img/map-gps-antennas.png)
