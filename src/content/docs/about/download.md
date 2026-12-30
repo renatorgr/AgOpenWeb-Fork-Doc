@@ -18,6 +18,12 @@ from GitHub.
 - Its page on GitHub lists the changes (pull requests) that came in since the
   beta before it.
 
+:::caution[On Windows, do not use the beta of 29 December 2026]
+A field with a headland can now and then open with no lines in it, and closing the field then
+deletes them from its file. The beta of 30 December 2026 puts it right: update to it. See
+[A field that opens without its lines](/field/field-tools/#a-field-that-opens-without-its-lines).
+:::
+
 ## Do these pages match your beta?
 
 These pages follow this fork's code, which is often a few days ahead of the
@@ -50,17 +56,12 @@ Pi and the like. Extract it, open a terminal in its folder and choose one:
 With the service, open the screen in a browser at `http://<the computer's address>:5174`.
 To update, do the same with the new file. Your fields and settings stay.
 
+Up to the beta of 29 December 2026, and in the official release 26.8.1, the app in its own
+window was a file of its own, `agopenweb-launcher-linux-…`, and `agopenweb-linux-…` was only
+the service. The launcher file is gone.
+
 `agopenweb-hat-linux-arm64.tar.gz` is only for a Raspberry Pi with the AOW HAT. The HAT's own
 installer puts it there.
-
-:::note[Next beta]
-<!-- next-beta #840 -->
-
-The beta of 29 December 2026 still has two files, as the official release 26.8.1:
-`agopenweb-launcher-linux-…` is the app in its own window, and `agopenweb-linux-…` is only the
-service, installed with `sudo ./install.sh --from app`. In the next beta the launcher file is
-gone.
-:::
 
 ### On Android
 

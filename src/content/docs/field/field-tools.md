@@ -87,14 +87,6 @@ puts it right, without closing the field:
 panel covers. Your own view comes back when the line is made or cancelled. In a field with
 no boundary the view stays as it is.
 
-:::note[Next beta]
-<!-- next-beta #835 #837 -->
-
-In the beta of 29 December 2026 the bars at the bottom stay on the screen while you draw, so
-the field is smaller. A and B stand at the ends of the line there, which can be up to
-180 m from where you tapped.
-:::
-
 ![The screen after Draw a straight line: the whole field in its orange boundary fills the map, with the tractor small in the middle. The words Tap Point A are at the top, and under them the buttons A at Tractor and Cancel. The left and right bars are there, and nothing at the bottom](./img/draw-whole-field.jpg)
 
 **The bars at the bottom make room.** While you tap the points they leave the screen, so the
@@ -111,9 +103,7 @@ The right bar, with AutoSteer and the sections, never goes.
   runs on straight past the boundary. A line made with an older version keeps its letters at
   its two ends until you make it again.
 - **Curve** with two taps on the boundary follows it between them, the shorter way round,
-  and runs straight on past both ends. In the beta of 29 December 2026 an end tapped on a
-  corner of the boundary can run on in a wrong direction: look at both ends of the line
-  before you use it. (_Next beta._)<!-- next-beta #836 -->
+  and runs straight on past both ends.
 - **Whole Boundary** makes a curve round the whole boundary in one press, with no point to
   tap. It is in the Quick AB dialog, in the Field Builder and among the
   [quick buttons](/screen/screen-extras/#quick-buttons-on-the-bottom-bar).
@@ -152,12 +142,6 @@ the list **Swap Lines** opens:
 - With AutoSteer on the swap buttons are
   [locked](/screen/screen-extras/#buttons-locked-while-moving), so the list can't be opened.
 
-:::note[Next beta]
-<!-- next-beta #843 -->
-
-Not in the beta of 29 December 2026.
-:::
-
 This has no switch. It is an installer's idea, and the official app and AgOpenGPS don't have
 it. **Not tried on a tablet or a tractor yet.**
 
@@ -175,13 +159,8 @@ for you while AutoSteer is off. It goes by the way the tractor points, as in AgO
 - **Backing up without turning, or under 1 km/h**, never changes the line. Contour and
   AutoSteer on don't either.
 
-:::note[Next beta]
-<!-- next-beta #838 -->
-
-In the beta of 29 December 2026, as in the official release 26.8.1, Auto Track takes the line
-nearest the tractor, also standing still or backing up. Back into a corner there and it can
-give you the side you have just left: look at the line before you press AutoSteer.
-:::
+The official release 26.8.1 takes the line nearest the tractor, also standing still or backing
+up. Back into a corner there and it can give you the side you have just left.
 
 This has no switch. **Not tried on a tractor yet.**
 
@@ -192,14 +171,11 @@ again for half a second. If it still can't read the lines, it says "The field's 
 not be read. They are still in its file: close the field and open it again.", and never saves
 over them.
 
-:::note[Next beta]
-<!-- next-beta #842 -->
-
-In the beta of 29 December 2026, on Windows, a field with a headland can now and then open
-with no lines, and closing it then **deletes them from its file**. It happened in simulated
-jobs. If a field opens without its lines, copy its folder before you close it. Then close
-AgOpenWeb and put `field.geojson` back from the copy.
-:::
+**The beta of 29 December 2026, on Windows, did not do this:** a field with a headland could
+open with no lines, and closing it then deleted them from its file. It happened in simulated
+jobs. Do not use that beta on Windows. If a field opens without its lines in it, copy the
+field's folder before you close the field. Then close AgOpenWeb and put `field.geojson` back
+from the copy.
 
 ## Closing a field
 
