@@ -95,6 +95,29 @@ still (2 km/h or less), AutoSteer off and no section on. They come back at once 
 tractor drives, AutoSteer goes on or a section does, and when the line is made or cancelled.
 The right bar, with AutoSteer and the sections, never goes.
 
+**A curve's passes before you press Finish.** From the second point on, the map shows every
+pass the curve would give, as thin yellow lines over the whole field. So you see if it is the
+right curve before you make it:
+
+![A curve being drawn with four taps, A to D: thin yellow lines beside it show all its passes, bent the same way, from edge to edge of the field. At the top, Tap points (4), Finish when done, and the buttons Undo, Finish and Cancel](./img/passes-before-finish.jpg)
+
+- They change with each new point and each **Undo**. **Finish** or **Cancel** takes them away.
+- With **Bnd. Curve** they show for the way round you chose, **A → B** or **B → A**, and
+  change with it.
+- They don't have your nudge, the tool offset, the line's zone or the bends round a Go around
+  obstacle.
+- A straight line, and a line you drive, show none.
+
+:::note[Next beta]
+<!-- next-beta #845 #846 -->
+
+In the beta of 30 December 2026 no passes show before **Finish**. There a curve's passes can
+also stop in the middle of the field when A or B is in a rounded corner. From the next beta
+they go on to the field's edge, on the map, for AutoSteer and for the U-turns.
+:::
+
+**Points A and B, and the kinds of line:**
+
 - **A at Tractor**, before the first tap, puts point A where the tractor is. The line then
   goes on as a driven one: drive to the other end and press **Set Point B**.
 - A line drawn on the map is the edge between two passes. A driven line is where the
@@ -121,7 +144,7 @@ picture, a pencil on the drawn ones:
 ![Field Builder, Tracks tab, Add Track, in three groups. By Driving: A+ Line, Drive AB, Curve. Draw on Map, with a pencil: Straight, Curve. From Boundary: Longest Edge, Whole Boundary, All Edges](./img/field-builder-add-track.png)
 
 - This has no switch. **Not tried on a tractor yet.**
-- The whole field in view, the room the bars make for it, the letters where you put them and
+- The whole field in view, the room the bars make for it, the passes before Finish, the letters where you put them and
   the curve in one press are an installer's ideas.
 
 ## Choosing which lines to swap between
