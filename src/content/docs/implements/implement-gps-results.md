@@ -12,90 +12,168 @@ Results from a 3 m trailed no-till seed drill with its own GPS, set up as on
 sowing on sloping fields, eight from 3 to 16 December 2026 and one on 28 December, and
 slope tests on 23, 24, 26 and 27 December, with the line shift off and on.
 
-- **Without**: what was measured, the drill's real place against where
-  AgOpenWeb's trailer model puts it.
-- **With line shift**: the tractor's line moved so the drill stays on its
-  pass (**Move the line so the implement stays on it**). On 3 and 5 December
-  it was replayed on a computer with the app's rule. From 8 December it was
-  on in the tractor.
+- **Slip**: how far the drill ran from where AgOpenWeb's trailer model puts it.
+- **Line shift**: the tractor's line moved so the drill stays on its pass (**Move the
+  line so the implement stays on it**). On 3 and 5 December it was replayed on a
+  computer with the app's rule. From 8 December it was on in the tractor.
 
-## Day by day: the joints between passes
+:::note[Put right on 30 December]
+The days up to 11 December were first worked out with the drill's antenna 3 cm out of
+place and the drill turning at its wheels. The tape of 26 December and the tight curves
+of 27 and 28 December showed both were wrong. Every day with RTK is now measured again
+from its log, **all of them the same way**. What changed is
+[in this table](#what-changed-on-30-december).
+:::
 
-![Bar chart of the gap or overlap at the joints between passes, 3 to 11 December 2026: 1 cm on 5 Dec (first day, on the line), 22 cm on 8 Dec (Smart WAS learned with the drill lifted), 33 cm on 10 Dec (the board's box, with the IMU, tipped to the right), 15 cm on the morning of 11 Dec (box fixed, old roll zero) and 8 cm on the afternoon of 11 Dec (roll zero redone by turning round). Below, six cards: the box tipped over, Smart WAS learned with the drill up, the roll zero done in the field by turning round, the drill sliding downhill on slopes, weak internet in the cab meaning old RTK corrections, and the work sensor missing when the drill tilts right. At the bottom, what is still to do.](./img/drill-gps/joints-by-day.png)
+## All the days side by side
 
-Passes are sown in opposite directions. If the seed lands off to one side,
-one joint gets a gap and the next one an overlap of the size in the chart: how
-far the seed lands from its pass, added for the two directions (the tractor's
-steering and the drill's offset). Medians of straight passes with AutoSteer on
-and both receivers RTK fixed.
+Straight passes on AutoSteer, from 25 m after a turn, with the drill's discs in the
+ground and both receivers RTK fixed. The drill's antenna is where the
+[tape](#where-the-antennas-are) puts it, 1.20 m to the right, on every day. 14, 15 and 16
+December had no RTK, so they are only in the work sensor's table. From 10 December and
+the morning of 11 December there are only about 5 minutes each.
 
-| Day                | Joints | What made the difference                                    |
-| ------------------ | ------ | ----------------------------------------------------------- |
-| 5 Dec              | 1 cm   | First day on the line, 9 minutes measured                   |
-| 8 Dec              | 22 cm  | The tractor ran 10 cm left: Smart WAS learned, drill lifted |
-| 10 Dec             | 33 cm  | The board's box, with the IMU inside, tipped to the right   |
-| 11 Dec (morning)   | 15 cm  | Box fixed, the old roll zero still set                      |
-| 11 Dec (afternoon) | 8 cm   | Roll zero redone in the field by turning round              |
+### The drill itself: the same every day
 
-## 3 and 5 December at a glance
+![Three bar charts with one row a day. Pull to the left on level ground, in cm: 3 Dec 4.5, 5 Dec 2.0, 8 Dec 4.1, 11 Dec 4.3, 23 Dec 4.4, 24 Dec 5.0, 26 Dec 5.1, 27 Dec 3.5, 28 Dec 3.5. Slide downhill for each degree of the tractor's roll, in cm: 0.9, 1.0, 1.1, 1.2, 1.1, 1.0, 1.1, 1.1, 0.9. How far behind the drawbar pin the drill turns, in metres, discs down: 3.4, 3.4, 3.4, 3.4, 3.2, 3.6, 3.6, 3.5, 3.3, and on its wheels 4.7 every day; a dashed line marks the 4.15 m set in the app](./img/drill-gps/all-days-drill.png)
 
-|                                       | 3 Dec 2026                        | 5 Dec 2026                 |
-| ------------------------------------- | --------------------------------- | -------------------------- |
-| Sowing measured                       | 72 min, 7.9 km of straight passes | 7 min, 890 m on two passes |
-| Slide for each degree of side slope   | 0.8 cm downhill                   | 1.0 cm downhill            |
-| **Without (as sown)**                 |                                   |                            |
-| Drill's average offset from the model | 3.8 cm left                       | 1.2 cm left                |
-| More than 5 cm off                    | 45.5 % of the time                | 14.3 % of the time         |
-| More than 10 cm off                   | 10.0 % of the time                | 5 readings in 4,105        |
-| **With line shift (replayed)**        |                                   |                            |
-| Drill's average offset from the model | 0.4 cm left                       | 0.1 cm left                |
-| More than 5 cm off                    | 15.1 % of the time                | 4.3 % of the time          |
-| More than 10 cm off                   | 3.7 % of the time                 | none                       |
+- **It pulls to the left** on level ground, whichever way it is driven: 3.5 to 5 cm, 2 cm
+  in the seven minutes of 5 December. See
+  [the drill pulls 5 cm to the left](#the-drill-pulls-5-cm-to-the-left).
+- **It slides downhill** about 1 cm for each degree the tractor leans.
+- **With its discs down it turns about 3.4 m behind the pin**, and on its wheels about
+  4.7 m. The app has one length for both, 4.15 m, where the wheels are.
+- A roll zero that is 0.1° out moves these numbers by 0.2 to 0.4 cm. So days that differ
+  by about 1 cm are not really different.
 
-Only straight passes count, with AutoSteer on, both receivers RTK fixed and
-the drill in work. Both days use the tractor's roll zero found from the field
-(about −1.1°, see [below](#the-tractors-roll-zero)).
+### The slide by the tractor's roll
+
+![Nine small charts with the same axes, one for each day: how far the drill ran from the model, in cm, against the tractor's roll in degrees. Pale dots are pieces of 5 m, the blue line their average for each degree, and the grey dashed line the average of all nine days. Every day the blue line climbs along the grey one, from about 10 cm left with the left side 6 degrees down to about level with the right side 4 degrees down. 5 Dec lies about 2 cm above the grey line, the others within about 1 cm](./img/drill-gps/all-days-slip-by-roll.png)
+
+_Pale dots: 5 m of a pass each. Blue: their average. Grey dashes: the average of the nine
+days, the same line in every chart._
+
+### On the ground: the seed and the joints
+
+![Three bar charts with one row a day, 5 to 28 December. The tractor's average distance from its line, in cm to the left: 0.6, 8 Dec 9.9, 10 Dec 1.2, 11 Dec morning 0, 11 Dec afternoon 1.8, 23 Dec 0.8, 24 Dec 1.5, 26 Dec 1.5, 27 Dec 1.7, 28 Dec 3.4. The seed's typical distance from its pass, in cm, with the line shift not acting and acting: 5 Dec 4.2; 8 Dec 11.9 and 7.5; 11 Dec afternoon 5.6 and 3.0; 23 Dec 3.2 and 1.8; 24 Dec 5.1 and 2.7; 26 Dec 5.3 and, with a wrong roll zero, 10.3; 27 Dec 3.7 and 1.9; 28 Dec acting 4.2. The joint between two passes, in cm: 5 Dec 3, 8 Dec 19, 10 Dec 37, 11 Dec morning 11, afternoon 3, 23 Dec 4, 24 Dec 4 and 2, 26 Dec 5 and 20, 27 Dec 1 and 1, 28 Dec 6](./img/drill-gps/all-days-on-the-ground.png)
+
+- **With the line shift acting the seed is about half as far from its pass**: 1.8 to 3 cm
+  instead of 3.2 to 5.6 cm, every day that had both and the right roll zeros but 8 December.
+- **The line shift does not correct the tractor.** Of the 19 cm on 8 December and the 6 cm
+  on 28 December, most is the tractor to the left of its line.
+- Passes are sown in opposite directions. If the seed lands off to one side, one joint gets
+  a gap and the next one an overlap: that is the size in the third chart.
+
+| Day                | Joint   | What made the difference                                     |
+| ------------------ | ------- | ------------------------------------------------------------ |
+| 5 Dec              | 3 cm    | First day on the line, 9 minutes                             |
+| 8 Dec              | 19 cm   | The tractor ran 10 cm left: Smart WAS learned, drill lifted  |
+| 10 Dec             | 37 cm   | The board's box, with the IMU inside, tipped to the right    |
+| 11 Dec (morning)   | 11 cm   | Box fixed, the old roll zero still set                       |
+| 11 Dec (afternoon) | 3 cm    | Roll zero redone in the field by turning round               |
+| 23, 24 and 27 Dec  | 1 to 4  | Slope tests, right roll zeros                                |
+| 26 Dec             | 5 or 20 | 20 with the line shift on and a wrong roll zero in the drill |
+| 28 Dec             | 6 cm    | The tractor ran 3.4 cm left of its line, both ways           |
+
+### Back on the pass after a turn
+
+![Dot chart with one row a day: metres after the tractor is straight on the next pass until the drill stays within 10 cm of its steady place, one dot for each turn. Medians: 3 Dec 11 m of 19 turns, 8 Dec 3.5 m of 8, 11 Dec 8 m of 18, 23 Dec 6 m of 5, 24 Dec 7 m of 7, 26 Dec 7 m of 5, 27 Dec 6 m of 3, 28 Dec 8.5 m of 12. 5 Dec has only 2 turns, 13 and 32 m. A dashed line marks 20 m; 72 of the 79 turns are before it](./img/drill-gps/all-days-after-a-turn.png)
+
+- **In 72 of 79 turns the drill was there within 20 m**, which is what the official app's
+  U-turn planner starts with as its **Settling distance**. So 20 m fits this drill.
+- The seven after 20 m are also turns where the drill was there earlier and moved out again
+  for a moment, over a bump or where the slope changed.
+- Only turns with AutoSteer on for the 60 m after them count. More in
+  [After a turn, more closely](#after-a-turn-more-closely).
+
+### The work sensor and the drill's tilt
+
+![Table in colour with one row a day and one column for each lean of the drill: the share of the time the work sensor read working while the drill was sowing. With one sensor, from 4 to 9 degrees left side down to 4 to 9 degrees right side down: 3 Dec 92, 99, 99, 97, 88 and 77 %; 5 Dec 99, 98, 97, 95 and 89 %; 8 Dec 96, 92, 81, 67, 59 and 47 %; 11 Dec 96, 90, 87, 76, 63 and 42 %; 16 Dec 91, 88, 74, 71, 18 and 11 %. With two sensors: 24 Dec 100 % and 98 % in the last; 26 Dec 97 to 100 %; 27 Dec 96 to 100 %; 28 Dec 100, 100, 100, 96, 91 and 75 %](./img/drill-gps/all-days-work-signal.png)
+
+- **It should always read 100 %.** With the drill's right side down, the metering wheel's
+  arm drops out of the sensor's reach.
+- It got worse from day to day until 16 December. With the second sensor, from 24 December,
+  it was right almost all the time, but on 28 December it was lost again when the drill
+  leaned to the right.
+- Where the signal was lost, the height of the drill's antenna tells whether the drill was
+  down or lifted. On 16 December there was no RTK for that: its numbers are the share of
+  each straight run.
+
+### What changed on 30 December
+
+| Number                                  | First given    | Now                  |
+| --------------------------------------- | -------------- | -------------------- |
+| Pull to the left on level ground, 3 Dec | 3.5 cm         | 4.5 cm               |
+| The same, 5 Dec                         | 1 cm           | 2 cm                 |
+| The same, 8 Dec                         | 1.7 cm         | 4.1 cm               |
+| Slide for each degree, 24 Dec           | 0.7 cm         | 1.0 cm               |
+| The same, 26 Dec                        | 1.4 cm         | 1.1 cm               |
+| Joint, 5 / 8 / 10 Dec                   | 1 / 22 / 33 cm | 3 / 19 / 37 cm       |
+| Joint, 11 Dec, morning / afternoon      | 15 / 8 cm      | 11 / 3 cm            |
+| Where it turns, 3 Dec                   | 4.1 to 4.5 m   | 3.4 m down, 4.7 m up |
+
+- **The pull to the left and the 3.4 m were there from the first day.** They were hidden:
+  the antenna's place in the app was 3 cm out, and from 5 December the tool's offset had
+  the tractor drive 4 cm to the right.
+- The slide did not change from day to day, as this page once said of 26 December.
+- **What stays the same**: that the drill slides downhill, that the line shift helps, the
+  causes of the bad joints of 8 and 10 December, the 20 m after a turn, and everything of
+  the days without RTK (14, 15 and 16 December).
 
 ## Where the antennas are
 
-![Top view to scale of the tractor and the trailed seed drill. The tractor's two antennas are on the cab roof, 1.50 m apart, 2.80 m high and 0.87 m ahead of the rear axle. The drawbar pin is 1.70 m behind the rear axle. The drill's working line is 2.55 m behind the pin and its wheels 1.60 m further back, so the trailing hitch is 4.15 m. The drill's two antennas are on its handrail, 2.44 m apart and 2.14 m high, about 3.7 m behind the pin. Below, the settings used that day in Vehicle, Tool and Implement GPS.](./img/drill-gps/antennas.png)
-
-_The measures used for sowing on 3 December._
+![Top view to scale of the tractor and the trailed seed drill. The tractor's two antennas are on the cab roof, 1.50 m apart, 2.80 m high and 0.87 m ahead of the rear axle. The drawbar pin is 1.70 m behind the rear axle. The drill's working line is 2.55 m behind the pin and its wheels 1.60 m further back, so the trailing hitch is 4.15 m. The drill's two antennas are on its handrail, 2.44 m apart and 2.14 m high, 3.72 m behind the pin, the right one 1.20 m and the left one 1.24 m from the pin's line. A cross marks where the drill turns with its discs in the ground, about 3.4 m behind the pin. Below, the settings since 28 December in Vehicle, Tool and Implement GPS.](./img/drill-gps/antennas.png)
 
 **Measured with a tape on 26 December**, from the middle of the drawbar pin: 3.91 m
 to the drill's right antenna and 3.92 m to the left one, 2.46 m to the last front
 disc on each side. So the right antenna is 1.20 m right of the pin's line, not
-1.17 m, and the discs are in line with the pin.
+1.17 m as it was set until then, and the discs are in line with the pin.
 
-The numbers of 23, 24, 26 and 27 December below are put right with it, and on 28
-December it was set right in the app. Those of the days before 23 December are as they were measured then, with 1.17 m: read about 2 cm more to
-the left wherever they give the drill's distance from the model.
+On 28 December it was set right in the app. The logs of the days before are worked out
+again with it.
 
 ## 3 December: 72 minutes of sowing
 
-![Chart for 3 December. Two drawings, top view: without the shift the drill slides downhill beside the pass; with the shift the tractor runs a little uphill and the drill works on the pass. The drill's average offset goes from 3.8 cm to 0.4 cm, and the time more than 10 cm off from 10.0 % to 3.7 %. A line chart of the drill's offset by the tractor's roll: without the shift from −9.0 cm at −6° to about 0 at +6°; with the shift between −1.7 and +1.1 cm all along.](./img/drill-gps/offsets-3-dec.png)
-
 - The steeper the side slope, the further the drill slid downhill: about
-  0.8 cm for each degree of the tractor's roll.
-- On level ground the drill still read about 3.5 cm left of the model. It is real,
-  and nearer 5 cm: see [below](#the-drill-pulls-5-cm-to-the-left).
-- Replayed with the line shift, the drill was more than 10 cm off 3.7 % of
-  the time instead of 10.0 %.
+  0.9 cm for each degree of the tractor's roll.
+- On level ground the drill ran 4.5 cm left of the model. It is real: see
+  [below](#the-drill-pulls-5-cm-to-the-left). No tool offset was set that day, so it was
+  also that far left of its pass.
+- **The line shift, replayed on a computer** on the logs of 3 and 5 December, with every
+  measure right:
+
+|                                       | 3 Dec 2026                        | 5 Dec 2026                 |
+| ------------------------------------- | --------------------------------- | -------------------------- |
+| Sowing measured                       | 72 min, 7.9 km of straight passes | 7 min, 890 m on two passes |
+| **Without (as sown)**                 |                                   |                            |
+| Drill's average offset from the model | 4.6 cm left                       | 2.1 cm left                |
+| More than 5 cm off                    | 51.0 % of the time                | 17.7 % of the time         |
+| More than 10 cm off                   | 12.9 % of the time                | 1.2 % of the time          |
+| **With line shift (replayed)**        |                                   |                            |
+| Drill's average offset from the model | 0.4 cm left                       | 0.2 cm left                |
+| More than 5 cm off                    | 15.5 % of the time                | 4.7 % of the time          |
+| More than 10 cm off                   | 4.0 % of the time                 | none                       |
+
+_Here the first metres after a turn count too. Both days use the tractor's roll zero found
+from the field (about −1.1°, see [below](#the-tractors-roll-zero)) and the drill's of 8
+December._
 
 ## 5 December: a short second test
 
-![Chart for 5 December, seven minutes of sowing. The drill's average offset goes from 1.2 cm to 0.1 cm, and the time more than 5 cm off from 14.3 % to 4.3 %. Going out, with the right side 1.0° lower, the drill ran on the model's line; coming back, with the left side 1.8° lower, it ran 3.1 cm left of it. A line chart by the tractor's roll: without the shift from −4.5 cm at −4° to +1.7 cm at +3°; with the shift between −1.4 and +0.9 cm.](./img/drill-gps/offsets-5-dec.png)
-
 - The drill slid to the lower side both ways, about 1 cm for each degree.
-- On level ground it read about 1 cm left of the model (3.5 cm on 3 Dec).
+- On level ground it ran 2 cm left of the model (4.5 cm on 3 Dec).
+- That day the tool was set 4 cm to the left for the first time (**Tool › Offset**), so the
+  tractor drove 4 cm to the right. The drill then ran on average 2 cm to the right of its
+  pass.
 - Seven minutes on two passes is a first look, not a result.
 
 ## 8 December: first day with the line shift on
 
-![Chart for 8 December, 35 minutes of sowing on straight passes. The drill was more than 5 cm off the model 26 % of the time without the line shift and 21 % as driven with it; measuring all the time it would have been 7 % (replayed). The line shift could measure only 31 % of the sowing time: the rest the tractor's RTK corrections were too old (57 %), the work sensor read lifted (26 %), or both. A line chart: the drill slid downhill about 1 cm per degree of roll. A dot chart by pass: driven one way the seed fell about 10 cm to one side of its pass, driven back about 12 cm to the other, so a pass sown both ways has its two halves 28 cm apart.](./img/drill-gps/offsets-8-dec.png)
-
 - The drill slid downhill about 1 cm for each degree of side slope, as on 3
-  and 5 Dec. On level ground it ran 1.7 cm left of the model.
+  and 5 Dec. On level ground it ran 4 cm left of the model.
+- **Leaving out the tractor's own error**, the drill was more than 5 cm from its pass 16 %
+  of the time with the line shift at 0, 13 % as driven with it, and it would have been 9 %
+  with it measuring all the time (replayed, with every measure right).
 - The line shift moves the line only from a measure it trusts: both receivers
   RTK fixed with fresh corrections, and the drill in work. That day the
   tractor's corrections were too old for 57 % of the sowing time and the work
@@ -127,8 +205,8 @@ work: see [Smart WAS Calibration](/steering/tuning/#smart-was-calibration).
 ## 10 December: the board's box tipped over
 
 - The tractor was on its line: 1.5 and 0.8 cm off its line, the two ways.
-- But the real drill ran 16 to 19 cm to the **right** of the model in **both**
-  directions, and the joints were about 33 cm.
+- But the real drill ran 14 to 17 cm to the **right** of the model in **both**
+  directions, and the joints were about 37 cm.
 - The tractor's roll read about 6° too much: the box of the AiO board, with
   the IMU inside, had tipped to the right. The roll brings the position down
   from the antennas, 2.80 m high, to the ground, so the real tractor ran about
@@ -139,19 +217,20 @@ work: see [Smart WAS Calibration](/steering/tuning/#smart-was-calibration).
 ## 11 December: box fixed, roll zero redone
 
 - **Morning**, box fixed but the old roll zero (−1.1°) still set: the drill
-  ran 5.5 and 9.3 cm **left** of the model, the two ways; joints about 15 cm.
+  ran 7.6 and 11.4 cm **left** of the model, the two ways; joints about 11 cm.
 - After lunch the tractor's roll zero was found again by turning round on
   the same spot (see [Roll zero by turning round](/steering/roll-zero/)): the
   roll read −2.94° one way and +1.53° the other, so the zero is −0.71°.
-- **Afternoon**: the drill ran 0.2 and 3.6 cm left of the model, the two ways,
-  about 4 cm; joints about 8 cm. The other part was the tractor, about 2 cm
-  left of its line both ways: a small error in the wheel angle sensor's zero.
+- **Afternoon**: on the main line the drill ran 5.5 and 2.5 cm left of the model, the two
+  ways, and the tractor about 2 cm left of its line both ways. The 4 cm to the right that
+  the tractor drove for the tool's offset made up for most of it: joints about 3 cm.
 - The tractor's corrections were older than 5 s for 60 to 73 % of the driving
   time, so the line shift acted only 22 to 33 % of the time. With fresh
-  corrections it acted 84 to 96 % of the time and the joints were about 4 cm;
-  with old ones, about 9 cm.
-
-![Bar chart for the afternoon of 11 December: the share of time the work sensor said "working" while the drill was sowing, by the drill's tilt. 88 % with the left side 4 to 9° lower, 81 %, 70 %, 62 % and 56 % near level, then 53 %, 48 % and 35 % with the right side 4 to 9° lower. Left side down, the metering wheel's arm sits higher and the sensor sees it; right side down, the arm drops and the sensor loses it. Beside it, the day's sowing: morning 1.13 ha painted by the app and 0.43 ha sown but not painted, afternoon 3.83 + 0.81 ha. 1.24 ha of the 6.2 ha sown that day (20 %) was left off the map and painted back afterwards from the GPS logs. The fix: set the sensor so it sees the arm at its lowest working position.](./img/drill-gps/work-sensor-tilt.png)
+  corrections it acted 84 to 96 % of the time and the joints were under
+  1 cm; with old ones, about 4 cm.
+- **The work sensor** lost the metering wheel's arm more and more as the drill leaned to the
+  right (see [the table](#the-work-sensor-and-the-drills-tilt)). 1.24 ha of the 6.2 ha sown
+  that day (20 %) was left off the map and painted back afterwards from the GPS logs.
 
 ## 14 December: sowing without RTK
 
@@ -223,8 +302,6 @@ all afternoon (13:03 to 19:21).
   firm answer still needs RTK on both receivers.
 - The pressure kickout took AutoSteer off 150 times.
 
-![Line chart: the drill's distance from its own steady line, in cm, against the distance driven after each of six planner U-turns landed, 0 to 80 m, with a band of plus or minus 10 cm and a dashed line at the 20 m Settling distance. The drill lands 20 to 90 cm off; four turns are inside the band before 20 m, two by about 26 m. Later bumps of up to 30 cm are GPS noise without RTK](./img/drill-gps/planner-settling-15-dec.png)
-
 ## 16 December: the work sensor and the drill's tilt
 
 The same beta, again without RTK all day, on a 3.8 ha sloping field with
@@ -245,8 +322,6 @@ trees.
 - The same as on 11 December, only sharper: the sensor must see the arm at
   its lowest working position.
 
-![Bar chart: the share of each straight run on AutoSteer that the drill's work input read working, by the drill's roll in degrees, plus meaning right side down. 0.91 from −9 to −4 (8 runs), 0.88 from −4 to −2 (34 runs), 0.74 from −2 to 0 (26 runs), 0.71 from 0 to +2 (15 runs), then 0.18 from +2 to +4 (3 runs) and 0.11 from +4 to +9 (4 runs), those two in purple](./img/drill-gps/work-vs-roll-16-dec.png)
-
 ## 23 December: a slope test with RTK on both
 
 A short test, not a day of sowing: a line of about 90 m, up and down the
@@ -259,23 +334,18 @@ fixed on every pass, on the beta of 22 December.
 | 1L, D to C                | on         | 0.1 cm right        | 0 %                |
 | 1R, C to D (driven twice) | off        | 3.5 and 4.3 cm left | 25 and 40 %        |
 
-- **The same slide as before**: 0.95 cm downhill for each degree of the tractor's
-  roll (75 pieces of 5 m), about 1 cm on 8 Dec. With no roll the drill ran 4.7 cm
-  left of the model.
+- **The same slide as before**: 1.1 cm downhill for each degree of the tractor's
+  roll. With no roll the drill ran 4.4 cm left of the model.
 - The ground was not level sideways either: the tractor's roll went from 4°
   left side down to 3° right side down. So the drill slid on a line that runs
   straight up and down the slope too.
 - The same pass driven twice gave the same result within about 1 cm.
 - The tractor was 0.4 to 2.0 cm left of its line.
+- C and D are the two ends of the line. Pass 1R is measured on the first 50 m from C.
 - **The line shift, on for one pass**: over the first 15 m the tractor moved
   4.5 to 6.4 cm to the right, but the drill followed only 0.8 to 2.4 cm, about
   a third. It was the third time over that pass, so this does not show
   what the line shift does on fresh ground: the next day's test does.
-
-![Two charts. Left, how far the drill ran from its line along the way, in cm, plus to the right and minus to the left of travel. Pass 1L with the option off, driven twice: the two lines lie almost on each other, from about 4 cm left near C to 4 cm right at 30 and 55 m. With the option on, about 2 cm nearer the line over the first 15 m, the same up to about 57 m, then 1 to 2 cm further left. Pass 1R, option off, driven twice: 1 to 7 cm left. Right, the drill's slip against the tractor's roll in 5 m pieces, with the line slip = -4.7 cm + 1.0 cm per degree of roll](./img/drill-gps/slope-test-23-dec.png)
-
-_The option is **Move the line so the implement stays on it**. C and D are the
-two ends of the line. Pass 1R is measured on the first 50 m from C._
 
 ### Corrections from the farm's own base, by radio
 
@@ -313,23 +383,17 @@ antenna where the tape puts it.
 | Right side down, 3° or more | 0.4 cm left  | 0.5 cm left  | 1 %            | 5 %           |
 | **All passes**              | 2.4 cm left  | 0.7 cm right | 26 %           | 9 %           |
 
-![Two charts. Left, the drill's average distance from its line on each of the 18 passes, in cm, minus to the left of travel, sorted by the tractor's roll. With the option off, from 7.9 cm left on the pass with the left side 5.8° down to within 1 cm of the line with the right side 3° or more down. With the option on, between 0.5 cm left and 2.3 cm right on every pass. Right, the share of the way more than 5 cm off the line, off and on: leaning left 59 and 15 %, less than 3° 17 and 7 %, leaning right 1 and 5 %, all passes 26 and 9 %](./img/drill-gps/slope-option-24-dec.png)
-
-_The letters are the lines' ends and 1L, 1R the passes. Left out: the first 25 m
-of each pass, a move round an obstacle and a bump._
+_Left out: the first 25 m of each pass, a move round an obstacle and a bump._
 
 - With the right side down there was next to nothing to correct: the slide to the
   right and the drill's own pull to the left nearly cancel out.
-- **The slide**: 0.7 cm downhill for each degree of the tractor's roll (331 pieces
-  of 5 m, first drives only), and 5.3 cm to the left with no roll, whichever way it
-  is driven.
+- **The slide**: 1.0 cm downhill for each degree of the tractor's roll, and 5.0 cm to the
+  left with no roll, whichever way it is driven.
 - The side slope, from the tractor's roll both ways: 8 % on average on the
   steepest line, up to 11 %, and 3 % on the flattest.
-- **In a bend** the drill in the ground turns about 3.65 m behind the drawbar
-  pin, not the 4.15 m set (704 pieces of 5 m). On its wheels it turns about 4.6 m
-  behind it (23, 24 and 26 December). In a bend of 47 m radius its
-  discs ran about 3 cm outside the model. On a straight pass it changes
-  nothing. The tighter curves of
+- **In a bend** the drill in the ground turns about 3.6 m behind the drawbar
+  pin, not the 4.15 m set. In a bend of 47 m radius its discs ran about 3 cm outside the
+  model. On a straight pass it changes nothing. The tighter curves of
   [27 December](#where-the-drill-turns-in-the-ground) give 3.3 m, a surer number.
 - The line moved up to about 12 cm once settled, never near its 20 cm limit.
 - The second drive over a pass ran on opened ground, and there the drill
@@ -385,20 +449,20 @@ In this test every strip was driven twice. The sowing days before it have none o
 that: on 8 and 11 December each strip was driven once, both receivers with RTK.
 This is how far the drill ran off its pass there because of the slide, after the first 25 m of straight passes, with the shift at 0 and with it working:
 
-| Ground (the tractor's roll) | Shift   | Measured | Average     | Typical | Over 5 cm |
-| --------------------------- | ------- | -------- | ----------- | ------- | --------- |
-| Left side down, 2° or more  | at 0    | 1,105 m  | 5.9 cm left | 6.4 cm  | 64 %      |
-| Left side down, 2° or more  | working | 350 m    | 0.2 cm left | 1.9 cm  | 1 %       |
-| **All**                     | at 0    | 3,160 m  | 3.1 cm left | 4.6 cm  | 30 %      |
-| **All**                     | working | 730 m    | 0.0 cm      | 1.7 cm  | 1 %       |
+| Ground (the tractor's roll) | Shift   | Measured | Average      | Typical | Over 5 cm |
+| --------------------------- | ------- | -------- | ------------ | ------- | --------- |
+| Left side down, 2° or more  | at 0    | 1,105 m  | 4.0 cm left  | 4.7 cm  | 29 %      |
+| Left side down, 2° or more  | working | 350 m    | 1.7 cm right | 2.5 cm  | 3 %       |
+| **All**                     | at 0    | 3,160 m  | 1.2 cm left  | 3.6 cm  | 15 %      |
+| **All**                     | working | 730 m    | 1.9 cm right | 2.5 cm  | 3 %       |
 
 - So on ground not opened before, the drill follows the line that was moved for
   it.
 - The tractor's own distance from its line is not in these numbers. In the test
   of 24 December it is.
-- These are the app's own readings of 8 and 11 December, from before the
-  [tape measure](#where-the-antennas-are), so the averages can be about 2 cm out.
-  The two rows of each pair have the same error.
+- The 4 cm to the right that the tractor drove for the tool's offset is in them. With the
+  shift working the drill ends up about 2 cm to the right because of it: with the shift on
+  the offset should be 0.
 - This was not a test made for it: the shift was at 0 only while the RTK
   corrections were old, and in other places of the field.
 
@@ -408,16 +472,9 @@ A slide down the slope changes side with the way driven. This does not: on level
 ground the drill runs to the left of the tractor's track both ways, every day
 measured.
 
-| Day    | Slip with no roll |
-| ------ | ----------------- |
-| 23 Dec | 4.7 cm left       |
-| 24 Dec | 5.3 cm left       |
-| 26 Dec | 5.1 cm left       |
-| 27 Dec | 3.7 cm left       |
-| 28 Dec | 3.4 cm left       |
-
-On 27 December the drill's roll zero was found again and came out 0.4° from the day
-before. That alone is 1.5 cm at the discs.
+The numbers of each day are in [the first chart](#the-drill-itself-the-same-every-day): 3.5
+to 5 cm, from the first day of sowing to the last. On 27 December the drill's roll zero was
+found again and came out 0.4° from the day before. That alone is 1 cm at the discs.
 
 At first it was given here as 3 cm, and perhaps only a wrong measure. **It is
 real**, and three things say so:
@@ -439,7 +496,7 @@ drill in the ground. The back row presses a little harder than the front one. Wi
 the two rows explain about 2 of the 5 cm, not all of it. What is left to look at is the
 angle of the discs: a few tenths of a degree between the rows would be enough.
 
-**It hid behind another setting.** The tool was set 4 cm to the left (**Tool ›
+**It hid behind another setting.** From 5 December the tool was set 4 cm to the left (**Tool ›
 Offset**), and the tape says its discs are in line with the pin. So the tractor
 drove 4 cm to the right of the line, and that made up for most of the pull by luck.
 For this drill:
@@ -459,7 +516,7 @@ the tape is 1.6 cm in the answer.
 There the option did harm. The drill was still swinging in behind the tractor,
 the option took that swing for a slide, and moved the line the wrong way.
 
-![Three charts. Left, the drill's slip against the tractor's roll in 5 m pieces, with the line slip = -5.3 cm + 0.7 cm per degree of roll. Middle and right, the drill's distance from its line over the first 60 m of the two worst starts. Middle, a straight line: with the option off it settles about 2 cm left after 8 m; with it on it goes to 18 cm left between 8 and 15 m and joins the other after 23 m. Right, a curved line: with the option off 7 cm right, then 11 cm left at 12 m; with it on 25 cm right at 2 m, then 16 cm left at 14 m, together again from 22 m](./img/drill-gps/slope-pass-start-24-dec.png)
+![Two charts: the drill's distance from its line over the first 60 m of the two worst starts, option off in orange and on in blue. Left, a straight line: with the option off it settles about 2 cm left after 8 m; with it on it goes to 18 cm left between 8 and 15 m and joins the other after 23 m. Right, a curved line: with the option off 7 cm right, then 11 cm left at 12 m; with it on 25 cm right at 2 m, then 16 cm left at 14 m, together again from 22 m](./img/drill-gps/slope-pass-start-24-dec.png)
 
 - In 20 of the 36 starts the shift (or, with the option off, what it would have
   been) was more than 5 cm away from where it settled later, between 4 and 16 m
@@ -470,7 +527,8 @@ the option took that swing for a slide, and moved the line the wrong way.
   the option off and 8.5 cm with it on: far off both ways.
 - With the option off, the drill was typically 30 cm away from where it settled
   later at 5 to 10 m, 10 cm at 10 to 15 m, 4.2 cm at 20 to 25 m, and about 3 cm
-  from 30 m on. So here it needed 25 to 30 m.
+  from 30 m on. The worst starts weigh most in that: half of them were within 10 cm
+  after 7 m.
 
 **What changed after the test**, in the beta of 26 December: in the first 15 m of
 a pass the slide is no longer measured. It comes from the tractor's roll, learned from the slides measured before (see
@@ -504,11 +562,6 @@ from the logged roll with the right zero, and with the antenna where the tape pu
 it. With the app's own settings, that calculation gives the app's own place within 2
 mm. Since then the button [asks first](/implements/implement-gps/#in-agopenweb).
 
-![Two charts. Left, the drill's slip against the tractor's roll, one mark for each of the 16 passes, with a line of 1.4 cm for each degree: from 14 cm left with the left side 6° down to 6 cm right with the right side 7° down, and 5 cm left with no roll. Right, the drill's distance from its steady place over the first 40 m after the tractor is back on the pass, 12 passes, discs down early or on its wheels first. It starts more than 40 cm off on most passes, and from about 10 m most are inside or near the band of plus or minus 10 cm](./img/drill-gps/slope-and-settling-26-dec.png)
-
-_The letters are the lines' ends. Minus is to the left of travel, plus to the
-right._
-
 ### The slide
 
 | Line                  | Side slope | Slip one way | Slip the other way |
@@ -518,10 +571,9 @@ right._
 | S-bend of 47 m radius | 4 to 9 %   | 0.7 cm left  | 11.9 cm left       |
 | Curve of 100 m radius | 9 to 12 %  | 14.2 cm left | 5.4 cm right       |
 
-- **1.4 cm downhill for each degree** of the tractor's roll, on straight lines and
-  on curves alike. That is more than on the days before (0.7 to 1.0 cm).
-- With no roll, 5.1 cm to the left, both ways: the same as before, with new roll
-  zeros. See [The drill pulls 5 cm to the left](#the-drill-pulls-5-cm-to-the-left).
+- **1.1 cm downhill for each degree** of the tractor's roll, the same as on the other days,
+  and 5.1 cm to the left with no roll, both ways, with new roll zeros. See
+  [The drill pulls 5 cm to the left](#the-drill-pulls-5-cm-to-the-left).
 - With the option off, this is how far the drill ran off its line, 7 cm on average.
   It is the slip, the tractor's own distance from its line, the 4 cm to the right
   that the tractor drove for the tool's offset, and on the curve about 5 cm that a
@@ -583,8 +635,8 @@ roll went from −5° to +6°.
 _The option is **Move the line so the implement stays on it**. Only the middle of each
 pass is measured, from about 45 m after its start: the U-turn and the lowering are out._
 
-- **The slide**: 1.1 cm downhill for each degree of the tractor's roll, and 3.7 cm to the
-  left with no roll, the same on the three lines.
+- **The slide**: 1.1 cm downhill for each degree of the tractor's roll, and about 3.5 cm to
+  the left with no roll, the same on the three lines.
 - The tool was still set 4 cm to the left, which makes up for most of
   [the drill's own pull](#the-drill-pulls-5-cm-to-the-left). So the option off looks better
   here than it is. With an offset of 0 and the antenna's right place, it would have been
@@ -605,6 +657,8 @@ fits the drill's own GPS best is where the drill really turns.
   leaves 6.2 cm.
 - The straight line and the 100 m curve can't tell the lengths apart: there it makes
   no difference.
+- **The older days say the same.** Their logs, looked at again, give 3.4 m on 3, 8 and 11
+  December too, and 4.7 m with the drill on its wheels, on all nine days.
 - The app has one length for the drill, up or down, and it is set to the wheels
   (**Tool › Hitch**). So in tight curves the drill in the ground runs up to several
   centimetres from where the model puts it.
@@ -643,20 +697,17 @@ For the first time every setting was right from the start: the antenna at 1.20 m
 tool's offset at 0 and the drill's roll zero as found the day before. Corrections came from
 the farm's own base, by radio.
 
-![Three charts. Left, how far the drill was from the trailer model in bends, typical distance in cm, with 4.15 m and with 3.3 m behind the pin: 60 to 200 m radius 5.8 and 2.4, 30 to 60 m 8.0 and 2.5, 20 to 30 m 9.2 and 2.9, 10 to 20 m 10.5 and 3.4. Middle, the same by the distance since the last turn: 0 to 5 m 9.8 and 3.0, 5 to 10 m 6.0 and 2.7, 10 to 15 m 2.8 and 1.8, 15 to 45 m 1.9 and 1.8. Right, the drill's slip against the tractor's roll on straights, in pieces of 5 m, with the line slip = -3.4 cm + 0.90 cm for each degree](./img/drill-gps/sowing-28-dec.png)
-
-_The slip by the tractor's roll is already taken out of the two charts on the left. The
-bends were driven by hand._
-
 - **In tight bends too, the drill in the ground turns 3.3 m behind the pin** (3.31 m over
   the whole day, the same to the left and to the right). There were 774 m sown in bends of
-  10 to 30 m radius. This is how the drill follows the tractor, not how AutoSteer drives
-  such a bend.
+  10 to 30 m radius, by hand. This is how the drill follows the tractor, not how AutoSteer
+  drives such a bend.
+- With 4.15 m the model was typically 10.5 cm wrong in bends of 10 to 20 m radius, and with
+  3.3 m 3.4 cm. In bends of 30 to 60 m, 8.0 and 2.5 cm.
 - **Most of the swing after a turn was the wrong length** in the model, not the drill
   settling: in the first 5 m the drill was 9.8 cm off the model with 4.15 m and 3.0 cm
   with 3.3 m.
 - **The slide** on straights: 0.9 cm downhill for each degree of the tractor's roll, and
-  3.4 cm to the left with no roll.
+  3.5 cm to the left with no roll.
 - **The line shift** left 1.4 cm of that slide, and hardly ever more than 5 cm (2.2 km of
   straights with AutoSteer, from 25 m after a turn). The option was never off that day, so
   there is no other half to compare with.
@@ -698,12 +749,30 @@ added._
 
 ### In the U-turns
 
-The real drill ran **inside** the model's path in the turns: on the morning
-of 3 Dec, 8 turns, 1 to 21 cm on average, up to 47 cm; over the afternoon's
-turns 8 cm on average. The trailing hitch length that fits the drill's own
-heading best is 4.1 to 4.5 m; 4.15 m was set.
+In the U-turns the drill is lifted, on its wheels, and there it turns **about 4.7 m behind
+the pin**, on all nine days. The app has 4.15 m. So the real drill runs **inside** the
+model's path: about 10 cm on average in turns and bends under 40 m radius (3, 8 and 11
+Dec), and up to 47 cm on the first morning.
 
-### Back on the pass after a turn
+With its discs down it is the other way round: it turns 3.4 m behind the pin and runs
+outside the model's path. Typical distance from the model in bends under 60 m radius, with
+the discs down:
+
+| Day    | Bends measured | With 4.15 m (the app) | With 3.3 m |
+| ------ | -------------- | --------------------- | ---------- |
+| 3 Dec  | 2.1 km         | 9.3 cm                | 4.3 cm     |
+| 8 Dec  | 0.6 km         | 8.4 cm                | 3.9 cm     |
+| 11 Dec | 1.9 km         | 7.4 cm                | 3.2 cm     |
+| 24 Dec | 0.9 km         | 4.1 cm                | 2.7 cm     |
+| 26 Dec | 0.2 km         | 3.8 cm                | 2.9 cm     |
+| 27 Dec | 0.3 km         | 5.6 cm                | 2.6 cm     |
+| 28 Dec | 1.8 km         | 9.0 cm                | 3.2 cm     |
+
+_The slip by the tractor's roll is already taken out. On 5 and 23 December there were too few
+bends. The wheels are 4.15 m behind the pin: why it turns further back than that
+on them is not known._
+
+### After a turn, more closely
 
 How far the tractor drives after a U-turn lands before the drill is back on
 its pass: the official app's U-turn planner calls it the **Settling
@@ -713,6 +782,8 @@ first). Measured on
 60 m after each landing (U-turns by the method before the planner, radius
 7.7 m):
 
+- These are distances from the tractor's own track, with no trailer model in them, so the
+  antenna's place and the 3.3 m change nothing here.
 - **Automatic U-turns** (11): the drill landed 0.74 m off its pass. It was
   within 5 cm after 14.5 m (median), after 21.9 m in 4 turns of 5, and after
   43.9 m at most.
@@ -730,8 +801,6 @@ first). Measured on
   so the real radius was about 8.2 m, not 7.7 m. 5 m before landing the
   tractor was still 32° off the pass (11° when turned by hand): that is why
   the drill landed further off.
-
-![Line chart: the drill's working centre from the tractor's track, in cm, against the distance driven after the turn lands, 0 to 60 m. Automatic U-turns (median of 11) start about 80 cm off and are within 5 cm from about 15 m; turned by hand then AutoSteer (median of 36) start about 14 cm off and are within 5 cm from about 10 m. A line marks the planner's default Extension of 20 m. Thin lines show each turn](./img/drill-gps/settling-after-turns.png)
 
 ### The largest angle
 
@@ -753,7 +822,7 @@ on 8 Dec over 1,400 short drops in under 3 hours. Each one turned the section
 off and left a gap on the map.
 
 On 11 Dec the logs showed why: the more the drill's right side is down, the
-more the arm drops out of the sensor's reach (chart above). From 3 to 11 Dec,
+more the arm drops out of the sensor's reach ([the table](#the-work-sensor-and-the-drills-tilt)). From 3 to 11 Dec,
 2.6 of the 14.5 ha sown (18 %) was left off the map and painted back from the
 logs. On 14 Dec it changed 11,408 times in the day, and the app painted only
 3.58 of the 5.34 ha sown; on 15 Dec, 12,794 times, about 7.5 short blips

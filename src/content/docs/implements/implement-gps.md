@@ -261,10 +261,10 @@ drill tried here really pulls 5 cm to the left. With this on, set the tool's off
 only for a tool that is really built to one side: the pull is already taken care of.
 :::
 
-Replaying a day's file from a 3 m drill: the drill's error went from 3.8 cm
-on average to 0.4 cm, and the time it was more than 10 cm off from 10.0 % to
-3.7 %. It has been on in the tractor since 8 December. The antennas' places,
-the charts of each day of sowing and what else the logs showed are on
+Replaying a day's file from a 3 m drill: the drill's error went from 4.6 cm
+on average to 0.4 cm, and the time it was more than 10 cm off from 12.9 % to
+4.0 %. It has been on in the tractor since 8 December. The antennas' places,
+the same charts for every day, side by side, and what else the logs showed are on
 [Drill GPS test results](/implements/implement-gps-results/).
 
 ## Security

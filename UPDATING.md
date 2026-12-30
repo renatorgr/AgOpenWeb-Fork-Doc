@@ -37,8 +37,10 @@ scheduled check keeps them in step, twice a day.
    `python3 scripts/next_beta.py --fork <clone> --beta <commit> --apply`.
 4. **Drill GPS results**: when a new day of the seed drill's GPS logs has
    been analysed, add it to `src/content/docs/implements/implement-gps-results.md`
-   (a section for the day, its row in the day-by-day table, and what changed
-   under "Still open"), then move the date in its
+   (a section for the day in words and tables, the day added to the five
+   `all-days-*.png` charts, and what changed under "Still open"). Every day is
+   measured the same way and shown in the same charts, so the days can be
+   compared: no chart of a new kind for one day. Then move the date in its
    `<!-- results-up-to: YYYY-MM-DD -->` comment to that day. Charts only in
    English, with no field or farm names and no coordinates.
 5. `npx prettier --write .`, `npx astro build`, then
