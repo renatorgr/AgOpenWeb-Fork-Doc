@@ -134,6 +134,33 @@ picture, a pencil on the drawn ones:
 - The whole field in view, the room the bars make for it, the letters where you put them and
   the curve in one press are an installer's ideas.
 
+## Choosing which lines to swap between
+
+A field can have eight headland lines when you need only three of them. Hold one of the two
+swap buttons on the right bar (next line, previous line) for a little over half a second, and
+the list **Swap Lines** opens:
+
+![The Swap Lines list beside the right bar: AB Main is In use, Headland North 1, East 1 and West are On, the other five headland lines are Off, and All On is at the bottom](./img/swap-lines.jpg)
+
+- A line that is **Off** is left out by both swap buttons and by Auto Track. It stays on the
+  map and keeps its tick in Tracks, and you can still pick it there.
+- The line you are on says **In use** and can't be put Off.
+- **All On** puts them all back. So does closing the field: nothing of this is saved.
+- A short tap on a swap button still changes the line, now as you lift the finger.
+- With no other line On, the tap changes nothing and says "No other line is on: hold the swap
+  button for the list".
+- With AutoSteer on the swap buttons are
+  [locked](/screen/screen-extras/#buttons-locked-while-moving), so the list can't be opened.
+
+:::note[Next beta]
+<!-- next-beta #843 -->
+
+Not in the beta of 29 December 2026.
+:::
+
+This has no switch. It is an installer's idea, and the official app and AgOpenGPS don't have
+it. **Not tried on a tablet or a tractor yet.**
+
 ## Auto Track in a corner
 
 **Auto Track**, on the right bar when more than one line is ticked in Tracks, chooses the line
@@ -157,6 +184,22 @@ give you the side you have just left: look at the line before you press AutoStee
 :::
 
 This has no switch. **Not tried on a tractor yet.**
+
+## A field that opens without its lines
+
+If another program or a save is using the field's file as the field opens, AgOpenWeb tries
+again for half a second. If it still can't read the lines, it says "The field's lines could
+not be read. They are still in its file: close the field and open it again.", and never saves
+over them.
+
+:::note[Next beta]
+<!-- next-beta #842 -->
+
+In the beta of 29 December 2026, on Windows, a field with a headland can now and then open
+with no lines, and closing it then **deletes them from its file**. It happened in simulated
+jobs. If a field opens without its lines, copy its folder before you close it. Then close
+AgOpenWeb and put `field.geojson` back from the copy.
+:::
 
 ## Closing a field
 
