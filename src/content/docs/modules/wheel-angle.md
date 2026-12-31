@@ -26,6 +26,10 @@ first (the way to the field), and then as in the table. The module page's
 knows from the start. The app has its own way to know:
 [Forwards or reverse at the start](/steering/start-direction/).
 
+With one antenna, once the tractor has driven off about 100 m forwards, backing up a
+long way no longer turns forward and reverse round. This needs the module's firmware of
+31 December 2026 or newer.
+
 ## A Keya without a WAS
 
 The motor counts its own turns, but starts from wherever it was when it got its
@@ -35,7 +39,9 @@ power. So the module waits until it knows where straight ahead is:
 - put the wheels straight and press **The wheels are straight now** on the
   module page's **Status** tab.
 
-Losing the motor's power forgets it, and the module waits again.
+Losing the motor's power forgets it, and the module waits again. With the module's
+firmware of 31 December 2026 or newer, so does a loss of less than half a second (a loose
+plug). Older firmware did not notice one that short, and could go on with a wrong angle.
 
 ### A Keya that shakes on the line
 
