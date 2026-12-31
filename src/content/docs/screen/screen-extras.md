@@ -256,6 +256,8 @@ distance back for a moment; it does not average.
   tapped to type a value.
 - The line at the bottom shows the real distance and the one shown, as you
   drive.
+- It starts again on another line and on each new pass, after a U-turn too: a
+  small distance there shows as 0 at first. (_Next beta._)<!-- next-beta #848 -->
 - Kept with the vehicle, with its AutoSteer settings, and saved at once.
 - The light bar's number, arrow and lights follow the number shown. The
   steering, the logs, the XTE chart and a bug report keep the real distance.
