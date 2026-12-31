@@ -155,6 +155,9 @@ picture:
   section colour.
 - **Plain coverage colour**: the official look. Ground painted twice is darker in it,
   as in AgOpenGPS; the other two looks do not show that.
+  On a large field, up to the beta of 30 December 2026, passes that lap by a centimetre or
+  two can show a dark strip along the seam; now they do not.
+  (_Next beta._)<!-- next-beta #850 -->
 
 ![A field seen from above in the plain coverage colour: the tractor and its seed drill went round in a loop, and where the drill came back over its own strip the light green is a darker, even green](./img/painted-twice.png)
 
