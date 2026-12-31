@@ -139,6 +139,10 @@ press **Stop**. Closing the panel stops the run too, and so does a change to
 the dead zones, the tool's offset, width or overlap, or another tool profile
 loaded. Measure again when you work faster.
 
+The 30 cm is never kept as the line's own nudge. Up to the beta of 30 December 2026 it is,
+when the line is saved, or left for another one, in the middle of a value: the line then opens
+30 cm off its passes. Press **Stop** first. (_Next beta._)<!-- next-beta #877 -->
+
 ### Try both modes
 
 Tick **Try both modes, Pure Pursuit and Stanley, and suggest the better one**

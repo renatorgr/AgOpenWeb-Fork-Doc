@@ -35,6 +35,9 @@ goes off with the alarm.
 
 - It looks along the curve the tractor is steering, so on a boundary curve it
   does not go off at a bend with the tractor on the line.
+- The whole implement is looked at, so a tip of the fence narrower than the implement stops
+  AutoSteer too. Up to the beta of 30 December 2026 only its two ends are, and such a tip can
+  come in under its middle. (_Next beta._)<!-- next-beta #877 -->
 - The look starts from the angle the wheels are really at, measured from the
   tractor's own positions, and turns them towards the angle the line asks for
   at the [wheel speed](/steering/tuning/#wheel-speed) (15°/s when it is not

@@ -25,6 +25,21 @@ the front wheels, keep your hands near the steering wheel, and know how to stop
 the steering before you start.
 :::
 
+:::note[Next beta]
+<!-- next-beta #877 -->
+
+Two faults of the beta of 30 December 2026, and of the official app, put right for the next
+beta:
+
+- **AutoSteer switched on in contour or on a recorded path** first turns the wheels to the
+  angle of the last time it was on, for up to a second. Switch it on slowly there, with your
+  hands on the wheel. In the next beta the wheels start straight.
+- **The steer wizard's motor test stopped half way** can leave **Invert Motor** the wrong way
+  round, and saved. AutoSteer then turns the wheels away from the line. After a test that was
+  stopped, check Invert Motor before you drive.
+
+:::
+
 In the steer wizard's **Antenna Position** step, a box **Distance from
 centerline** (+ = right, - = left), in metres, under **Left**, **Center** and
 **Right**, sets how far the antenna is from the tractor's centre line.

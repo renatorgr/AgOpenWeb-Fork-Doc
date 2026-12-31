@@ -202,7 +202,7 @@ CAN port:
 
 ### Before buying or wiring anything: the unlock and the plug
 
-Newer tractors let another make's guidance steer them only after their
+Some newer tractors let another make's guidance steer them only after their
 maker's unlock, and each model has its own plug. Ask the dealer about the
 tractor's exact model and year. What is known:
 

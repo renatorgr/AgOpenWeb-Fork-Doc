@@ -30,6 +30,11 @@ additions. Full details:
 - **Safety**: a WAS voltage check (a broken wire blocks AutoSteer), outputs off
   at once on a crash, and the reason AutoSteer went off sent to the app's
   screen.
+- **AutoSteer stays off once you turn the wheel by hand**: with the app's Steer Switch on
+  **Switch**, and the switch left on, it waits until you turn the switch off and on again,
+  and the app's screen says so. The same after a Keya fault, an angle out of range or too much
+  speed. This needs the firmware of 31 December 2026 or newer: older firmware steers again by
+  itself a moment later.
 - **Each side's own Minimum To Move and a left and right balance**, set by this
   fork's [Tune the Wheel Response](/steering/tuning/#each-side-on-its-own).
   With AgOpenGPS or the official app these stay at 0, and nothing changes.
