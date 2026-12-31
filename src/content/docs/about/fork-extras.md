@@ -121,18 +121,51 @@ switched off.
 The three in the last group are built into the official app too, but switched
 off there until its version 1.0. This fork runs them.
 
-The **ISOBUS virtual terminal** also loads screens with a drawing area (a "graphics
-context"), which shows as a box with a label. In the betas up to 27 December 2026 one such
-area has all of the implement's screens refused, and the upload stops at 99 %.
-Screens with an animation, a colour palette, an external object or a maker's own kind of
-object are still refused.
+## The ISOBUS terminal
 
-**It does not work with every implement yet.** Tried with a real sprayer on 29 December
-2026: its screens load to the end, but the sprayer does not let them be shown. It waits
-for the terminal to say its language and units, which the library that makes the terminal
-does not do yet. That is reported to the library.
-The **VT** card then says "The implement's screens are loaded, but the implement does not
-let them be shown yet."; up to the beta of 28 December 2026 it says "No implement".
+The **VT** button on the left opens a card with an ISOBUS implement's own screens, as on
+the tractor's terminal, and its buttons can be pressed there. It does no section control.
+
+:::caution[Only for trying it, parked]
+What a sprayer does when the tablet or the CAN adapter stops in the middle of the work has
+not been tried. Keep the implement's own terminal for the work.
+:::
+
+:::note[Next beta]
+<!-- next-beta #865 #866 #868 -->
+
+Not in the beta of 30 December 2026 yet:
+
+- **A real sprayer's screens show.** The terminal now says its language and units, which
+  that sprayer waits for, and takes screens where one object replaces another of a different
+  kind. With a test build that had both, the sprayer's work page, settings and jobs showed
+  on 31 December 2026, and its buttons worked. In the beta of 30 December its screens load
+  to the end and do not show.
+- **Screens with an animation or an external object** are taken. Those with a colour palette
+  or a maker's own kind of object are still refused.
+- **CANlink on the network**, below.
+- **On an Android tablet**, choosing a CAN adapter or a gateway closes the whole app in the
+  beta of 30 December, and it closes again each time it is opened. With that beta, leave the
+  VT card's connection alone on Android.
+
+:::
+
+The card's gear says how the terminal reaches the implement's CAN bus:
+
+- **CAN adapter on this device**: an slcan USB adapter, such as a CANable.
+- **Gateway on the network**: a box on the machine's network that speaks AgOpenWeb's own link.
+- **CANlink on the network**: a CAN connection that several programs share, so the terminal
+  and AOG-TaskController can use the same one. It is a Proemion CANlink, the program
+  `can-tcp-hub` on a computer, or a Teensy that serves its ISO-Bus. Give the address and the
+  port, 30000 when left out. On a Teensy each program needs a port of its own. Tried with
+  `can-tcp-hub` and a pretend implement, not on a tractor yet.
+  (_Next beta._)<!-- next-beta #868 -->
+
+![The VT 1 card with the gear open: ISOBUS connection on CANlink on the network, an empty address box with the example 192.168.5.126:30002, what it is for, Terminals 1, and the Connect button](./img/isobus-connection.png)
+
+When the card says "The implement's screens are loaded, but the implement does not let them
+be shown yet.", the implement is still waiting for something. If it stays like that, send a
+[bug report](/screen/bug-reports/).
 
 ## Where each extra is explained
 

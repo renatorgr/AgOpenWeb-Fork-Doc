@@ -396,6 +396,9 @@ cards beside the map.
   network. A module found is asked for its own name, so it is listed by name.
 - Each card has a zoom button, and its header buttons are big enough to hit in
   a moving cab.
+- Dragged up, a card stops under the status bar. Up to the beta of 30 December 2026 it goes
+  under the bar, and can then be neither moved nor closed. The same for the charts and the
+  VT cards. (_Next beta._)<!-- next-beta #858 -->
 - A search that can't finish shows what it found so far and says _The search
   did not finish_.
 

@@ -79,6 +79,10 @@ To bring your fields and profiles from the official app:
 
 Each new beta installs over the last one and keeps them.
 
+With the beta of 30 December 2026 or before, do not choose a connection in the VT card on an
+Android tablet: see [The ISOBUS terminal](/about/fork-extras/#the-isobus-terminal).
+(_Next beta._)<!-- next-beta #865 -->
+
 A fork app from the beta of 15 December 2026 or earlier took the official
 app's place (`com.agopenweb.android`). Uninstalling it deletes its folder with
 your fields and profiles, so copy that folder to a computer first, then into
@@ -157,6 +161,21 @@ field was saved.
 :::
 
 An installer's idea. On Android no app can switch the tablet off.
+
+### A power cut while it saves
+
+The field, the job and the AutoSteer settings are each saved whole, and the save before is
+kept as a copy. If the power goes in the middle of a save, the app reads that copy the
+next time and tells you. (_Next beta._)<!-- next-beta #853 #859 -->
+
+- **"The field's file was damaged: the copy of its save before … is used"**: check the lines
+  and the boundary.
+- **Settings Recovered**: check the AutoSteer settings before you drive.
+- With no copy to read, the field is not opened. What is left of it stays in its folder, with
+  its jobs.
+- Up to the beta of 30 December 2026 nothing is said: AutoSteer can start with the settings
+  the app comes with, and a field can open empty. After a power cut, look at both before you
+  drive. A [restore point](/about/installer-lock/#restore-points) brings the settings back.
 
 ### On a Mac
 

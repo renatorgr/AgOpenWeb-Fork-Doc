@@ -215,6 +215,8 @@ wheelbase at 23° turns no tighter than 6.4 m.
   angle and the tractor ran wide of the turn.
 - Change the U-turn radius, the Max Steer Angle or the wheelbase, and the
   U-turn is planned again.
+- The planner's U-turns, automatic or by hand, keep to this limit too. Up to the beta of
+  30 December 2026 they do not. (_Next beta._)<!-- next-beta #862 -->
 - [Go around](/field/obstacles/#going-round) bends already keep to the same
   limit.
 
@@ -250,7 +252,11 @@ approach alarm, a tractor more than 1 km/h over the speed a turn of the U-turn
 radius is comfortable at gets "Slow to 11 km/h for the turn." That speed is
 shown under the radius in the U-Turn settings (11 km/h at a 6 m radius). It is
 about how the turn feels in the cab; this fork's warning is about whether the
-steering keeps up. Both may show.
+steering keeps up.
+
+When both are due for the same U-turn, one message shows: this fork's, with its sound and
+the lower of the two speeds. Up to the beta of 30 December 2026 both may show.
+(_Next beta._)<!-- next-beta #860 -->
 
 ## A manual U-turn beside a hard fence
 
@@ -286,6 +292,10 @@ the search planner**, and it changes the next time AgOpenWeb starts.
   30 December 2026 a wide turn can go straight across from pass to pass, and a way round
   can swing far off the obstacle. Both come from the official app.
   (_Next beta._)<!-- next-beta #850 -->
+- **Change a setting, and the U-turn ahead is planned again**: the U-turn radius, the
+  distance from the boundary, the implement or the fence. Up to the beta of 30 December 2026
+  the turn already planned is still driven, as it was before the change.
+  (_Next beta._)<!-- next-beta #862 -->
 - **Steering by hand, with U-turns on**, the turn at the end ahead is on the map too,
   with the next pass, the distance to it and the alarm before it. It is only shown:
   the tractor takes it when AutoSteer is on before the turn starts. This comes from the
