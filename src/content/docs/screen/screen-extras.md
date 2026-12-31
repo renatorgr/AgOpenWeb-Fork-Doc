@@ -73,6 +73,12 @@ _In the simulator, after a press on Field Operations._
   skip, the nudges, the flag, the camera, the AutoSteer gains, the bug report, and
   everything that closes or cancels. Free Drive can always be switched off.
 - You can still make a line while you drive by hand, with the sections on.
+- **A map tool left open** waits too: **+ Circles**, **Move**, **+ Polygon**, a boundary, an
+  obstacle or a headland line being drawn, or a line being edited on the map. While the
+  tractor drives or AutoSteer is on, a touch of the map and **Finish** do nothing but say why.
+  **Cancel** and **Undo** always answer. Up to the beta of 30 December 2026 each touch still
+  added an obstacle or a point: close the tool before you drive off.
+  (_Next beta._)<!-- next-beta #849 -->
 - The hotkeys follow the same rules.
 - It is on at first. To switch it off on this computer: **Screen & Alerts › Lock Buttons
   While Moving**, with the tractor stopped.

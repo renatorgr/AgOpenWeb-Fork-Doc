@@ -130,7 +130,7 @@ Only in the app's own window on Windows, not in a browser.
   says what to do first.
 - **Cancel** goes back.
 
-If the field or the settings could not be saved, the computer stays on and a
+If the field, the settings or a vehicle or tool profile could not be saved, the computer stays on and a
 box says to open AgOpenWeb again and check the field.
 
 ![Three boxes. First, Exit AgOpenWeb?: Guidance stops, and other devices lose the web view, with the buttons Exit (The computer stays on), Switch Off the Computer (AgOpenWeb saves and closes first) and Cancel. Second, Switch off the computer?, with Back and a red Switch Off. Third, The power is gone: 47 s, When the count ends, AgOpenWeb saves the field, closes and switches this computer off, with one large button, Keep It On](./img/closing-box.png)
@@ -146,6 +146,8 @@ Settings › Switch Off When the Power Goes**.
   closes and switches off.
 - **Keep It On** leaves the computer on until the power has been back once. The
   power coming back, AutoSteer on or the tractor moving stop the count too.
+- If the power comes back while it is already saving, AgOpenWeb closes and the computer stays
+  on. (_Next beta._)<!-- next-beta #849 -->
 
 :::caution[Switching off: not tried on Windows yet]
 Closing AgOpenWeb was tried on Windows on 27 December 2026, and works. Switching the

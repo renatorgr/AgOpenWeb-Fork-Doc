@@ -88,6 +88,9 @@ When the heading between the antennas comes back, the app uses it at once.
 - **Moved with the app off, and parked on the same spot the other way round.**
   It starts the wrong way round, until the first bend, the 100 m or a tap on the
   tractor. Parked anywhere else, the kept heading is not used.
+- **One tablet in two tractors.** The kept heading is used only with the vehicle profile it
+  was kept with. Up to the beta of 30 December 2026 another tractor on the same spot was given
+  the first one's heading. (_Next beta._)<!-- next-beta #849 -->
 - **No steer module.** There is no wheel angle, so no bend check: the parked
   place and the 100 m still work.
 - **Two antennas, and the tractor turned round by hand while their heading is
