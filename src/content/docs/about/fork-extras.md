@@ -160,6 +160,11 @@ When the card says "The implement's screens are loaded, but the implement does n
 be shown yet.", the implement is still waiting for something. If it stays like that, send a
 [bug report](/screen/bug-reports/).
 
+The terminal is [SharpIsoTerm](https://github.com/chriskinal/SharpIsoTerm), by chriskinal and
+contributors, on [AgIsoStack++](https://github.com/Open-Agriculture/AgIsoStack-plus-plus), by
+Open-Agriculture. [can-tcp-hub](https://github.com/gunicsba/can-tcp-hub) is by Balázs Gunics. See
+[Credits and licences](/about/credits/).
+
 ## Where each extra is explained
 
 - [Field card, see-through card, rate, ground left and work time, km/h, bar

@@ -260,7 +260,8 @@ distance back for a moment; it does not average.
 - Kept with the vehicle, with its AutoSteer settings, and saved at once.
 - The light bar's number, arrow and lights follow the number shown. The
   steering, the logs, the XTE chart and a bug report keep the real distance.
-- An idea from another version of AgOpenWeb.
+- The idea is from **DaneR**, who makes an AgOpenWeb variant too, with its two settings
+  ([credits](/about/credits/#ideas)). It was written here from the description.
 
 ![The XTE Display Filter panel: what it does, Minimum deviation 1.5 cm and Deviation duration 2.0 s, each a value box, − and + buttons and a slider, 0 on either one: no filtering, and the live line Real 0.8 cm L · shown 0.0 cm](./img/xte-display-filter.png)
 
@@ -306,7 +307,8 @@ _In the simulator, with pretend bases._
   With a radio also when the firmware is older or the board is of another make,
   and 15 seconds after the radio goes silent.
 - Not tried with a real base yet.
-- An installer's idea. This has no switch.
+- The idea is from Derek, an installer ([credits](/about/credits/#ideas)). This has no
+  switch.
 
 ## The battery on the status bar
 

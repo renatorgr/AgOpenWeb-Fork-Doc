@@ -32,6 +32,11 @@ scheduled check keeps them in step, twice a day.
    page, marked **Next beta** with its PR number. Review fixes, tests, harness
    work and syncs with the official app usually change nothing to tell.
    Then set `forkChecked` to the commit checked.
+   **The work of others**: when a PR brings in something of somebody else's (code, a
+   library, a picture, a protocol, an idea), credit it in the same run: a row or a
+   line in `src/content/docs/about/credits.md`, the same as in the fork's README
+   ("Credits and licences") or the README of its program in Boards, and the name
+   with its link on the page about it.
 3. **New beta**: when the beta release names another commit than
    `latestBeta.commit`, set `latestBeta` to it and take its marks off:
    `python3 scripts/next_beta.py --fork <clone> --beta <commit> --apply`.
@@ -53,4 +58,8 @@ scheduled check keeps them in step, twice a day.
 - Only what the fork adds or changes; link to
   [docs.agopenweb.org](https://docs.agopenweb.org) for the rest.
 - No names of people (the GitHub login only), farms or fields, and no maker or
-  model of the mower conditioner.
+  model of the mower conditioner. The exception is a credit: the makers of public
+  projects, and people who agreed to be named. Anybody else is "an installer".
+- A library added to this site gets its row in `about/credits.md` and its licence in
+  `public/third-party-notices.txt` (`python3 scripts/notices.py`) in the same commit.
+  `check_site.py` fails without them.

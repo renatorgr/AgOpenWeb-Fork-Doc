@@ -39,7 +39,7 @@ _In the simulator: tram width 30 m and a 7.5 m drill, so one pass in 4._
 - It only draws: the tram lines, the tram lights, the sections and the
   steering work as before.
 - The official app has nothing like it.
-- An installer's idea.
+- The idea is from Derek, an installer ([credits](/about/credits/#ideas)).
 
 ## From the map, in one tap
 

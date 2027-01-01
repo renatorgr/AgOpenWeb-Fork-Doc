@@ -20,6 +20,8 @@ zero each time it gets power.
 _Drawing, not to scale: backing out of the shed first, without and with the
 extra._
 
+The idea is from Derek, an installer ([credits](/about/credits/#ideas)).
+
 :::caution[New]
 Tried only with a pretend tractor so far, not on a real one. Look at the tractor
 on the map before you switch AutoSteer on.

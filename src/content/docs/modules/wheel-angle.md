@@ -77,6 +77,11 @@ An IMU on the steered wheel's knuckle turns with the tractor and with the
 wheel. The tractor's own IMU turns only with the tractor. The difference is
 the wheel angle. No sensor arm to bend, no zero to set.
 
+The idea is from MarekJarczewwski's wheel angle sensor with two IMUs for AgOpenGPS, and from
+its version in NikName227's
+[AOG_v4_Firmware_WebConfig](https://github.com/NikName227/AOG_v4_Firmware_WebConfig). No code
+was taken. See [Credits and licences](/about/credits/#the-modules-programs-and-boards).
+
 - **On the wheel**: a small
   [board in a box](https://github.com/renatorgr/Boards/tree/main/WheelImu_Board)
   with its own IMU chip, or a TM171 or a BNO085 wired to it, on the CAN bus. It

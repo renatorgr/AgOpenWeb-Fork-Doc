@@ -42,8 +42,8 @@ set.
   against someone who means harm.
 - A bug report says whether a PIN is set and what it locks.
 
-_An installer's wish: too many people press the Steer Wizard on a system that
-was set up well, and reset everything._
+The idea is from Derek, an installer ([credits](/about/credits/#ideas)): too many people press the
+Steer Wizard on a system that was set up well, and reset everything.
 
 ## Restore points
 

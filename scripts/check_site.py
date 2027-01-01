@@ -8,9 +8,12 @@
    this public repository) is in the pages, their pictures' text or the
    drawings. The pages never name the fork maintainer, farms, fields or the
    mower conditioner's maker.
+3. Every library in package.json has its row in about/credits.md and its
+   licence in public/third-party-notices.txt (scripts/notices.py).
 Exits 1 when something is wrong.
 """
 import argparse
+import json
 import os
 import pathlib
 import re
@@ -54,6 +57,14 @@ def main():
             for w in words:
                 if re.search(r'(?<![a-z0-9])' + re.escape(w.lower()) + r'(?![a-z0-9])', text):
                     bad.append(f'{f.relative_to(ROOT)}: a private word ("{w[:2]}...")')
+    pkg = json.loads((ROOT / 'package.json').read_text())
+    credits = (ROOT / 'src/content/docs/about/credits.md').read_text()
+    notices = (ROOT / 'public/third-party-notices.txt').read_text()
+    for name in [*pkg['dependencies'], *pkg['devDependencies']]:
+        if f'`{name}`' not in credits:
+            bad.append(f'about/credits.md: no row for {name}')
+        if f'npm: {name} (' not in notices:
+            bad.append(f'third-party-notices.txt: no licence of {name} (scripts/notices.py)')
     for b in sorted(set(bad)):
         print('BAD', b)
     print('site check:', 'OK' if not bad else f'{len(set(bad))} problem(s)')
