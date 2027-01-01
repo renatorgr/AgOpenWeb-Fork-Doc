@@ -87,7 +87,7 @@ puts it right, without closing the field:
 panel covers. Your own view comes back when the line is made or cancelled. In a field with
 no boundary the view stays as it is.
 
-![The screen after Draw a straight line: the whole field in its orange boundary fills the map, with the tractor small in the middle. The words Tap Point A are at the top, and under them the buttons A at Tractor and Cancel. The left and right bars are there, and nothing at the bottom](./img/draw-whole-field.jpg)
+![The screen after Draw a straight line: the whole field in its orange boundary fills the map, with the tractor small in the middle. The words Tap Point A are at the top, and under them the buttons A at Tractor, Undo, Finish and Cancel. The left and right bars are there, and nothing at the bottom](./img/draw-whole-field.jpg)
 
 **The bars at the bottom make room.** While you tap the points they leave the screen, so the
 field is larger and a finger lands nearer the place you mean. Only with the tractor standing
@@ -106,11 +106,30 @@ right curve before you make it:
   change with it.
 - They don't have your nudge, the tool offset, the line's zone or the bends round a Go around
   obstacle.
-- A straight line, and a line you drive, show none.
+- A line you drive shows none.
 - They go on to the field's edge, on the map, for AutoSteer and for the U-turns. Up to the
   beta of 30 December 2026 they can stop in the middle of the field when A or B is in a
   rounded corner.
 - Where two bends leave no room for a pass there is none, as in AgOpenGPS.
+
+**A straight line waits for Finish too.** Two taps put A and B on the map, and its passes show
+beside it, as a curve's do:
+
+![A straight line being drawn with two taps, A near the bottom of the field and B near the top: a yellow line joins them, and thin yellow lines beside it show all its passes, from edge to edge of the field. At the top, Tap to move B, or Finish, and the buttons Undo, Finish and Cancel](./img/straight-before-finish.jpg)
+
+:::note[Next beta]
+<!-- next-beta #902 -->
+
+In the beta of 1 January 2027 the second tap makes a straight line at once, with no passes
+shown before it, and there is no **Undo** or **Finish**.
+
+:::
+
+- **Another tap moves B.** **Undo** takes the last point back. Nothing is made until **Finish**.
+- With A and B less than 1 m apart, **Finish** says "A and B must be at least 1 m apart", and
+  you go on drawing.
+- With no connection to AgOpenWeb, **Finish** says so and keeps what you drew, a curve too.
+  Press it again once the connection is back.
 
 **Points A and B, and the kinds of line:**
 
@@ -140,8 +159,9 @@ picture, a pencil on the drawn ones:
 ![Field Builder, Tracks tab, Add Track, in three groups. By Driving: A+ Line, Drive AB, Curve. Draw on Map, with a pencil: Straight, Curve. From Boundary: Longest Edge, Whole Boundary, All Edges](./img/field-builder-add-track.png)
 
 - This has no switch. **Not tried on a tractor yet.**
-- The whole field in view, the room the bars make for it, the passes before Finish, the letters where you put them and
-  the curve in one press are an installer's ideas.
+- The whole field in view, the room the bars make for it, the passes before Finish, the
+  letters where you put them and the curve in one press are ideas from Derek, an installer
+  ([credits](/about/credits/#ideas)).
 
 ## Choosing which lines to swap between
 
