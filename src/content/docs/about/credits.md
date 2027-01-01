@@ -27,6 +27,15 @@ as the official app. It is built on the work of others. Thank you to all of them
 | [.NET](https://github.com/dotnet/runtime)                                                            | Microsoft and the .NET Foundation   | What the program runs on                                                                          | MIT        |
 | [Translations](https://hosted.weblate.org/projects/agopengps/agopenweb/)                             | The volunteers on Weblate           | The app's words in other languages                                                                | Apache 2.0 |
 
+Every library, with who made it and the text of its licence, is in
+[THIRD-PARTY-NOTICES.txt](https://github.com/renatorgr/AgOpenWeb/blob/implements-extras/THIRD-PARTY-NOTICES.txt).
+
+**In the app itself**, the list is in **File / Application Menu › About › Credits and Licences**,
+with a button for the text of each licence. It shows with no internet too, and the file goes
+with every download. (_Next beta._)<!-- next-beta #903 -->
+
+![Credits and Licences in the app: the list begins with AgOpenWeb (the official app), AgOpenGPS, Fields2Cover, Self-driving-vehicle and Dubins-Curves, each with its link, who made it, the licence and what it does. Under it the buttons All the notices, AgOpenWeb's licence, .NET, .NET for Android, Skia, Photino and .NET Community Toolkit](./img/credits-in-app.png)
+
 ## Programs it works with
 
 They are not in the app: each is installed on its own.
