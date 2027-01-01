@@ -6,7 +6,7 @@ sidebar:
 ---
 
 :::note[Next beta]
-<!-- next-beta #904 -->
+<!-- next-beta #904 #907 -->
 
 **Import from AgOpenGPS** is not in the beta of 1 January 2027 yet. Until it is, copy the folders
 [by hand](#by-hand).
@@ -23,6 +23,10 @@ with a farmer's own AgOpenGPS folder. Look at each profile and field before you 
 :::
 
 ## Import it
+
+**At a first start it opens by itself, once**, when AgOpenWeb has no field, vehicle or tool of yours
+yet and there is an AgOpenGPS folder in `Documents` on the computer it runs on. Nothing comes in
+until you press **Import**. Later, open it from the menu:
 
 1. Stop the tractor and switch AutoSteer off. The button is locked while the tractor moves.
 2. Open **File / Application Menu › Import from AgOpenGPS**. The app looks for AgOpenGPS's folder

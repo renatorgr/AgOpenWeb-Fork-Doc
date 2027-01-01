@@ -41,7 +41,9 @@ Those give you the official build, without this fork's changes.
 Install it as the official app: follow
 [Install](https://docs.agopenweb.org/software/install/) in the official docs
 for your system. The same hardware, settings and fields work. Coming from AgOpenGPS, see
-[Moving from AgOpenGPS](/about/moving-from-agopengps/).
+[Moving from AgOpenGPS](/about/moving-from-agopengps/): at a first start, the app offers to bring
+your files over when it finds AgOpenGPS's folder on that computer
+(_Next beta._)<!-- next-beta #907 -->.
 
 ### On Linux
 
