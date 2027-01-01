@@ -131,28 +131,18 @@ What a sprayer does when the tablet or the CAN adapter stops in the middle of th
 not been tried. Keep the implement's own terminal for the work.
 :::
 
-:::note[Next beta]
-<!-- next-beta #865 #866 #868 #890 -->
-
-Not in the beta of 30 December 2026 yet:
-
-- **A real sprayer's screens show.** The terminal now says its language and units, which
-  that sprayer waits for, and takes screens where one object replaces another of a different
-  kind. With a test build that had both, the sprayer's work page, settings and jobs showed
-  on 31 December 2026, and its buttons worked. In the beta of 30 December its screens load
-  to the end and do not show.
+- **A real sprayer's screens show.** With a test build the sprayer's work page, settings and
+  jobs showed on 31 December 2026, and its buttons worked. The same is in the beta of
+  1 January 2027. In the betas before it, that sprayer's screens load to the end and do not
+  show.
 - **Screens with an animation or an external object** are taken. Those with a colour palette
   or a maker's own kind of object are still refused.
-- **An ACK key closes an implement's alarm.** Most alarms have no key of their own, and until
-  now the only way out of one was to disconnect. While an alarm is on the screen, the card
-  shows a red **ACK** key at the bottom of the soft keys, for the screen in control. Tried
-  with a real sprayer's recorded screens on a computer, not on the sprayer yet.
-- **CANlink on the network**, below.
-- **On an Android tablet**, choosing a CAN adapter or a gateway closes the whole app in the
-  beta of 30 December, and it closes again each time it is opened. With that beta, leave the
-  VT card's connection alone on Android.
-
-:::
+- **An ACK key closes an implement's alarm.** Most alarms have no key of their own. While an
+  alarm is on the screen, the card shows a red **ACK** key at the bottom of the soft keys, for
+  the screen in control. Tried with a real sprayer's recorded screens on a computer, not on
+  the sprayer yet. Without it, in the betas before, the only way out was to disconnect.
+- **On an Android tablet, update first.** Up to the beta of 30 December 2026, choosing a CAN
+  adapter or a gateway closes the whole app, and it closes again each time it is opened.
 
 The card's gear says how the terminal reaches the implement's CAN bus:
 
@@ -163,7 +153,6 @@ The card's gear says how the terminal reaches the implement's CAN bus:
   `can-tcp-hub` on a computer, or a Teensy that serves its ISO-Bus. Give the address and the
   port, 30000 when left out. On a Teensy each program needs a port of its own. Tried with
   `can-tcp-hub` and a pretend implement, not on a tractor yet.
-  (_Next beta._)<!-- next-beta #868 -->
 
 ![The VT 1 card with the gear open: ISOBUS connection on CANlink on the network, an empty address box with the example 192.168.5.126:30002, what it is for, Terminals 1, and the Connect button](./img/isobus-connection.png)
 

@@ -156,8 +156,7 @@ picture:
 - **Plain coverage colour**: the official look. Ground painted twice is darker in it,
   as in AgOpenGPS; the other two looks do not show that.
   On a large field, up to the beta of 30 December 2026, passes that lap by a centimetre or
-  two can show a dark strip along the seam; now they do not.
-  (_Next beta._)<!-- next-beta #850 -->
+  two can show a dark strip along the seam. Now they do not.
 
 ![A field seen from above in the plain coverage colour: the tractor and its seed drill went round in a loop, and where the drill came back over its own strip the light green is a darker, even green](./img/painted-twice.png)
 
@@ -182,15 +181,9 @@ top._
 
 ### Which way each pass was driven
 
-:::note[Next beta]
-<!-- next-beta #894 -->
-
-Not in the beta of 30 December 2026 yet. It comes from the official app.
-
-:::
-
 **Screen & Alerts › Display › Direction Markers**, off at first, draws a small triangle on
-each painted pass, pointing the way it was driven, as AgOpenGPS does.
+each painted pass, pointing the way it was driven, as AgOpenGPS does. It comes from the
+official app.
 
 ![Three painted passes seen from above with the tractor and its seed drill on the fourth. Each painted pass has a small triangle: the first and the third point down, the one between them points up](./img/direction-markers.png)
 

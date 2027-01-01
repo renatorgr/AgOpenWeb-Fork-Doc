@@ -35,6 +35,17 @@ additions. Full details:
   and the app's screen says so. The same after a Keya fault, an angle out of range or too much
   speed. This needs the firmware of 31 December 2026 or newer: older firmware steers again by
   itself a moment later.
+- **The firmware of 1 January 2027** puts more faults right. They were found by reading the
+  code and checked on a computer, not on a tractor yet:
+  - The board's WAS converter stops answering: AutoSteer goes off, and the app's screen says
+    why. Older firmware could go on steering by an angle that no longer changed.
+  - An IMU that loses its power for more than 3 s is lined up again: at once with two
+    antennas, after 5 m straight with one. Older firmware told the app that the tractor had
+    turned.
+  - A Keya with the app's **Danfoss valve** left on steers as it should. With older firmware
+    it turns one way on the line too: switch Danfoss valve off.
+  - AgOpenWeb open on a second computer no longer takes an implement's positions away from
+    the first one.
 - **Each side's own Minimum To Move and a left and right balance**, set by this
   fork's [Tune the Wheel Response](/steering/tuning/#each-side-on-its-own).
   With AgOpenGPS or the official app these stay at 0, and nothing changes.

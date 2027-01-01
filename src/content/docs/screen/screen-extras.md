@@ -78,7 +78,6 @@ _In the simulator, after a press on Field Operations._
   tractor drives or AutoSteer is on, a touch of the map and **Finish** do nothing but say why.
   **Cancel** and **Undo** always answer. Up to the beta of 30 December 2026 each touch still
   added an obstacle or a point: close the tool before you drive off.
-  (_Next beta._)<!-- next-beta #849 -->
 - The hotkeys follow the same rules.
 - It is on at first. To switch it off on this computer: **Screen & Alerts › Lock Buttons
   While Moving**, with the tractor stopped.
@@ -257,7 +256,7 @@ distance back for a moment; it does not average.
 - The line at the bottom shows the real distance and the one shown, as you
   drive.
 - It starts again on another line and on each new pass, after a U-turn too: a
-  small distance there shows as 0 at first. (_Next beta._)<!-- next-beta #848 -->
+  small distance there shows as 0 at first.
 - Kept with the vehicle, with its AutoSteer settings, and saved at once.
 - The light bar's number, arrow and lights follow the number shown. The
   steering, the logs, the XTE chart and a bug report keep the real distance.
@@ -398,7 +397,7 @@ cards beside the map.
   a moving cab.
 - Dragged up, a card stops under the status bar. Up to the beta of 30 December 2026 it goes
   under the bar, and can then be neither moved nor closed. The same for the charts and the
-  VT cards. (_Next beta._)<!-- next-beta #858 -->
+  VT cards.
 - A search that can't finish shows what it found so far and says _The search
   did not finish_.
 

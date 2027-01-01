@@ -107,16 +107,10 @@ right curve before you make it:
 - They don't have your nudge, the tool offset, the line's zone or the bends round a Go around
   obstacle.
 - A straight line, and a line you drive, show none.
-
-:::note[Next beta]
-<!-- next-beta #845 #846 #892 -->
-
-In the beta of 30 December 2026 no passes show before **Finish**. There a curve's passes can
-also stop in the middle of the field when A or B is in a rounded corner. From the next beta
-they go on to the field's edge, on the map, for AutoSteer and for the U-turns. Where two
-bends leave no room for a pass there is none, as in AgOpenGPS, instead of a short piece of it in
-the middle of the field.
-:::
+- They go on to the field's edge, on the map, for AutoSteer and for the U-turns. Up to the
+  beta of 30 December 2026 they can stop in the middle of the field when A or B is in a
+  rounded corner.
+- Where two bends leave no room for a pass there is none, as in AgOpenGPS.
 
 **Points A and B, and the kinds of line:**
 
@@ -176,7 +170,6 @@ With the sections on automatic, each one looks ahead round the bend, for the bou
 headland and ground already worked, at its own speed: the outer end of a boom goes further than
 its middle. Up to the beta of 30 December 2026 they look almost straight ahead, so in a tight
 bend a wide boom's sections can open and shut too early or too late.
-(_Next beta._)<!-- next-beta #893 -->
 
 ## Auto Track in a corner
 

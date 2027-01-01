@@ -39,7 +39,7 @@ module still sends messages with no position in them.
 - AutoSteer goes off within 1 s, and the sections within 2 s.
 - The tractor stays on the map where it was.
 - The **GPS data lost** box says why: "The receiver sees no satellites. Look at its antenna
-  and the sky above it." (_Next beta._)<!-- next-beta #853 -->
+  and the sky above it."
 
 :::caution[Up to the beta of 30 December 2026, AutoSteer stays on]
 Those betas take the empty message as a real position, at the field's starting point. With

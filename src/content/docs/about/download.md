@@ -81,7 +81,6 @@ Each new beta installs over the last one and keeps them.
 
 With the beta of 30 December 2026 or before, do not choose a connection in the VT card on an
 Android tablet: see [The ISOBUS terminal](/about/fork-extras/#the-isobus-terminal).
-(_Next beta._)<!-- next-beta #865 -->
 
 A fork app from the beta of 15 December 2026 or earlier took the official
 app's place (`com.agopenweb.android`). Uninstalling it deletes its folder with
@@ -151,7 +150,7 @@ Settings › Switch Off When the Power Goes**.
 - **Keep It On** leaves the computer on until the power has been back once. The
   power coming back, AutoSteer on or the tractor moving stop the count too.
 - If the power comes back while it is already saving, AgOpenWeb closes and the computer stays
-  on. (_Next beta._)<!-- next-beta #849 -->
+  on.
 
 :::caution[Switching off: not tried on Windows yet]
 Closing AgOpenWeb was tried on Windows on 27 December 2026, and works. Switching the
@@ -166,7 +165,7 @@ An installer's idea. On Android no app can switch the tablet off.
 
 The field, the job and the AutoSteer settings are each saved whole, and the save before is
 kept as a copy. If the power goes in the middle of a save, the app reads that copy the
-next time and tells you. (_Next beta._)<!-- next-beta #853 #859 -->
+next time and tells you.
 
 - **"The field's file was damaged: the copy of its save before … is used"**: check the lines
   and the boundary.

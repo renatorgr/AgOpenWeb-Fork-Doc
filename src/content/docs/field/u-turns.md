@@ -79,7 +79,7 @@ turn it round through the headland when there is room.
 
 If an obstacle, the fence or the headland is changed while the way is driven, and the rest of
 it no longer fits, a new way is looked for, and you are told when there is none. If the tractor
-then faces a hard fence, AutoSteer goes off. (_Next beta._)<!-- next-beta #885 #893 -->
+then faces a hard fence, AutoSteer goes off.
 
 ### Dead end: no U-turn fits
 
@@ -220,7 +220,7 @@ wheelbase at 23° turns no tighter than 6.4 m.
 - Change the U-turn radius, the Max Steer Angle or the wheelbase, and the
   U-turn is planned again.
 - The planner's U-turns, automatic or by hand, keep to this limit too. Up to the beta of
-  30 December 2026 they do not. (_Next beta._)<!-- next-beta #862 -->
+  30 December 2026 they do not.
 - [Go around](/field/obstacles/#going-round) bends already keep to the same
   limit.
 
@@ -260,7 +260,6 @@ steering keeps up.
 
 When both are due for the same U-turn, one message shows: this fork's, with its sound and
 the lower of the two speeds. Up to the beta of 30 December 2026 both may show.
-(_Next beta._)<!-- next-beta #860 -->
 
 ## A manual U-turn beside a hard fence
 
@@ -291,15 +290,15 @@ the search planner**, and it changes the next time AgOpenWeb starts.
   longer shows at every turn's end. Beside a
   hard obstacle, AutoSteer also stays on there between one way round and the next.
 - **A wide turn**, onto a pass more than twice the U-turn radius away, runs along the
-  turn line: a bend out of the pass, the turn line, and a bend into the next pass. **The
-  way round an obstacle** runs along the obstacle's own outline. Up to the beta of
-  30 December 2026 a wide turn can go straight across from pass to pass, and a way round
-  can swing far off the obstacle. Both come from the official app.
-  (_Next beta._)<!-- next-beta #850 -->
+  turn line: a bend out of the pass, the turn line, and a bend into the next pass. Up to
+  the beta of 30 December 2026 it can go straight across from pass to pass. This comes from
+  the official app.
+- **The way round an obstacle** can swing far off it. The official app's newest planner
+  runs it along the obstacle's own outline. In this fork that is off for now: on a
+  simulated field with ten obstacles, some jobs then stopped half way.
 - **Change a setting, and the U-turn ahead is planned again**: the U-turn radius, the
   distance from the boundary, the implement or the fence. Up to the beta of 30 December 2026
   the turn already planned is still driven, as it was before the change.
-  (_Next beta._)<!-- next-beta #862 -->
 - **Steering by hand, with U-turns on**, the turn at the end ahead is on the map too,
   with the next pass, the distance to it and the alarm before it. It is only shown:
   the tractor takes it when AutoSteer is on before the turn starts. This comes from the
