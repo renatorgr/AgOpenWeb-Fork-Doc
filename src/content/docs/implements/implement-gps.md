@@ -57,6 +57,10 @@ be. Nothing changes until **Confirm**. While the tractor moves, and for a second
 the button is grey and reads **Stop to zero the roll**. A question left open when the
 tractor drives off closes by itself. With the implement's GPS not heard, the zero stays.
 
+**With two antennas on the implement, wait for RTK fixed.** Without it the receiver says 0°,
+whatever the roll. **Confirm** then changes nothing, and the message says why (_Next beta._)<!-- next-beta #906 -->. In the
+beta of 1 January 2027 and before, that 0 is taken for level.
+
 ![The question Zero the implement's roll? Only with the implement standing still on level ground: the roll it reads now becomes level. The zero goes from 0.00° to 0.41°. Below, the buttons Cancel and Confirm](./img/implement-roll-zero-asks.png)
 
 In the betas up to that of 26 December 2026, one touch on the button changed the zero at
@@ -236,7 +240,7 @@ implement works on the pass.
   another tool or when the antenna's place, a roll zero or the drawbar is
   changed.
 - The line moves at most 20 cm, by at most 2 cm a metre, and goes back to its
-  pass at each U-turn.
+  pass at each U-turn. With the tractor standing still it stays where it is (_Next beta._)<!-- next-beta #906 -->.
 - The card shows how far the line is moved. With the option off, it shows how
   far it would move.
 - Tried on a side slope on 24 December 2026: more than 5 cm off the line for 9 % of

@@ -191,6 +191,9 @@ until AgOpenWeb closes, and the next field opened gets the last one used. With
   from the AB line.
 - The side picked with the U-turn arrow is kept when AutoSteer goes off (a
   pressure kickout as you press the arrow, say), for a turn not started yet.
+- The arrow or the number of rows changed while the next turn is still being worked out: it is
+  worked out again for the new choice (_Next beta._)<!-- next-beta #906 -->. In the beta of 1 January 2027 and
+  before, the turn for the old choice can still be driven. Look at the turn on the map.
 
 ## U-turns switched off in the middle of a turn
 

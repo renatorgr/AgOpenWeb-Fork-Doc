@@ -46,6 +46,8 @@ additions. Full details:
   - An IMU that loses its power for more than 3 s is lined up again: at once with two
     antennas, after 5 m straight with one. Older firmware told the app that the tractor had
     turned.
+  - With one antenna, an IMU that hangs during a U-turn and then goes on no longer makes the
+    module take forward for reverse. Older firmware did, until the next start.
   - A Keya with the app's **Danfoss valve** left on steers as it should. With older firmware
     it turns one way on the line too: switch Danfoss valve off.
   - AgOpenWeb open on a second computer no longer takes an implement's positions away from

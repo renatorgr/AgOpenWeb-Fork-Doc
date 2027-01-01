@@ -132,6 +132,9 @@ IMU sent it:
   off closes by itself, and the message says that the roll zero is not changed.
 - Pressed twice, they give the same zero.
 - With no roll heard in the last second, they are refused and nothing changes.
+- **With two antennas, wait for RTK fixed.** Without it the receiver says 0°, whatever the
+  tractor's roll. That 0 is no longer taken for level (_Next beta._)<!-- next-beta #906 -->. In the beta of
+  1 January 2027 and before, it is.
 - Each one goes in the [calibration history](/steering/calibration-history/).
 
 The implement's GPS has its own
