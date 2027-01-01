@@ -60,6 +60,9 @@ off and on a boundary curve's laps.
 The side the tractor goes round an obstacle is chosen for each pass on its
 own, once the obstacle is behind the tractor.
 
+Backing away from a Go around obstacle in front no longer takes AutoSteer off.
+(_Next beta._)<!-- next-beta #885 -->
+
 **A fence corner in the way**: where a corner or a spike of a
 hard fence comes over a pass, and the implement does not fit past it, the pass
 goes round it in the same way and the rest of the pass is worked. Before, the

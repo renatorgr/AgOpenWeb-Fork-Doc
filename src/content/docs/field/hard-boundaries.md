@@ -38,6 +38,9 @@ goes off with the alarm.
 - The whole implement is looked at, so a tip of the fence narrower than the implement stops
   AutoSteer too. Up to the beta of 30 December 2026 only its two ends are, and such a tip can
   come in under its middle. (_Next beta._)<!-- next-beta #877 -->
+- It looks a metre ahead at least, however slowly the tractor creeps. Up to the beta of
+  30 December 2026, under 1.8 km/h, a front boom can be driven out over the fence with
+  AutoSteer on. (_Next beta._)<!-- next-beta #885 -->
 - The look starts from the angle the wheels are really at, measured from the
   tractor's own positions, and turns them towards the angle the line asks for
   at the [wheel speed](/steering/tuning/#wheel-speed) (15°/s when it is not

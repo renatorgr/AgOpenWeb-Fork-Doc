@@ -77,6 +77,10 @@ _Drawing, not to scale: joining a new line from the headland._
 With the tractor facing out of the field, **Ask** and **Start of the pass**
 turn it round through the headland when there is room.
 
+If an obstacle, the fence or the headland is changed while the way is driven, and the rest of
+it no longer fits, a new way is looked for, and you are told when there is none.
+(_Next beta._)<!-- next-beta #885 -->
+
 ### Dead end: no U-turn fits
 
 When no U-turn fits at the end of a pass, a way forward only is looked for:

@@ -180,6 +180,28 @@ top._
   pattern.
 - A screen with no graphics card keeps the plain colour.
 
+### Which way each pass was driven
+
+:::note[Next beta]
+<!-- next-beta #894 -->
+
+Not in the beta of 30 December 2026 yet. It comes from the official app.
+
+:::
+
+**Screen & Alerts › Display › Direction Markers**, off at first, draws a small triangle on
+each painted pass, pointing the way it was driven, as AgOpenGPS does.
+
+![Three painted passes seen from above with the tractor and its seed drill on the fourth. Each painted pass has a small triangle: the first and the third point down, the one between them points up](./img/direction-markers.png)
+
+_In the simulator: three passes, driven down, up and down._
+
+- The first is 20 m after the pass begins, then one every 60 m.
+- A pass painted while backing up has them pointing backwards.
+- They are kept with the job. Ground painted before this has none.
+- In this fork, [Erase paint](/field/field-tools/#paint-or-erase-it-by-hand) takes them off
+  that ground too.
+
 ## The tractor
 
 On **Vehicle & Tool › Configure Vehicle… › Vehicle**:
@@ -206,7 +228,7 @@ the wheels roll. Off, the tyres look the same, standing still, and the drive
 tyres' lugs point the way they drive. It also stops [the implement's parts that
 turn](#the-parts-that-turn).
 
-![The whole Screen & Alerts panel: Display with Moving Parts and Lock Buttons While Moving on, Guidance Bar, UI Size, Field Card Background at 50 %, VT & Web Cards, On-Screen Buttons and Alerts & Sounds](./img/screen-alerts.png)
+![The whole Screen & Alerts panel: Display with Moving Parts and Lock Buttons While Moving on and Direction Markers off, Guidance Bar, UI Size, Field Card Background at 50 %, VT & Web Cards, On-Screen Buttons and Alerts & Sounds](./img/screen-alerts.png)
 
 The tractor's tail lights sit on its mudguards and light up as brake lights
 when it slows down, and the 3-point links are drawn to the implement's pins.
