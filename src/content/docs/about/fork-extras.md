@@ -132,7 +132,7 @@ not been tried. Keep the implement's own terminal for the work.
 :::
 
 :::note[Next beta]
-<!-- next-beta #865 #866 #868 -->
+<!-- next-beta #865 #866 #868 #890 -->
 
 Not in the beta of 30 December 2026 yet:
 
@@ -143,6 +143,10 @@ Not in the beta of 30 December 2026 yet:
   to the end and do not show.
 - **Screens with an animation or an external object** are taken. Those with a colour palette
   or a maker's own kind of object are still refused.
+- **An ACK key closes an implement's alarm.** Most alarms have no key of their own, and until
+  now the only way out of one was to disconnect. While an alarm is on the screen, the card
+  shows a red **ACK** key at the bottom of the soft keys, for the screen in control. Tried
+  with a real sprayer's recorded screens on a computer, not on the sprayer yet.
 - **CANlink on the network**, below.
 - **On an Android tablet**, choosing a CAN adapter or a gateway closes the whole app in the
   beta of 30 December, and it closes again each time it is opened. With that beta, leave the
