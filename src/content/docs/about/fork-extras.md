@@ -2,7 +2,7 @@
 title: Fork Extras page
 description: Switch this fork's extras off one by one, so that point of the app works the official way.
 sidebar:
-  order: 3
+  order: 4
 ---
 
 **File / Application Menu › Fork Extras** lists this fork's extras with a

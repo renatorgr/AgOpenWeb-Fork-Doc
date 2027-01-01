@@ -39,6 +39,10 @@ additions. Full details:
   code and checked on a computer, not on a tractor yet:
   - The board's WAS converter stops answering: AutoSteer goes off, and the app's screen says
     why. Older firmware could go on steering by an angle that no longer changed.
+  - That converter does not answer as the module starts: it is looked for again, and AutoSteer
+    can be used once it is found. Older firmware stayed a GPS only until the next start.
+  - A BNO085 on I2C goes silent: AutoSteer off stops the valve or the motor at once. With older
+    firmware they could go on for up to a second.
   - An IMU that loses its power for more than 3 s is lined up again: at once with two
     antennas, after 5 m straight with one. Older firmware told the app that the tractor had
     turned.

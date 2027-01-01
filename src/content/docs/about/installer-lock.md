@@ -2,7 +2,7 @@
 title: Installer lock and restore points
 description: A PIN that keeps a good setup from being changed by mistake, and the copies of the settings the app keeps so a change can be put back.
 sidebar:
-  order: 4
+  order: 5
 ---
 
 Two things for a tractor that is set up well and should stay that way: the

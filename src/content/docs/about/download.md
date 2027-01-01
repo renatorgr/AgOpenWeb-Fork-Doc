@@ -40,7 +40,8 @@ Those give you the official build, without this fork's changes.
 
 Install it as the official app: follow
 [Install](https://docs.agopenweb.org/software/install/) in the official docs
-for your system. The same hardware, settings and fields work.
+for your system. The same hardware, settings and fields work. Coming from AgOpenGPS, see
+[Moving from AgOpenGPS](/about/moving-from-agopengps/).
 
 ### On Linux
 
