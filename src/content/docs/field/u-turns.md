@@ -78,8 +78,8 @@ With the tractor facing out of the field, **Ask** and **Start of the pass**
 turn it round through the headland when there is room.
 
 If an obstacle, the fence or the headland is changed while the way is driven, and the rest of
-it no longer fits, a new way is looked for, and you are told when there is none.
-(_Next beta._)<!-- next-beta #885 -->
+it no longer fits, a new way is looked for, and you are told when there is none. If the tractor
+then faces a hard fence, AutoSteer goes off. (_Next beta._)<!-- next-beta #885 #893 -->
 
 ### Dead end: no U-turn fits
 
