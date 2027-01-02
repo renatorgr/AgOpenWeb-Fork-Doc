@@ -28,6 +28,9 @@ test are in the
 [Seeder_ESP32 README](https://github.com/renatorgr/Boards/tree/main/Seeder/Seeder_ESP32).
 Try its page in the [simulator](https://renatorgr.github.io/Boards/seeder/).
 
+From version 0.2.32, a save on that page sends only what you changed on it, and the readings go
+pale when the module does not answer.
+
 ## The drill's GPS and work sensor
 
 A second AiO board on the drill, in its Implement role, gives the drill's own

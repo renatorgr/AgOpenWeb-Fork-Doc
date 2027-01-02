@@ -64,6 +64,9 @@ what to look at; no box means nothing is. The first card to read when
 AutoSteer does not come on is **Steering**: **Last turned off** has the
 reason.
 
+With no answer from the module, the Status and Machine tabs go pale: what they show is the last
+answer, not the tractor now. Firmware from before 2 January 2027 leaves them as they were.
+
 ## Messages
 
 What the module noticed since it started, only when something changes: a
@@ -93,12 +96,20 @@ the module through firmware updates.
 the watchdog wait for one). **Restore defaults** goes back to the factory
 choices.
 
+It sends only what you changed on the page. Firmware from before 2 January 2027 sends every
+setting, so a page left open on a phone puts its old values back over what you changed
+elsewhere. Reload the page there before you save.
+
 ## GPS
 
 ![The GPS tab with a UM982: the receiver and its firmware, the receiver check with What the Teensy needs all good and AgOpenGPS settings 26 of 26, then position, dual-antenna heading and constellations with Read from the receiver and Write to the receiver, and a command box](./img/fw-tab-gps.png)
 
 - **Receiver check** compares the receiver with what the module needs. When
   something is missing, a button loads the AgOpenGPS settings.
+- **While the receiver is being set up, AutoSteer stays off**: no position comes then. The app's
+  screen says "GPS receiver being set up: autosteer waits". When it is done, switch AutoSteer
+  on again (a steer switch: off, then on). Firmware from before 2 January 2027 lets it go on,
+  and the tractor steers with no position.
 - The cards below read and change the receiver's own settings, for those who
   need it.
 - A u-blox receiver can also get

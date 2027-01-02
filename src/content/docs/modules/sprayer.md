@@ -36,6 +36,10 @@ The settings (target rate, nozzles, pressure limits, flow tolerance) are on the
 **module's own web page**, not in AgOpenWeb. The section widths stay in
 AgOpenWeb (Configure Tool… › Tool › Sections).
 
+From version 0.10.47 of the module, a save on that page sends only what you changed on it. Before,
+a page left open on a phone could put an old maximum pressure back. With no answer from the
+module, the readings on the page go pale.
+
 The module sends PGN 160 at 1 Hz, and PGN 161 with ISOBUS process data.
 The official project would rather handle sprayer data the ISOBUS way, so the
 readout lives in this fork for now

@@ -52,6 +52,9 @@ additions. Full details:
     it turns one way on the line too: switch Danfoss valve off.
   - AgOpenWeb open on a second computer no longer takes an implement's positions away from
     the first one.
+- **The firmware of 2 January 2027** keeps AutoSteer off
+  [while the GPS receiver is being set up](/modules/steer-module-page/#gps), and no longer
+  loses a receiver at 9600 baud when it loads the settings. Not tried on a tractor yet.
 - **Each side's own Minimum To Move and a left and right balance**, set by this
   fork's [Tune the Wheel Response](/steering/tuning/#each-side-on-its-own).
   With AgOpenGPS or the official app these stay at 0, and nothing changes.
