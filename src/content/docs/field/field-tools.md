@@ -63,12 +63,12 @@ puts it right, without closing the field:
 
 ![A field on the map painted in green, with one strip in the middle left unpainted. A dashed outline as wide as the implement is over that strip. The Selected area panel says In the field 318 m², Unpainted 315 m² (99%), and has the buttons Draw again, Draw a strip, Mark painted, Erase paint and Close](./img/paint-strip-missed.png)
 
-| Button           | What it does                                                                                                     |
-| ---------------- | ---------------------------------------------------------------------------------------------------------------- |
-| **Draw a strip** | Two taps on the map, one at each end: a strip as wide as the implement. Made for a pass that was not painted.    |
-| **Mark painted** | Paints the area selected, up to the field's boundary and not over its obstacles.                                 |
-| **Erase paint**  | Takes the painting off the area selected, on the map and in the job. It asks first.                              |
-| **Undo**         | Takes the last change back, and says which: _Undo: painted 315 m²_. It goes away once something else is painted. |
+| Button           | What it does                                                                                                         |
+| ---------------- | -------------------------------------------------------------------------------------------------------------------- |
+| **Draw a strip** | Two taps on the map, one at each end: a strip as wide as the implement. Made for a pass that was not painted.        |
+| **Mark painted** | Paints the area selected, up to the field's boundary and not over its obstacles.                                     |
+| **Erase paint**  | Takes the painting off the area selected, on the map and in the job, and the direction markers on it. It asks first. |
+| **Undo**         | Takes the last change back, and says which: _Undo: painted 315 m²_. It goes away once something else is painted.     |
 
 ![The same strip after Mark painted: it is green as the rest, Unpainted says 0 m² (0%), and a new button says Undo: painted 315 m²](./img/paint-strip-marked.png)
 
@@ -107,10 +107,6 @@ right curve before you make it:
 - They don't have your nudge, the tool offset, the line's zone or the bends round a Go around
   obstacle.
 - A line you drive shows none.
-- They go on to the field's edge, on the map, for AutoSteer and for the U-turns. Up to the
-  beta of 30 December 2026 they can stop in the middle of the field when A or B is in a
-  rounded corner.
-- Where two bends leave no room for a pass there is none, as in AgOpenGPS.
 
 **A straight line waits for Finish too.** Two taps put A and B on the map, and its passes show
 beside it, as a curve's do:
@@ -137,21 +133,11 @@ shown before it, and there is no **Undo** or **Finish**.
   goes on as a driven one: drive to the other end and press **Set Point B**.
 - A line drawn on the map is the edge between two passes. A driven line is where the
   tractor drives.
-- **A and B stand where you put them**, on a drawn line and on a driven one. The line itself
-  runs on straight past the boundary. A line made with an older version keeps its letters at
-  its two ends until you make it again.
-- **Curve** with two taps on the boundary follows it between them, the shorter way round,
-  and runs straight on past both ends.
 - **Whole Boundary** makes a curve round the whole boundary in one press, with no point to
   tap. It is in the Quick AB dialog, in the Field Builder and among the
   [quick buttons](/screen/screen-extras/#quick-buttons-on-the-bottom-bar).
 - A line started in Quick AB or the Field Builder while another is being made cancels the
   first one.
-
-![The whole field from above with a straight line made by two taps: a dashed purple line runs from below the field to above it, with the letter A and the letter B on it inside the boundary, and the passes in orange beside it](./img/line-letters.jpg)
-
-_A line made with two taps, in the simulator. The dashed line is the one drawn, and A and B
-are where the taps were._
 
 **Field Builder › Tracks › ＋ Add** has the lines you drive too, and each kind has its own
 picture, a pencil on the drawn ones:
@@ -159,8 +145,8 @@ picture, a pencil on the drawn ones:
 ![Field Builder, Tracks tab, Add Track, in three groups. By Driving: A+ Line, Drive AB, Curve. Draw on Map, with a pencil: Straight, Curve. From Boundary: Longest Edge, Whole Boundary, All Edges](./img/field-builder-add-track.png)
 
 - This has no switch. **Not tried on a tractor yet.**
-- The whole field in view, the room the bars make for it, the passes before Finish, the
-  letters where you put them and the curve in one press are ideas from Derek, an installer
+- The whole field in view, the room the bars make for it, the passes before Finish and
+  the curve in one press are ideas from Derek, an installer
   ([credits](/about/credits/#ideas)).
 
 ## Choosing which lines to swap between
@@ -183,45 +169,6 @@ the list **Swap Lines** opens:
 
 This has no switch. It is an installer's idea, and the official app and AgOpenGPS don't have
 it. **Not tried on a tablet or a tractor yet.**
-
-## Sections in a bend
-
-With the sections on automatic, each one looks ahead round the bend, for the boundary, the
-headland and ground already worked, at its own speed: the outer end of a boom goes further than
-its middle. Up to the beta of 30 December 2026 they look almost straight ahead, so in a tight
-bend a wide boom's sections can open and shut too early or too late.
-
-## Auto Track in a corner
-
-**Auto Track**, on the right bar when more than one line is ticked in Tracks, chooses the line
-for you while AutoSteer is off. It goes by the way the tractor points, as in AgOpenGPS:
-
-- **Only a line you drive along counts**, in either direction: within 25° of the way the
-  tractor points. Of those, it takes the one with a pass nearest the tractor.
-- **Turned onto the next side of a headland**, that side's line is taken at once. It stays
-  when you back into the corner.
-- **Beside another line that goes the same way**, it changes once that line's pass has been
-  1 m nearer for 2 m of driving.
-- **Backing up without turning, or under 1 km/h**, never changes the line. Contour and
-  AutoSteer on don't either.
-
-The official release 26.8.1 takes the line nearest the tractor, also standing still or backing
-up. Back into a corner there and it can give you the side you have just left.
-
-This has no switch. **Not tried on a tractor yet.**
-
-## A field that opens without its lines
-
-If another program or a save is using the field's file as the field opens, AgOpenWeb tries
-again for half a second. If it still can't read the lines, it says "The field's lines could
-not be read. They are still in its file: close the field and open it again.", and never saves
-over them.
-
-**The beta of 29 December 2026, on Windows, did not do this:** a field with a headland could
-open with no lines, and closing it then deleted them from its file. It happened in simulated
-jobs. Do not use that beta on Windows. If a field opens without its lines in it, copy the
-field's folder before you close the field. Then close AgOpenWeb and put `field.geojson` back
-from the copy.
 
 ## Closing a field
 

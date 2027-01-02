@@ -195,18 +195,6 @@ until AgOpenWeb closes, and the next field opened gets the last one used. With
   worked out again for the new choice (_Next beta._)<!-- next-beta #906 -->. In the beta of 1 January 2027 and
   before, the turn for the old choice can still be driven. Look at the turn on the map.
 
-## U-turns switched off in the middle of a turn
-
-The U-turn button switches off the automatic U-turns only. AutoSteer stays on.
-
-- **In a U-turn being driven**, that turn is finished onto the next pass, and no
-  other is made. The screen says "Automatic U-turns off: this U-turn is
-  finished, and no other is made". A manual U-turn is finished too.
-- **A U-turn only planned**, not started yet, is dropped, as before.
-
-The official app does the same from the version after 26.8.1; only the message
-on the screen is this fork's.
-
 ## No U-turn tighter than the tractor steers
 
 AutoSteer never steers past **Max Steer Angle**, so the tightest turn the
@@ -226,18 +214,6 @@ wheelbase at 23° turns no tighter than 6.4 m.
   30 December 2026 they do not.
 - [Go around](/field/obstacles/#going-round) bends already keep to the same
   limit.
-
-## The tractor runs wide of a U-turn
-
-Too fast for its wheels, a tractor can leave the U-turn's path. More than 4 m off it,
-AutoSteer goes off with the alarm, and the screen says "AutoSteer off: the tractor is more
-than 4 m off the U-turn. Finish the turn by hand, and take the next one slower."
-
-- Finish the turn by hand, line up on a pass and switch AutoSteer on again there.
-- Before, the app took the turn as done and left AutoSteer on: it steered to the next pass
-  from 20 to 35 m away, and across it. That was seen on a round field in the simulator, at
-  15 km/h where the app asked for 8. The official app still steers on.
-- It is always on: it has no switch in Fork Extras.
 
 ## Slow down before a U-turn
 
@@ -292,27 +268,18 @@ the search planner**, and it changes the next time AgOpenWeb starts.
   the planner's next turn, and **No room to go around … on this pass** no
   longer shows at every turn's end. Beside a
   hard obstacle, AutoSteer also stays on there between one way round and the next.
-- **A wide turn**, onto a pass more than twice the U-turn radius away, runs along the
-  turn line: a bend out of the pass, the turn line, and a bend into the next pass. Up to
-  the beta of 30 December 2026 it can go straight across from pass to pass. This comes from
-  the official app.
-- **The way round an obstacle** can swing far off it. The official app's newest planner
-  runs it along the obstacle's own outline. In this fork that is off for now: on a
+- **The way round an obstacle** can swing far off it. The official app, from release
+  27.1.1 on, runs it along the obstacle's own outline. In this fork that is off for now: on a
   simulated field with ten obstacles, some jobs then stopped half way.
-- **Change a setting, and the U-turn ahead is planned again**: the U-turn radius, the
-  distance from the boundary, the implement or the fence. Up to the beta of 30 December 2026
-  the turn already planned is still driven, as it was before the change.
-- **Steering by hand, with U-turns on**, the turn at the end ahead is on the map too,
-  with the next pass, the distance to it and the alarm before it. It is only shown:
-  the tractor takes it when AutoSteer is on before the turn starts. This comes from the
-  official app.
-- **A trailed implement round a bend**, beside a hard fence or an obstacle: the
-  pass goes on where the implement fits as it is really pulled, and ends before
-  the bend where it does not. The betas up to 27 December 2026 take it as straight
-  behind the tractor. With them a pass 2 m from a hard fence can end before the bend,
-  and AutoSteer then drives onto the next pass with the implement down. On the
-  inside of a bend the implement can go over the fence, up to 1.5 m on the app's
-  test curves.
+- **AutoSteer goes off in the middle of a U-turn** (a hand on the wheel, say): the turn stays on
+  the map (_Next beta._)<!-- next-beta #922 -->. Switch AutoSteer on again near it, with the
+  tractor pointing along it, and it is driven to its end, onto its pass. Driven away from it,
+  it is dropped. A turn stopped by a hard fence or an obstacle is never taken up again.
+- **A headland too narrow for the U-turns** is told once (_Next beta._)<!-- next-beta #922 -->: how
+  far into the work the turn starts or ends, and to widen the headland or reduce the U-turn
+  radius. This and the line above come from the official app.
+- **More than 4 m off a U-turn**, AutoSteer goes off with a message, as in the official app.
+  Here the alarm sounds too.
 - Two AutoSteer guards (an obstacle ahead with no turn before it, and a line
   joined in the headland that runs out of the field) go by the planner's
   answer: they take AutoSteer off only where the planner has no turn, or when

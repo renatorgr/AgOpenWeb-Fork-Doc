@@ -34,8 +34,6 @@ GitHub login instead._
   system, and the GitHub username if you give one. The zip never goes on it,
   only a link that opens for the maintainer.
 - The version is the app's own, for example 26.8.1.
-  Reports from the betas up to that of 26 December 2026 say 1.0.0.0 whatever the app: only
-  the commit beside it is right.
 - A title and description help, but are not needed: on a tractor there is
   often no time to type.
 - A **GitHub username** or an **email** is needed, so the maintainer can

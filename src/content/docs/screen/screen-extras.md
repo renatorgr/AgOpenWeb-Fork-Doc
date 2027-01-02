@@ -191,9 +191,6 @@ purpose. It never asks while AutoSteer is on, so the line never moves under
 the tractor. Kept, the line is saved with this implement's width and not asked
 about again.
 
-A line left for another one keeps the pass and the nudge it was driven on.
-Before, a nudge made after the last save was lost when another line was chosen.
-
 ## Resume Job shows the work type
 
 Each job in **Resume Job** shows its work type (spraying, seeding…) under its
@@ -213,13 +210,6 @@ Two more buttons there open what was done in the job picked: the
 [job report and the treatment record](/screen/job-records/).
 
 ![Fields and Jobs on the Demo field: the job 2026-12-16, started without a work type, is picked in the Jobs list, Seeding is typed in the Work Type box, and the Set on Job button beside the box can be pressed](./img/fields-jobs-set-on-job.png)
-
-## Vehicle & Tool starts on the profiles in use
-
-The lists of **Vehicle & Tool** start on the vehicle and tool profiles in use
-each time it opens, and follow them when another screen, a hand test or **New**
-loads another. Before, a list could stay on a profile picked on an earlier
-visit, and **Configure Tool…** loaded that one instead of the one in use.
 
 ## A screen reloads after an update
 
@@ -397,9 +387,6 @@ cards beside the map.
   network. A module found is asked for its own name, so it is listed by name.
 - Each card has a zoom button, and its header buttons are big enough to hit in
   a moving cab.
-- Dragged up, a card stops under the status bar. Up to the beta of 30 December 2026 it goes
-  under the bar, and can then be neither moved nor closed. The same for the charts and the
-  VT cards.
 - A search that can't finish shows what it found so far and says _The search
   did not finish_.
 

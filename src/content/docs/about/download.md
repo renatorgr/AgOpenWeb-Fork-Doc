@@ -20,8 +20,9 @@ from GitHub.
 
 :::caution[On Windows, do not use the beta of 29 December 2026]
 A field with a headland can now and then open with no lines in it, and closing the field then
-deletes them from its file. The beta of 30 December 2026 puts it right: update to it. See
-[A field that opens without its lines](/field/field-tools/#a-field-that-opens-without-its-lines).
+deletes them from its file. The beta of 30 December 2026 puts it right: update to it. If a
+field opens without its lines in it, copy the field's folder before you close the field. Then
+close AgOpenWeb and put `field.geojson` back from the copy.
 :::
 
 ## Do these pages match your beta?
@@ -59,9 +60,8 @@ Pi and the like. Extract it, open a terminal in its folder and choose one:
 With the service, open the screen in a browser at `http://<the computer's address>:5174`.
 To update, do the same with the new file. Your fields and settings stay.
 
-Up to the beta of 29 December 2026, and in the official release 26.8.1, the app in its own
-window was a file of its own, `agopenweb-launcher-linux-…`, and `agopenweb-linux-…` was only
-the service. The launcher file is gone.
+The official docs still name two files, `agopenweb-launcher-linux-…` for the window and
+`agopenweb-linux-…` for the service. The launcher file is gone: it is one file now.
 
 `agopenweb-hat-linux-arm64.tar.gz` is only for a Raspberry Pi with the AOW HAT. The HAT's own
 installer puts it there.
@@ -163,21 +163,6 @@ field was saved.
 :::
 
 An installer's idea. On Android no app can switch the tablet off.
-
-### A power cut while it saves
-
-The field, the job and the AutoSteer settings are each saved whole, and the save before is
-kept as a copy. If the power goes in the middle of a save, the app reads that copy the
-next time and tells you.
-
-- **"The field's file was damaged: the copy of its save before … is used"**: check the lines
-  and the boundary.
-- **Settings Recovered**: check the AutoSteer settings before you drive.
-- With no copy to read, the field is not opened. What is left of it stays in its folder, with
-  its jobs.
-- Up to the beta of 30 December 2026 nothing is said: AutoSteer can start with the settings
-  the app comes with, and a field can open empty. After a power cut, look at both before you
-  drive. A [restore point](/about/installer-lock/#restore-points) brings the settings back.
 
 ### On a Mac
 

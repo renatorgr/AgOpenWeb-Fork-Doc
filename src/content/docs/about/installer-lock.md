@@ -73,8 +73,10 @@ Steer Wizard on a system that was set up well, and reset everything.
   put it back, locked or not. Only the installer can replace or delete it, and
   the app never removes it.
 - The Steer Wizard, opened on a steering already set up, asks first and says a
-  restore point is kept, and so does Reset All Settings. With AutoSteer on, it first asks if it may take
-  AutoSteer off, as the official app does.
+  restore point is kept, and so does Reset All Settings.
+- **After a power cut**, the app may say **Settings Recovered**: it read the copy of the save
+  before. Check the AutoSteer settings before you drive, and put a restore point back if they
+  are not right.
 - While the installer lock holds the resets, **Put Back** and **Delete** are
   hidden, except Put Back for the installer's setup.
 

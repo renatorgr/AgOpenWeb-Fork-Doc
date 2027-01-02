@@ -127,9 +127,6 @@ tool: choose the implement…** names a new tool for you:
   headers.
 - With nothing chosen, **New** makes a copy of the tool in use, without its
   picture.
-- **Reset**, under Tool, puts every setting of the Default tool profile back to
-  its first value. In the official app, up
-  to release 26.8.1, the zones, the switches and the section widths of the last tool stay in it.
 - It is not there with **Map drawings** off, or with New, Rename and Delete of
   profiles locked by the [installer lock](/about/installer-lock/).
 - An installer's idea. The official app has no implement pictures to choose
@@ -153,15 +150,8 @@ picture:
   and subsoiled).
 - **Coverage colour with the work's pattern**: the pattern of the work over the
   section colour.
-- **Plain coverage colour**: the official look. Ground painted twice is darker in it,
-  as in AgOpenGPS; the other two looks do not show that.
-  On a large field, up to the beta of 30 December 2026, passes that lap by a centimetre or
-  two can show a dark strip along the seam. Now they do not.
-
-![A field seen from above in the plain coverage colour: the tractor and its seed drill went round in a loop, and where the drill came back over its own strip the light green is a darker, even green](./img/painted-twice.png)
-
-_In the simulator: a loop driven back over its own strip, in the plain coverage
-colour._
+- **Plain coverage colour**: the official look. Ground painted twice is darker in it;
+  the other two looks do not show that.
 
 **The pattern goes the way the implement went**: in a curve, in a U-turn and on
 the headland it turns with it.
@@ -178,22 +168,6 @@ top._
 - Zoomed out until a pass is only a few pixels wide, the map shows the colour with no
   pattern.
 - A screen with no graphics card keeps the plain colour.
-
-### Which way each pass was driven
-
-**Screen & Alerts › Display › Direction Markers**, off at first, draws a small triangle on
-each painted pass, pointing the way it was driven, as AgOpenGPS does. It comes from the
-official app.
-
-![Three painted passes seen from above with the tractor and its seed drill on the fourth. Each painted pass has a small triangle: the first and the third point down, the one between them points up](./img/direction-markers.png)
-
-_In the simulator: three passes, driven down, up and down._
-
-- The first is 20 m after the pass begins, then one every 60 m.
-- A pass painted while backing up has them pointing backwards.
-- They are kept with the job. Ground painted before this has none.
-- In this fork, [Erase paint](/field/field-tools/#paint-or-erase-it-by-hand) takes them off
-  that ground too.
 
 ## The tractor
 
